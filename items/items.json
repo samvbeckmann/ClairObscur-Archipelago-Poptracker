@@ -21,6 +21,20 @@
     "max_quantity": 69420
   },
   {
+    "name": "Progressive Weapon Upgrade",
+    "codes": "WeaponUpgrade",
+    "img": "images/items/perfect_catalyst.png",
+    "type": "consumable",
+    "max_quantity": 32
+  },
+  {
+    "name": "Progressive Pictos Upgrade",
+    "codes": "PictosUpgrade",
+    "img": "images/items/pictos.png",
+    "type": "consumable",
+    "max_quantity": 32
+  },
+  {
     "name": "Chroma Catalyst",
     "codes": "ChromaCatalyst",
     "img": "images/items/chroma_catalyst.png",

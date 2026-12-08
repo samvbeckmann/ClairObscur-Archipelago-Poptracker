@@ -158,6 +158,9 @@ function apply_slot_data(slot_data)
 
 	local options = slot_data["options"]
 
+	-- Progressive Weapon/Pictos Upgrades: level reached with 0, 1, 2... upgrades
+	UPGRADE_LEVELS = slot_data["upgrade_levels"]
+
 	local goal_options = options['goal']
 	local goal_tier = getHighestGoalTier(goal_options)
 	if goal_tier == nil then

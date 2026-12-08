@@ -451,5 +451,7 @@ ITEM_MAPPING = {
     [330449] = {"Merchant_Extra_FM_Fusoka", "toggle"},
     [330450] = {"Merchant_Extra_RD_Grour", "toggle"},
     [330451] = {"Merchant_Extra_ENS_Anthonypo", "toggle"},
-    [330452] = {"Merchant_Extra_VD_Najabla", "toggle"}
+    [330452] = {"Merchant_Extra_VD_Najabla", "toggle"},
+    [330627] = {"WeaponUpgrade", "consumable"},
+    [330628] = {"PictosUpgrade", "consumable"}
 }
