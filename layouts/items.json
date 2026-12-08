@@ -61,11 +61,8 @@
               ],
               [
                 "lumina",
-                "ChromaCatalyst",
-                "PolishedCatalyst",
-                "ResplendentCatalyst",
-                "GrandioseCatalyst",
-                "PerfectCatalyst"
+                "WeaponUpgrade",
+                "PictosUpgrade"
               ]
             ]
           }

@@ -9,6 +9,9 @@ function has_at_least(item, amount)
 end
 
 function estimated_level_50()
+    if UPGRADE_LEVELS ~= nil then
+        return calculate_picto_count_from_level(2) or has("PaintedPower")
+    end
     return has_at_least("Picto",5) or has("PaintedPower")
 end
 
@@ -77,7 +80,22 @@ function has_rock_crystal(count)
     return has_at_least("RockCrystal", tonumber(count))
 end
 
+-- Upgrades of each kind needed for gear of this level (upgrades_needed() on the APWorld)
+function upgrades_needed(level)
+    for received, reached in ipairs(UPGRADE_LEVELS) do
+        if reached >= level then
+            return received - 1
+        end
+    end
+    return #UPGRADE_LEVELS - 1
+end
+
 function calculate_picto_count_from_level(count) -- count is the picto level on the APWorld to keep consistent
+    if UPGRADE_LEVELS ~= nil then
+        local needed = upgrades_needed(tonumber(count))
+        return has_at_least("WeaponUpgrade", needed) and has_at_least("PictosUpgrade", needed)
+    end
+
     local estimatedLevel = math.ceil((tonumber(count)-1) * 5.8) -- Yoinked from convert_pictos() function on the APWorld
 
     --If the player has painted power, reduce the estimatedLevel by 1 since it doesn't count as a picto
