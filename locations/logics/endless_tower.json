@@ -176,26 +176,26 @@
             },
             {
                 "name": "Duollistes",
-                "access_rules": ["[$calculate_picto_count_from_level|32]"],
+                "access_rules": ["EndlessTower,$sky_no_pp,[paintedpower],[$calculate_picto_count_from_level|32]"],
                 "visibility_rules": ["include_superbosses"]
             },
             {
                 "name": "Chromatic Lampmaster",
-                "access_rules": ["[$calculate_picto_count_from_level|32]"],
+                "access_rules": ["EndlessTower,$sky_no_pp,[paintedpower],[$calculate_picto_count_from_level|32]"],
                 "visibility_rules": ["include_superbosses"]
             },
             {
                 "name": "Clea Unleashed",
-                "access_rules": ["[$calculate_picto_count_from_level|32]"],
+                "access_rules": ["EndlessTower,$sky_no_pp,[paintedpower],[$calculate_picto_count_from_level|32]"],
                 "visibility_rules": ["include_superbosses"]
             },
             {
                 "name": "Simon, the Divergent Star",
-                "access_rules": ["[$calculate_picto_count_from_level|32]"],
+                "access_rules": ["EndlessTower,$sky_no_pp,[paintedpower],[$calculate_picto_count_from_level|32]"],
                 "visibility_rules": ["include_superbosses"]
             }
         ],
-        "access_rules": ["EndlessTower,$sky_no_pp,[paintedpower]"],
+        "access_rules": ["EndlessTower,$sky_no_pp,[paintedpower]", "endless_tower_warp"],
         "visibility_rules": ["$should_endgame_location_be_visible|21,include_endless_tower","$should_endgame_location_be_visible|33,include_superbosses"]
 
     }
