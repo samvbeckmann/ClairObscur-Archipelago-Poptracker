@@ -29,42 +29,42 @@
             {
                 "name": "Persik - Item 1",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|1"]
+                "visibility_rules": ["$shop_count|1|Persik"]
             },
             {
                 "name": "Persik - Item 2",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|2"]
+                "visibility_rules": ["$shop_count|2|Persik"]
             },
             {
                 "name": "Persik - Item 3",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|3"]
+                "visibility_rules": ["$shop_count|3|Persik"]
             },
             {
                 "name": "Persik - Item 4",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|4"]
+                "visibility_rules": ["$shop_count|4|Persik"]
             },
             {
                 "name": "Persik - Item 5",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|5"]
+                "visibility_rules": ["$shop_count|5|Persik"]
             },
             {
                 "name": "Persik - Item 6",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|6"]
+                "visibility_rules": ["$shop_count|6|Persik"]
             },
             {
                 "name": "Persik - Item 7",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|7"]
+                "visibility_rules": ["$shop_count|7|Persik"]
             },
             {
                 "name": "Persik - Item 8",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|8"]
+                "visibility_rules": ["$shop_count|8|Persik"]
             },
             {
                 "name": "Persik - Fight",
@@ -74,42 +74,42 @@
             {
                 "name": "Persik - Extra Item 1",
                 "access_rules": ["Merchant_Extra_FL_Persik"],
-                "visibility_rules": ["$extra_shop_count|1"]
+                "visibility_rules": ["$extra_shop_count|1|Persik"]
             },
             {
                 "name": "Persik - Extra Item 2",
                 "access_rules": ["Merchant_Extra_FL_Persik"],
-                "visibility_rules": ["$extra_shop_count|2"]
+                "visibility_rules": ["$extra_shop_count|2|Persik"]
             },
             {
                 "name": "Persik - Extra Item 3",
                 "access_rules": ["Merchant_Extra_FL_Persik"],
-                "visibility_rules": ["$extra_shop_count|3"]
+                "visibility_rules": ["$extra_shop_count|3|Persik"]
             },
             {
                 "name": "Persik - Extra Item 4",
                 "access_rules": ["Merchant_Extra_FL_Persik"],
-                "visibility_rules": ["$extra_shop_count|4"]
+                "visibility_rules": ["$extra_shop_count|4|Persik"]
             },
             {
                 "name": "Persik - Extra Item 5",
                 "access_rules": ["Merchant_Extra_FL_Persik"],
-                "visibility_rules": ["$extra_shop_count|5"]
+                "visibility_rules": ["$extra_shop_count|5|Persik"]
             },
             {
                 "name": "Persik - Extra Item 6",
                 "access_rules": ["Merchant_Extra_FL_Persik"],
-                "visibility_rules": ["$extra_shop_count|6"]
+                "visibility_rules": ["$extra_shop_count|6|Persik"]
             },
             {
                 "name": "Persik - Extra Item 7",
                 "access_rules": ["Merchant_Extra_FL_Persik"],
-                "visibility_rules": ["$extra_shop_count|7"]
+                "visibility_rules": ["$extra_shop_count|7|Persik"]
             },
             {
                 "name": "Persik - Extra Item 8",
                 "access_rules": ["Merchant_Extra_FL_Persik"],
-                "visibility_rules": ["$extra_shop_count|8"]
+                "visibility_rules": ["$extra_shop_count|8|Persik"]
             },
             
             {

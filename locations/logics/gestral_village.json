@@ -45,123 +45,123 @@
             {
                 "name": "Alexcyclo - Item 1",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|1"]
+                "visibility_rules": ["$shop_count|1|Alexcyclo"]
             },
             {
                 "name": "Alexcyclo - Item 2",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|2"]
+                "visibility_rules": ["$shop_count|2|Alexcyclo"]
             },
             {
                 "name": "Alexcyclo - Item 3",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|3"]
+                "visibility_rules": ["$shop_count|3|Alexcyclo"]
             },
             {
                 "name": "Alexcyclo - Item 4",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|4"]
+                "visibility_rules": ["$shop_count|4|Alexcyclo"]
             },
             {
                 "name": "Alexcyclo - Item 5",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|5"]
+                "visibility_rules": ["$shop_count|5|Alexcyclo"]
             },
             {
                 "name": "Alexcyclo - Item 6",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|6"]
+                "visibility_rules": ["$shop_count|6|Alexcyclo"]
             },
             {
                 "name": "Alexcyclo - Item 7",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|7"]
+                "visibility_rules": ["$shop_count|7|Alexcyclo"]
             },
             {
                 "name": "Alexcyclo - Item 8",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|8"]
+                "visibility_rules": ["$shop_count|8|Alexcyclo"]
             },
             {
                 "name": "Delsitra - Item 1",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|1"]
+                "visibility_rules": ["$shop_count|1|Delsitra"]
             },
             {
                 "name": "Delsitra - Item 2",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|2"]
+                "visibility_rules": ["$shop_count|2|Delsitra"]
             },
             {
                 "name": "Delsitra - Item 3",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|3"]
+                "visibility_rules": ["$shop_count|3|Delsitra"]
             },
             {
                 "name": "Delsitra - Item 4",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|4"]
+                "visibility_rules": ["$shop_count|4|Delsitra"]
             },
             {
                 "name": "Delsitra - Item 5",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|5"]
+                "visibility_rules": ["$shop_count|5|Delsitra"]
             },
             {
                 "name": "Delsitra - Item 6",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|6"]
+                "visibility_rules": ["$shop_count|6|Delsitra"]
             },
             {
                 "name": "Delsitra - Item 7",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|7"]
+                "visibility_rules": ["$shop_count|7|Delsitra"]
             },
             {
                 "name": "Delsitra - Item 8",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|8"]
+                "visibility_rules": ["$shop_count|8|Delsitra"]
             },
 
             {
                 "name": "Jujubree - Item 1",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|1"]
+                "visibility_rules": ["$shop_count|1|Jujubree"]
             },
             {
                 "name": "Jujubree - Item 2",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|2"]
+                "visibility_rules": ["$shop_count|2|Jujubree"]
             },
             {
                 "name": "Jujubree - Item 3",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|3"]
+                "visibility_rules": ["$shop_count|3|Jujubree"]
             },
             {
                 "name": "Jujubree - Item 4",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|4"]
+                "visibility_rules": ["$shop_count|4|Jujubree"]
             },
             {
                 "name": "Jujubree - Item 5",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|5"]
+                "visibility_rules": ["$shop_count|5|Jujubree"]
             },
             {
                 "name": "Jujubree - Item 6",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|6"]
+                "visibility_rules": ["$shop_count|6|Jujubree"]
             },
             {
                 "name": "Jujubree - Item 7",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|7"]
+                "visibility_rules": ["$shop_count|7|Jujubree"]
             },
             {
                 "name": "Jujubree - Item 8",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|8"]
+                "visibility_rules": ["$shop_count|8|Jujubree"]
             },
             {
                 "name": "Jujubree - Fight",
@@ -171,83 +171,83 @@
             {
                 "name": "Jujubree - Extra Item 1",
                 "access_rules": ["Merchant_Extra_GV_Jujubree"],
-                "visibility_rules": ["$extra_shop_count|1"]
+                "visibility_rules": ["$extra_shop_count|1|Jujubree"]
             },
             {
                 "name": "Jujubree - Extra Item 2",
                 "access_rules": ["Merchant_Extra_GV_Jujubree"],
-                "visibility_rules": ["$extra_shop_count|2"]
+                "visibility_rules": ["$extra_shop_count|2|Jujubree"]
             },
             {
                 "name": "Jujubree - Extra Item 3",
                 "access_rules": ["Merchant_Extra_GV_Jujubree"],
-                "visibility_rules": ["$extra_shop_count|3"]
+                "visibility_rules": ["$extra_shop_count|3|Jujubree"]
             },
             {
                 "name": "Jujubree - Extra Item 4",
                 "access_rules": ["Merchant_Extra_GV_Jujubree"],
-                "visibility_rules": ["$extra_shop_count|4"]
+                "visibility_rules": ["$extra_shop_count|4|Jujubree"]
             },
             {
                 "name": "Jujubree - Extra Item 5",
                 "access_rules": ["Merchant_Extra_GV_Jujubree"],
-                "visibility_rules": ["$extra_shop_count|5"]
+                "visibility_rules": ["$extra_shop_count|5|Jujubree"]
             },
             {
                 "name": "Jujubree - Extra Item 6",
                 "access_rules": ["Merchant_Extra_GV_Jujubree"],
-                "visibility_rules": ["$extra_shop_count|6"]
+                "visibility_rules": ["$extra_shop_count|6|Jujubree"]
             },
             {
                 "name": "Jujubree - Extra Item 7",
                 "access_rules": ["Merchant_Extra_GV_Jujubree"],
-                "visibility_rules": ["$extra_shop_count|7"]
+                "visibility_rules": ["$extra_shop_count|7|Jujubree"]
             },
             {
                 "name": "Jujubree - Extra Item 8",
                 "access_rules": ["Merchant_Extra_GV_Jujubree"],
-                "visibility_rules": ["$extra_shop_count|8"]
+                "visibility_rules": ["$extra_shop_count|8|Jujubree"]
             },
 
             {
                 "name": "Eesda - Item 1",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|1"]
+                "visibility_rules": ["$shop_count|1|Eesda"]
             },
             {
                 "name": "Eesda - Item 2",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|2"]
+                "visibility_rules": ["$shop_count|2|Eesda"]
             },
             {
                 "name": "Eesda - Item 3",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|3"]
+                "visibility_rules": ["$shop_count|3|Eesda"]
             },
             {
                 "name": "Eesda - Item 4",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|4"]
+                "visibility_rules": ["$shop_count|4|Eesda"]
             },
             {
                 "name": "Eesda - Item 5",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|5"]
+                "visibility_rules": ["$shop_count|5|Eesda"]
             },
             {
                 "name": "Eesda - Item 6",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|6"]
+                "visibility_rules": ["$shop_count|6|Eesda"]
             },
             {
                 "name": "Eesda - Item 7",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|7"]
+                "visibility_rules": ["$shop_count|7|Eesda"]
             },
             {
                 "name": "Eesda - Item 8",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|8"]
+                "visibility_rules": ["$shop_count|8|Eesda"]
             },
             {
                 "name": "Eesda - Fight",
@@ -257,42 +257,42 @@
             {
                 "name": "Eesda - Extra Item 1",
                 "access_rules": ["Merchant_Extra_GV_Eesda"],
-                "visibility_rules": ["$extra_shop_count|1"]
+                "visibility_rules": ["$extra_shop_count|1|Eesda"]
             },
             {
                 "name": "Eesda - Extra Item 2",
                 "access_rules": ["Merchant_Extra_GV_Eesda"],
-                "visibility_rules": ["$extra_shop_count|2"]
+                "visibility_rules": ["$extra_shop_count|2|Eesda"]
             },
             {
                 "name": "Eesda - Extra Item 3",
                 "access_rules": ["Merchant_Extra_GV_Eesda"],
-                "visibility_rules": ["$extra_shop_count|3"]
+                "visibility_rules": ["$extra_shop_count|3|Eesda"]
             },
             {
                 "name": "Eesda - Extra Item 4",
                 "access_rules": ["Merchant_Extra_GV_Eesda"],
-                "visibility_rules": ["$extra_shop_count|4"]
+                "visibility_rules": ["$extra_shop_count|4|Eesda"]
             },
             {
                 "name": "Eesda - Extra Item 5",
                 "access_rules": ["Merchant_Extra_GV_Eesda"],
-                "visibility_rules": ["$extra_shop_count|5"]
+                "visibility_rules": ["$extra_shop_count|5|Eesda"]
             },
             {
                 "name": "Eesda - Extra Item 6",
                 "access_rules": ["Merchant_Extra_GV_Eesda"],
-                "visibility_rules": ["$extra_shop_count|6"]
+                "visibility_rules": ["$extra_shop_count|6|Eesda"]
             },
             {
                 "name": "Eesda - Extra Item 7",
                 "access_rules": ["Merchant_Extra_GV_Eesda"],
-                "visibility_rules": ["$extra_shop_count|7"]
+                "visibility_rules": ["$extra_shop_count|7|Eesda"]
             },
             {
                 "name": "Eesda - Extra Item 8",
                 "access_rules": ["Merchant_Extra_GV_Eesda"],
-                "visibility_rules": ["$extra_shop_count|8"]
+                "visibility_rules": ["$extra_shop_count|8|Eesda"]
             },
 
 

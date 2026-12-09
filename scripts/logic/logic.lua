@@ -155,25 +155,36 @@ end
 -- Shopsanity logic --
 -- Shopsanity is an item, so no need for a script to check that
 
-function shop_count(count)
-    --print("Dumping shopsanity, location_per_shop, count, has_at_least(location_per_shop, count):")
-    --print(has("shopsanity"))
-    --print(has("location_per_shop"))
-    --print(count)
-    --print(has_at_least("location_per_shop", tonumber(count)))
-    if has("shopsanity") and has_at_least("location_per_shop", tonumber(count)) then
-        return true
-    else
-        return false
+-- Size of one shop from the slot data, nil when the slot data has no sizes (older seeds)
+local function shop_size(shop, key)
+    local entry = SHOP_SIZES and shop and SHOP_SIZES[shop]
+    local prices = entry and entry[key]
+    if type(prices) == "table" then
+        return #prices
     end
+    return nil
 end
 
-function extra_shop_count(count)
-    if has("shopsanity") and has_at_least("extra_location_per_shop", tonumber(count)) then
-        return true
-    else
+function shop_count(count, shop)
+    if not has("shopsanity") then
         return false
     end
+    local size = shop_size(shop, "prices")
+    if size then
+        return size >= tonumber(count)
+    end
+    return has_at_least("location_per_shop", tonumber(count))
+end
+
+function extra_shop_count(count, shop)
+    if not has("shopsanity") then
+        return false
+    end
+    local size = shop_size(shop, "extra_prices")
+    if size then
+        return size >= tonumber(count)
+    end
+    return has_at_least("extra_location_per_shop", tonumber(count))
 end
 
 -- Multiple Goal logic --

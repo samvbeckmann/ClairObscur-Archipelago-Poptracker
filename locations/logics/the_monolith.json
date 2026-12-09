@@ -220,42 +220,42 @@
             {
                 "name": "Mistra - Item 1",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|1"]
+                "visibility_rules": ["$shop_count|1|Mistra"]
             },
             {
                 "name": "Mistra - Item 2",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|2"]
+                "visibility_rules": ["$shop_count|2|Mistra"]
             },
             {
                 "name": "Mistra - Item 3",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|3"]
+                "visibility_rules": ["$shop_count|3|Mistra"]
             },
             {
                 "name": "Mistra - Item 4",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|4"]
+                "visibility_rules": ["$shop_count|4|Mistra"]
             },
             {
                 "name": "Mistra - Item 5",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|5"]
+                "visibility_rules": ["$shop_count|5|Mistra"]
             },
             {
                 "name": "Mistra - Item 6",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|6"]
+                "visibility_rules": ["$shop_count|6|Mistra"]
             },
             {
                 "name": "Mistra - Item 7",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|7"]
+                "visibility_rules": ["$shop_count|7|Mistra"]
             },
             {
                 "name": "Mistra - Item 8",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|8"]
+                "visibility_rules": ["$shop_count|8|Mistra"]
             },
             {
                 "name": "Mistra - Fight",
@@ -265,83 +265,83 @@
             {
                 "name": "Mistra - Extra Item 1",
                 "access_rules": ["Merchant_Extra_TM_Mistra"],
-                "visibility_rules": ["$extra_shop_count|1"]
+                "visibility_rules": ["$extra_shop_count|1|Mistra"]
             },
             {
                 "name": "Mistra - Extra Item 2",
                 "access_rules": ["Merchant_Extra_TM_Mistra"],
-                "visibility_rules": ["$extra_shop_count|2"]
+                "visibility_rules": ["$extra_shop_count|2|Mistra"]
             },
             {
                 "name": "Mistra - Extra Item 3",
                 "access_rules": ["Merchant_Extra_TM_Mistra"],
-                "visibility_rules": ["$extra_shop_count|3"]
+                "visibility_rules": ["$extra_shop_count|3|Mistra"]
             },
             {
                 "name": "Mistra - Extra Item 4",
                 "access_rules": ["Merchant_Extra_TM_Mistra"],
-                "visibility_rules": ["$extra_shop_count|4"]
+                "visibility_rules": ["$extra_shop_count|4|Mistra"]
             },
             {
                 "name": "Mistra - Extra Item 5",
                 "access_rules": ["Merchant_Extra_TM_Mistra"],
-                "visibility_rules": ["$extra_shop_count|5"]
+                "visibility_rules": ["$extra_shop_count|5|Mistra"]
             },
             {
                 "name": "Mistra - Extra Item 6",
                 "access_rules": ["Merchant_Extra_TM_Mistra"],
-                "visibility_rules": ["$extra_shop_count|6"]
+                "visibility_rules": ["$extra_shop_count|6|Mistra"]
             },
             {
                 "name": "Mistra - Extra Item 7",
                 "access_rules": ["Merchant_Extra_TM_Mistra"],
-                "visibility_rules": ["$extra_shop_count|7"]
+                "visibility_rules": ["$extra_shop_count|7|Mistra"]
             },
             {
                 "name": "Mistra - Extra Item 8",
                 "access_rules": ["Merchant_Extra_TM_Mistra"],
-                "visibility_rules": ["$extra_shop_count|8"]
+                "visibility_rules": ["$extra_shop_count|8|Mistra"]
             },
 
             {
                 "name": "Melosh - Item 1",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|1"]
+                "visibility_rules": ["$shop_count|1|Melosh"]
             },
             {
                 "name": "Melosh - Item 2",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|2"]
+                "visibility_rules": ["$shop_count|2|Melosh"]
             },
             {
                 "name": "Melosh - Item 3",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|3"]
+                "visibility_rules": ["$shop_count|3|Melosh"]
             },
             {
                 "name": "Melosh - Item 4",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|4"]
+                "visibility_rules": ["$shop_count|4|Melosh"]
             },
             {
                 "name": "Melosh - Item 5",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|5"]
+                "visibility_rules": ["$shop_count|5|Melosh"]
             },
             {
                 "name": "Melosh - Item 6",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|6"]
+                "visibility_rules": ["$shop_count|6|Melosh"]
             },
             {
                 "name": "Melosh - Item 7",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|7"]
+                "visibility_rules": ["$shop_count|7|Melosh"]
             },
             {
                 "name": "Melosh - Item 8",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|8"]
+                "visibility_rules": ["$shop_count|8|Melosh"]
             },
             {
                 "name": "Melosh - Fight",
@@ -351,42 +351,42 @@
             {
                 "name": "Melosh - Extra Item 1",
                 "access_rules": ["Merchant_Extra_TM_Melosh"],
-                "visibility_rules": ["$extra_shop_count|1"]
+                "visibility_rules": ["$extra_shop_count|1|Melosh"]
             },
             {
                 "name": "Melosh - Extra Item 2",
                 "access_rules": ["Merchant_Extra_TM_Melosh"],
-                "visibility_rules": ["$extra_shop_count|2"]
+                "visibility_rules": ["$extra_shop_count|2|Melosh"]
             },
             {
                 "name": "Melosh - Extra Item 3",
                 "access_rules": ["Merchant_Extra_TM_Melosh"],
-                "visibility_rules": ["$extra_shop_count|3"]
+                "visibility_rules": ["$extra_shop_count|3|Melosh"]
             },
             {
                 "name": "Melosh - Extra Item 4",
                 "access_rules": ["Merchant_Extra_TM_Melosh"],
-                "visibility_rules": ["$extra_shop_count|4"]
+                "visibility_rules": ["$extra_shop_count|4|Melosh"]
             },
             {
                 "name": "Melosh - Extra Item 5",
                 "access_rules": ["Merchant_Extra_TM_Melosh"],
-                "visibility_rules": ["$extra_shop_count|5"]
+                "visibility_rules": ["$extra_shop_count|5|Melosh"]
             },
             {
                 "name": "Melosh - Extra Item 6",
                 "access_rules": ["Merchant_Extra_TM_Melosh"],
-                "visibility_rules": ["$extra_shop_count|6"]
+                "visibility_rules": ["$extra_shop_count|6|Melosh"]
             },
             {
                 "name": "Melosh - Extra Item 7",
                 "access_rules": ["Merchant_Extra_TM_Melosh"],
-                "visibility_rules": ["$extra_shop_count|7"]
+                "visibility_rules": ["$extra_shop_count|7|Melosh"]
             },
             {
                 "name": "Melosh - Extra Item 8",
                 "access_rules": ["Merchant_Extra_TM_Melosh"],
-                "visibility_rules": ["$extra_shop_count|8"]
+                "visibility_rules": ["$extra_shop_count|8|Melosh"]
             },
 
 

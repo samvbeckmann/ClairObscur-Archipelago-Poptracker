@@ -18,42 +18,42 @@
             {
                 "name": "Gestral Merchant - Item 1",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|1"]
+                "visibility_rules": ["$shop_count|1|Gestral Merchant"]
             },
             {
                 "name": "Gestral Merchant - Item 2",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|2"]
+                "visibility_rules": ["$shop_count|2|Gestral Merchant"]
             },
             {
                 "name": "Gestral Merchant - Item 3",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|3"]
+                "visibility_rules": ["$shop_count|3|Gestral Merchant"]
             },
             {
                 "name": "Gestral Merchant - Item 4",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|4"]
+                "visibility_rules": ["$shop_count|4|Gestral Merchant"]
             },
             {
                 "name": "Gestral Merchant - Item 5",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|5"]
+                "visibility_rules": ["$shop_count|5|Gestral Merchant"]
             },
             {
                 "name": "Gestral Merchant - Item 6",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|6"]
+                "visibility_rules": ["$shop_count|6|Gestral Merchant"]
             },
             {
                 "name": "Gestral Merchant - Item 7",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|7"]
+                "visibility_rules": ["$shop_count|7|Gestral Merchant"]
             },
             {
                 "name": "Gestral Merchant - Item 8",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|8"]
+                "visibility_rules": ["$shop_count|8|Gestral Merchant"]
             },
             {
                 "name": "Gestral Merchant - Fight",
@@ -63,42 +63,42 @@
             {
                 "name": "Gestral Merchant - Extra Item 1",
                 "access_rules": ["Merchant_Extra_SR_GestralMerchant"],
-                "visibility_rules": ["$extra_shop_count|1"]
+                "visibility_rules": ["$extra_shop_count|1|Gestral Merchant"]
             },
             {
                 "name": "Gestral Merchant - Extra Item 2",
                 "access_rules": ["Merchant_Extra_SR_GestralMerchant"],
-                "visibility_rules": ["$extra_shop_count|2"]
+                "visibility_rules": ["$extra_shop_count|2|Gestral Merchant"]
             },
             {
                 "name": "Gestral Merchant - Extra Item 3",
                 "access_rules": ["Merchant_Extra_SR_GestralMerchant"],
-                "visibility_rules": ["$extra_shop_count|3"]
+                "visibility_rules": ["$extra_shop_count|3|Gestral Merchant"]
             },
             {
                 "name": "Gestral Merchant - Extra Item 4",
                 "access_rules": ["Merchant_Extra_SR_GestralMerchant"],
-                "visibility_rules": ["$extra_shop_count|4"]
+                "visibility_rules": ["$extra_shop_count|4|Gestral Merchant"]
             },
             {
                 "name": "Gestral Merchant - Extra Item 5",
                 "access_rules": ["Merchant_Extra_SR_GestralMerchant"],
-                "visibility_rules": ["$extra_shop_count|5"]
+                "visibility_rules": ["$extra_shop_count|5|Gestral Merchant"]
             },
             {
                 "name": "Gestral Merchant - Extra Item 6",
                 "access_rules": ["Merchant_Extra_SR_GestralMerchant"],
-                "visibility_rules": ["$extra_shop_count|6"]
+                "visibility_rules": ["$extra_shop_count|6|Gestral Merchant"]
             },
             {
                 "name": "Gestral Merchant - Extra Item 7",
                 "access_rules": ["Merchant_Extra_SR_GestralMerchant"],
-                "visibility_rules": ["$extra_shop_count|7"]
+                "visibility_rules": ["$extra_shop_count|7|Gestral Merchant"]
             },
             {
                 "name": "Gestral Merchant - Extra Item 8",
                 "access_rules": ["Merchant_Extra_SR_GestralMerchant"],
-                "visibility_rules": ["$extra_shop_count|8"]
+                "visibility_rules": ["$extra_shop_count|8|Gestral Merchant"]
             }
         ],
         "access_rules": ["$sky_no_pp"],
