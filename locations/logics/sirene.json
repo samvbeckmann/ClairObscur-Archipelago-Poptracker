@@ -155,42 +155,42 @@
             {
                 "name": "Klaudiso - Item 1",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|1"]
+                "visibility_rules": ["$shop_count|1|Klaudiso"]
             },
             {
                 "name": "Klaudiso - Item 2",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|2"]
+                "visibility_rules": ["$shop_count|2|Klaudiso"]
             },
             {
                 "name": "Klaudiso - Item 3",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|3"]
+                "visibility_rules": ["$shop_count|3|Klaudiso"]
             },
             {
                 "name": "Klaudiso - Item 4",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|4"]
+                "visibility_rules": ["$shop_count|4|Klaudiso"]
             },
             {
                 "name": "Klaudiso - Item 5",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|5"]
+                "visibility_rules": ["$shop_count|5|Klaudiso"]
             },
             {
                 "name": "Klaudiso - Item 6",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|6"]
+                "visibility_rules": ["$shop_count|6|Klaudiso"]
             },
             {
                 "name": "Klaudiso - Item 7",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|7"]
+                "visibility_rules": ["$shop_count|7|Klaudiso"]
             },
             {
                 "name": "Klaudiso - Item 8",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|8"]
+                "visibility_rules": ["$shop_count|8|Klaudiso"]
             },
             {
                 "name": "Klaudiso - Fight",
@@ -200,42 +200,42 @@
             {
                 "name": "Klaudiso - Extra Item 1",
                 "access_rules": ["Merchant_Extra_SIR_Klaudiso"],
-                "visibility_rules": ["$extra_shop_count|1"]
+                "visibility_rules": ["$extra_shop_count|1|Klaudiso"]
             },
             {
                 "name": "Klaudiso - Extra Item 2",
                 "access_rules": ["Merchant_Extra_SIR_Klaudiso"],
-                "visibility_rules": ["$extra_shop_count|2"]
+                "visibility_rules": ["$extra_shop_count|2|Klaudiso"]
             },
             {
                 "name": "Klaudiso - Extra Item 3",
                 "access_rules": ["Merchant_Extra_SIR_Klaudiso"],
-                "visibility_rules": ["$extra_shop_count|3"]
+                "visibility_rules": ["$extra_shop_count|3|Klaudiso"]
             },
             {
                 "name": "Klaudiso - Extra Item 4",
                 "access_rules": ["Merchant_Extra_SIR_Klaudiso"],
-                "visibility_rules": ["$extra_shop_count|4"]
+                "visibility_rules": ["$extra_shop_count|4|Klaudiso"]
             },
             {
                 "name": "Klaudiso - Extra Item 5",
                 "access_rules": ["Merchant_Extra_SIR_Klaudiso"],
-                "visibility_rules": ["$extra_shop_count|5"]
+                "visibility_rules": ["$extra_shop_count|5|Klaudiso"]
             },
             {
                 "name": "Klaudiso - Extra Item 6",
                 "access_rules": ["Merchant_Extra_SIR_Klaudiso"],
-                "visibility_rules": ["$extra_shop_count|6"]
+                "visibility_rules": ["$extra_shop_count|6|Klaudiso"]
             },
             {
                 "name": "Klaudiso - Extra Item 7",
                 "access_rules": ["Merchant_Extra_SIR_Klaudiso"],
-                "visibility_rules": ["$extra_shop_count|7"]
+                "visibility_rules": ["$extra_shop_count|7|Klaudiso"]
             },
             {
                 "name": "Klaudiso - Extra Item 8",
                 "access_rules": ["Merchant_Extra_SIR_Klaudiso"],
-                "visibility_rules": ["$extra_shop_count|8"]
+                "visibility_rules": ["$extra_shop_count|8|Klaudiso"]
             },
 
 

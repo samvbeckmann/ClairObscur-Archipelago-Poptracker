@@ -161,6 +161,9 @@ function apply_slot_data(slot_data)
 	-- Progressive Weapon/Pictos Upgrades: level reached with 0, 1, 2... upgrades
 	UPGRADE_LEVELS = slot_data["upgrade_levels"]
 
+	-- Shopsanity: each shop's size is the length of its price lists (Randomize Shop Sizes)
+	SHOP_SIZES = slot_data["shops"]
+
 	local goal_options = options['goal']
 	local goal_tier = getHighestGoalTier(goal_options)
 	if goal_tier == nil then

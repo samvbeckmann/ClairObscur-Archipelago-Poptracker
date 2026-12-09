@@ -85,42 +85,42 @@
             {
                 "name": "Anthonypo - Item 1",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|1"]
+                "visibility_rules": ["$shop_count|1|Anthonypo"]
             },
             {
                 "name": "Anthonypo - Item 2",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|2"]
+                "visibility_rules": ["$shop_count|2|Anthonypo"]
             },
             {
                 "name": "Anthonypo - Item 3",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|3"]
+                "visibility_rules": ["$shop_count|3|Anthonypo"]
             },
             {
                 "name": "Anthonypo - Item 4",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|4"]
+                "visibility_rules": ["$shop_count|4|Anthonypo"]
             },
             {
                 "name": "Anthonypo - Item 5",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|5"]
+                "visibility_rules": ["$shop_count|5|Anthonypo"]
             },
             {
                 "name": "Anthonypo - Item 6",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|6"]
+                "visibility_rules": ["$shop_count|6|Anthonypo"]
             },
             {
                 "name": "Anthonypo - Item 7",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|7"]
+                "visibility_rules": ["$shop_count|7|Anthonypo"]
             },
             {
                 "name": "Anthonypo - Item 8",
                 "access_rules": [],
-                "visibility_rules": ["$shop_count|8"]
+                "visibility_rules": ["$shop_count|8|Anthonypo"]
             },
             {
                 "name": "Anthonypo - Fight",
@@ -130,42 +130,42 @@
             {
                 "name": "Anthonypo - Extra Item 1",
                 "access_rules": ["Merchant_Extra_ENS_Anthonypo"],
-                "visibility_rules": ["$extra_shop_count|1"]
+                "visibility_rules": ["$extra_shop_count|1|Anthonypo"]
             },
             {
                 "name": "Anthonypo - Extra Item 2",
                 "access_rules": ["Merchant_Extra_ENS_Anthonypo"],
-                "visibility_rules": ["$extra_shop_count|2"]
+                "visibility_rules": ["$extra_shop_count|2|Anthonypo"]
             },
             {
                 "name": "Anthonypo - Extra Item 3",
                 "access_rules": ["Merchant_Extra_ENS_Anthonypo"],
-                "visibility_rules": ["$extra_shop_count|3"]
+                "visibility_rules": ["$extra_shop_count|3|Anthonypo"]
             },
             {
                 "name": "Anthonypo - Extra Item 4",
                 "access_rules": ["Merchant_Extra_ENS_Anthonypo"],
-                "visibility_rules": ["$extra_shop_count|4"]
+                "visibility_rules": ["$extra_shop_count|4|Anthonypo"]
             },
             {
                 "name": "Anthonypo - Extra Item 5",
                 "access_rules": ["Merchant_Extra_ENS_Anthonypo"],
-                "visibility_rules": ["$extra_shop_count|5"]
+                "visibility_rules": ["$extra_shop_count|5|Anthonypo"]
             },
             {
                 "name": "Anthonypo - Extra Item 6",
                 "access_rules": ["Merchant_Extra_ENS_Anthonypo"],
-                "visibility_rules": ["$extra_shop_count|6"]
+                "visibility_rules": ["$extra_shop_count|6|Anthonypo"]
             },
             {
                 "name": "Anthonypo - Extra Item 7",
                 "access_rules": ["Merchant_Extra_ENS_Anthonypo"],
-                "visibility_rules": ["$extra_shop_count|7"]
+                "visibility_rules": ["$extra_shop_count|7|Anthonypo"]
             },
             {
                 "name": "Anthonypo - Extra Item 8",
                 "access_rules": ["Merchant_Extra_ENS_Anthonypo"],
-                "visibility_rules": ["$extra_shop_count|8"]
+                "visibility_rules": ["$extra_shop_count|8|Anthonypo"]
             },
 
 

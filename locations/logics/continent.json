@@ -461,762 +461,762 @@
             {
                 "name": "Blabary - Item 1",
                 "access_rules": ["$firstcont_north","FlyingWaters,[$calculate_picto_count_from_level|3]"],
-                "visibility_rules": ["$shop_count|1"]
+                "visibility_rules": ["$shop_count|1|Blabary"]
             },
             {
                 "name": "Blabary - Item 2",
                 "access_rules": ["$firstcont_north","FlyingWaters,[$calculate_picto_count_from_level|3]"],
-                "visibility_rules": ["$shop_count|2"]
+                "visibility_rules": ["$shop_count|2|Blabary"]
             },
             {
                 "name": "Blabary - Item 3",
                 "access_rules": ["$firstcont_north","FlyingWaters,[$calculate_picto_count_from_level|3]"],
-                "visibility_rules": ["$shop_count|3"]
+                "visibility_rules": ["$shop_count|3|Blabary"]
             },
             {
                 "name": "Blabary - Item 4",
                 "access_rules": ["$firstcont_north","FlyingWaters,[$calculate_picto_count_from_level|3]"],
-                "visibility_rules": ["$shop_count|4"]
+                "visibility_rules": ["$shop_count|4|Blabary"]
             },
             {
                 "name": "Blabary - Item 5",
                 "access_rules": ["$firstcont_north","FlyingWaters,[$calculate_picto_count_from_level|3]"],
-                "visibility_rules": ["$shop_count|5"]
+                "visibility_rules": ["$shop_count|5|Blabary"]
             },
             {
                 "name": "Blabary - Item 6",
                 "access_rules": ["$firstcont_north","FlyingWaters,[$calculate_picto_count_from_level|3]"],
-                "visibility_rules": ["$shop_count|6"]
+                "visibility_rules": ["$shop_count|6|Blabary"]
             },
             {
                 "name": "Blabary - Item 7",
                 "access_rules": ["$firstcont_north","FlyingWaters,[$calculate_picto_count_from_level|3]"],
-                "visibility_rules": ["$shop_count|7"]
+                "visibility_rules": ["$shop_count|7|Blabary"]
             },
             {
                 "name": "Blabary - Item 8",
                 "access_rules": ["$firstcont_north","FlyingWaters,[$calculate_picto_count_from_level|3]"],
-                "visibility_rules": ["$shop_count|8"]
+                "visibility_rules": ["$shop_count|8|Blabary"]
             },
             {
                 "name": "Carrabi - Item 1",
                 "access_rules": ["$firstcont_north","FlyingWaters,[$calculate_picto_count_from_level|3]"],
-                "visibility_rules": ["$shop_count|1"]
+                "visibility_rules": ["$shop_count|1|Carrabi"]
             },
             {
                 "name": "Carrabi - Item 2",
                 "access_rules": ["$firstcont_north","FlyingWaters,[$calculate_picto_count_from_level|3]"],
-                "visibility_rules": ["$shop_count|2"]
+                "visibility_rules": ["$shop_count|2|Carrabi"]
             },
             {
                 "name": "Carrabi - Item 3",
                 "access_rules": ["$firstcont_north","FlyingWaters,[$calculate_picto_count_from_level|3]"],
-                "visibility_rules": ["$shop_count|3"]
+                "visibility_rules": ["$shop_count|3|Carrabi"]
             },
             {
                 "name": "Carrabi - Item 4",
                 "access_rules": ["$firstcont_north","FlyingWaters,[$calculate_picto_count_from_level|3]"],
-                "visibility_rules": ["$shop_count|4"]
+                "visibility_rules": ["$shop_count|4|Carrabi"]
             },
             {
                 "name": "Carrabi - Item 5",
                 "access_rules": ["$firstcont_north","FlyingWaters,[$calculate_picto_count_from_level|3]"],
-                "visibility_rules": ["$shop_count|5"]
+                "visibility_rules": ["$shop_count|5|Carrabi"]
             },
             {
                 "name": "Carrabi - Item 6",
                 "access_rules": ["$firstcont_north","FlyingWaters,[$calculate_picto_count_from_level|3]"],
-                "visibility_rules": ["$shop_count|6"]
+                "visibility_rules": ["$shop_count|6|Carrabi"]
             },
             {
                 "name": "Carrabi - Item 7",
                 "access_rules": ["$firstcont_north","FlyingWaters,[$calculate_picto_count_from_level|3]"],
-                "visibility_rules": ["$shop_count|7"]
+                "visibility_rules": ["$shop_count|7|Carrabi"]
             },
             {
                 "name": "Carrabi - Item 8",
                 "access_rules": ["$firstcont_north","FlyingWaters,[$calculate_picto_count_from_level|3]"],
-                "visibility_rules": ["$shop_count|8"]
+                "visibility_rules": ["$shop_count|8|Carrabi"]
             },
             {
                 "name": "Jumeliba - Item 1",
                 "access_rules": ["$firstcont_north_and_esquie","FlyingWaters,esquie,[$calculate_picto_count_from_level|3]"],
-                "visibility_rules": ["$shop_count|1"]
+                "visibility_rules": ["$shop_count|1|Jumeliba"]
             },
             {
                 "name": "Jumeliba - Item 2",
                 "access_rules": ["$firstcont_north_and_esquie","FlyingWaters,esquie,[$calculate_picto_count_from_level|3]"],
-                "visibility_rules": ["$shop_count|2"]
+                "visibility_rules": ["$shop_count|2|Jumeliba"]
             },
             {
                 "name": "Jumeliba - Item 3",
                 "access_rules": ["$firstcont_north_and_esquie","FlyingWaters,esquie,[$calculate_picto_count_from_level|3]"],
-                "visibility_rules": ["$shop_count|3"]
+                "visibility_rules": ["$shop_count|3|Jumeliba"]
             },
             {
                 "name": "Jumeliba - Item 4",
                 "access_rules": ["$firstcont_north_and_esquie","FlyingWaters,esquie,[$calculate_picto_count_from_level|3]"],
-                "visibility_rules": ["$shop_count|4"]
+                "visibility_rules": ["$shop_count|4|Jumeliba"]
             },
             {
                 "name": "Jumeliba - Item 5",
                 "access_rules": ["$firstcont_north_and_esquie","FlyingWaters,esquie,[$calculate_picto_count_from_level|3]"],
-                "visibility_rules": ["$shop_count|5"]
+                "visibility_rules": ["$shop_count|5|Jumeliba"]
             },
             {
                 "name": "Jumeliba - Item 6",
                 "access_rules": ["$firstcont_north_and_esquie","FlyingWaters,esquie,[$calculate_picto_count_from_level|3]"],
-                "visibility_rules": ["$shop_count|6"]
+                "visibility_rules": ["$shop_count|6|Jumeliba"]
             },
             {
                 "name": "Jumeliba - Item 7",
                 "access_rules": ["$firstcont_north_and_esquie","FlyingWaters,esquie,[$calculate_picto_count_from_level|3]"],
-                "visibility_rules": ["$shop_count|7"]
+                "visibility_rules": ["$shop_count|7|Jumeliba"]
             },
             {
                 "name": "Jumeliba - Item 8",
                 "access_rules": ["$firstcont_north_and_esquie","FlyingWaters,esquie,[$calculate_picto_count_from_level|3]"],
-                "visibility_rules": ["$shop_count|8"]
+                "visibility_rules": ["$shop_count|8|Jumeliba"]
             },
             {
                 "name": "Appla - Item 1",
                 "access_rules": ["$south_sea"],
-                "visibility_rules": ["$shop_count|1"]
+                "visibility_rules": ["$shop_count|1|Appla"]
             },
             {
                 "name": "Appla - Item 2",
                 "access_rules": ["$south_sea"],
-                "visibility_rules": ["$shop_count|2"]
+                "visibility_rules": ["$shop_count|2|Appla"]
             },
             {
                 "name": "Appla - Item 3",
                 "access_rules": ["$south_sea"],
-                "visibility_rules": ["$shop_count|3"]
+                "visibility_rules": ["$shop_count|3|Appla"]
             },
             {
                 "name": "Appla - Item 4",
                 "access_rules": ["$south_sea"],
-                "visibility_rules": ["$shop_count|4"]
+                "visibility_rules": ["$shop_count|4|Appla"]
             },
             {
                 "name": "Appla - Item 5",
                 "access_rules": ["$south_sea"],
-                "visibility_rules": ["$shop_count|5"]
+                "visibility_rules": ["$shop_count|5|Appla"]
             },
             {
                 "name": "Appla - Item 6",
                 "access_rules": ["$south_sea"],
-                "visibility_rules": ["$shop_count|6"]
+                "visibility_rules": ["$shop_count|6|Appla"]
             },
             {
                 "name": "Appla - Item 7",
                 "access_rules": ["$south_sea"],
-                "visibility_rules": ["$shop_count|7"]
+                "visibility_rules": ["$shop_count|7|Appla"]
             },
             {
                 "name": "Appla - Item 8",
                 "access_rules": ["$south_sea"],
-                "visibility_rules": ["$shop_count|8"]
+                "visibility_rules": ["$shop_count|8|Appla"]
             },
             {
                 "name": "Colaro - Item 1",
                 "access_rules": ["$south_sea","$firstcont_north_and_esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]","FlyingWaters,esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]"],
-                "visibility_rules": ["$shop_count|1"]
+                "visibility_rules": ["$shop_count|1|Colaro"]
             },
             {
                 "name": "Colaro - Item 2",
                 "access_rules": ["$south_sea","$firstcont_north_and_esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]","FlyingWaters,esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]"],
-                "visibility_rules": ["$shop_count|2"]
+                "visibility_rules": ["$shop_count|2|Colaro"]
             },
             {
                 "name": "Colaro - Item 3",
                 "access_rules": ["$south_sea","$firstcont_north_and_esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]","FlyingWaters,esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]"],
-                "visibility_rules": ["$shop_count|3"]
+                "visibility_rules": ["$shop_count|3|Colaro"]
             },
             {
                 "name": "Colaro - Item 4",
                 "access_rules": ["$south_sea","$firstcont_north_and_esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]","FlyingWaters,esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]"],
-                "visibility_rules": ["$shop_count|4"]
+                "visibility_rules": ["$shop_count|4|Colaro"]
             },
             {
                 "name": "Colaro - Item 5",
                 "access_rules": ["$south_sea","$firstcont_north_and_esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]","FlyingWaters,esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]"],
-                "visibility_rules": ["$shop_count|5"]
+                "visibility_rules": ["$shop_count|5|Colaro"]
             },
             {
                 "name": "Colaro - Item 6",
                 "access_rules": ["$south_sea","$firstcont_north_and_esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]","FlyingWaters,esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]"],
-                "visibility_rules": ["$shop_count|6"]
+                "visibility_rules": ["$shop_count|6|Colaro"]
             },
             {
                 "name": "Colaro - Item 7",
                 "access_rules": ["$south_sea","$firstcont_north_and_esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]","FlyingWaters,esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]"],
-                "visibility_rules": ["$shop_count|7"]
+                "visibility_rules": ["$shop_count|7|Colaro"]
             },
             {
                 "name": "Colaro - Item 8",
                 "access_rules": ["$south_sea","$firstcont_north_and_esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]","FlyingWaters,esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]"],
-                "visibility_rules": ["$shop_count|8"]
+                "visibility_rules": ["$shop_count|8|Colaro"]
             },
             {
                 "name": "Geranjo - Item 1",
                 "access_rules": ["$south_sea"],
-                "visibility_rules": ["$shop_count|1"]
+                "visibility_rules": ["$shop_count|1|Geranjo"]
             },
             {
                 "name": "Geranjo - Item 2",
                 "access_rules": ["$south_sea"],
-                "visibility_rules": ["$shop_count|2"]
+                "visibility_rules": ["$shop_count|2|Geranjo"]
             },
             {
                 "name": "Geranjo - Item 3",
                 "access_rules": ["$south_sea"],
-                "visibility_rules": ["$shop_count|3"]
+                "visibility_rules": ["$shop_count|3|Geranjo"]
             },
             {
                 "name": "Geranjo - Item 4",
                 "access_rules": ["$south_sea"],
-                "visibility_rules": ["$shop_count|4"]
+                "visibility_rules": ["$shop_count|4|Geranjo"]
             },
             {
                 "name": "Geranjo - Item 5",
                 "access_rules": ["$south_sea"],
-                "visibility_rules": ["$shop_count|5"]
+                "visibility_rules": ["$shop_count|5|Geranjo"]
             },
             {
                 "name": "Geranjo - Item 6",
                 "access_rules": ["$south_sea"],
-                "visibility_rules": ["$shop_count|6"]
+                "visibility_rules": ["$shop_count|6|Geranjo"]
             },
             {
                 "name": "Geranjo - Item 7",
                 "access_rules": ["$south_sea"],
-                "visibility_rules": ["$shop_count|7"]
+                "visibility_rules": ["$shop_count|7|Geranjo"]
             },
             {
                 "name": "Geranjo - Item 8",
                 "access_rules": ["$south_sea"],
-                "visibility_rules": ["$shop_count|8"]
+                "visibility_rules": ["$shop_count|8|Geranjo"]
             },
             {
                 "name": "Chic Gestral Merchant - Item 1",
                 "access_rules": ["$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
-                "visibility_rules": ["$shop_count|1"]
+                "visibility_rules": ["$shop_count|1|Chic Gestral Merchant"]
             },
             {
                 "name": "Chic Gestral Merchant - Item 2",
                 "access_rules": ["$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
-                "visibility_rules": ["$shop_count|2"]
+                "visibility_rules": ["$shop_count|2|Chic Gestral Merchant"]
             },
             {
                 "name": "Chic Gestral Merchant - Item 3",
                 "access_rules": ["$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
-                "visibility_rules": ["$shop_count|3"]
+                "visibility_rules": ["$shop_count|3|Chic Gestral Merchant"]
             },
             {
                 "name": "Chic Gestral Merchant - Item 4",
                 "access_rules": ["$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
-                "visibility_rules": ["$shop_count|4"]
+                "visibility_rules": ["$shop_count|4|Chic Gestral Merchant"]
             },
             {
                 "name": "Chic Gestral Merchant - Item 5",
                 "access_rules": ["$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
-                "visibility_rules": ["$shop_count|5"]
+                "visibility_rules": ["$shop_count|5|Chic Gestral Merchant"]
             },
             {
                 "name": "Chic Gestral Merchant - Item 6",
                 "access_rules": ["$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
-                "visibility_rules": ["$shop_count|6"]
+                "visibility_rules": ["$shop_count|6|Chic Gestral Merchant"]
             },
             {
                 "name": "Chic Gestral Merchant - Item 7",
                 "access_rules": ["$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
-                "visibility_rules": ["$shop_count|7"]
+                "visibility_rules": ["$shop_count|7|Chic Gestral Merchant"]
             },
             {
                 "name": "Chic Gestral Merchant - Item 8",
                 "access_rules": ["$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
-                "visibility_rules": ["$shop_count|8"]
+                "visibility_rules": ["$shop_count|8|Chic Gestral Merchant"]
             },
             {
                 "name": "Pecha - Item 1",
                 "access_rules": ["$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
-                "visibility_rules": ["$shop_count|1"]
+                "visibility_rules": ["$shop_count|1|Pecha"]
             },
             {
                 "name": "Pecha - Item 2",
                 "access_rules": ["$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
-                "visibility_rules": ["$shop_count|2"]
+                "visibility_rules": ["$shop_count|2|Pecha"]
             },
             {
                 "name": "Pecha - Item 3",
                 "access_rules": ["$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
-                "visibility_rules": ["$shop_count|3"]
+                "visibility_rules": ["$shop_count|3|Pecha"]
             },
             {
                 "name": "Pecha - Item 4",
                 "access_rules": ["$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
-                "visibility_rules": ["$shop_count|4"]
+                "visibility_rules": ["$shop_count|4|Pecha"]
             },
             {
                 "name": "Pecha - Item 5",
                 "access_rules": ["$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
-                "visibility_rules": ["$shop_count|5"]
+                "visibility_rules": ["$shop_count|5|Pecha"]
             },
             {
                 "name": "Pecha - Item 6",
                 "access_rules": ["$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
-                "visibility_rules": ["$shop_count|6"]
+                "visibility_rules": ["$shop_count|6|Pecha"]
             },
             {
                 "name": "Pecha - Item 7",
                 "access_rules": ["$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
-                "visibility_rules": ["$shop_count|7"]
+                "visibility_rules": ["$shop_count|7|Pecha"]
             },
             {
                 "name": "Pecha - Item 8",
                 "access_rules": ["$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
-                "visibility_rules": ["$shop_count|8"]
+                "visibility_rules": ["$shop_count|8|Pecha"]
             },
             {
                 "name": "Strabami - Item 1",
                 "access_rules": ["$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
-                "visibility_rules": ["$shop_count|1"]
+                "visibility_rules": ["$shop_count|1|Strabami"]
             },
             {
                 "name": "Strabami - Item 2",
                 "access_rules": ["$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
-                "visibility_rules": ["$shop_count|2"]
+                "visibility_rules": ["$shop_count|2|Strabami"]
             },
             {
                 "name": "Strabami - Item 3",
                 "access_rules": ["$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
-                "visibility_rules": ["$shop_count|3"]
+                "visibility_rules": ["$shop_count|3|Strabami"]
             },
             {
                 "name": "Strabami - Item 4",
                 "access_rules": ["$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
-                "visibility_rules": ["$shop_count|4"]
+                "visibility_rules": ["$shop_count|4|Strabami"]
             },
             {
                 "name": "Strabami - Item 5",
                 "access_rules": ["$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
-                "visibility_rules": ["$shop_count|5"]
+                "visibility_rules": ["$shop_count|5|Strabami"]
             },
             {
                 "name": "Strabami - Item 6",
                 "access_rules": ["$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
-                "visibility_rules": ["$shop_count|6"]
+                "visibility_rules": ["$shop_count|6|Strabami"]
             },
             {
                 "name": "Strabami - Item 7",
                 "access_rules": ["$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
-                "visibility_rules": ["$shop_count|7"]
+                "visibility_rules": ["$shop_count|7|Strabami"]
             },
             {
                 "name": "Strabami - Item 8",
                 "access_rules": ["$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
-                "visibility_rules": ["$shop_count|8"]
+                "visibility_rules": ["$shop_count|8|Strabami"]
             },
             {
                 "name": "Blakora - Item 1",
                 "access_rules": ["$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
-                "visibility_rules": ["$shop_count|1"]
+                "visibility_rules": ["$shop_count|1|Blakora"]
             },
             {
                 "name": "Blakora - Item 2",
                 "access_rules": ["$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
-                "visibility_rules": ["$shop_count|2"]
+                "visibility_rules": ["$shop_count|2|Blakora"]
             },
             {
                 "name": "Blakora - Item 3",
                 "access_rules": ["$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
-                "visibility_rules": ["$shop_count|3"]
+                "visibility_rules": ["$shop_count|3|Blakora"]
             },
             {
                 "name": "Blakora - Item 4",
                 "access_rules": ["$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
-                "visibility_rules": ["$shop_count|4"]
+                "visibility_rules": ["$shop_count|4|Blakora"]
             },
             {
                 "name": "Blakora - Item 5",
                 "access_rules": ["$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
-                "visibility_rules": ["$shop_count|5"]
+                "visibility_rules": ["$shop_count|5|Blakora"]
             },
             {
                 "name": "Blakora - Item 6",
                 "access_rules": ["$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
-                "visibility_rules": ["$shop_count|6"]
+                "visibility_rules": ["$shop_count|6|Blakora"]
             },
             {
                 "name": "Blakora - Item 7",
                 "access_rules": ["$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
-                "visibility_rules": ["$shop_count|7"]
+                "visibility_rules": ["$shop_count|7|Blakora"]
             },
             {
                 "name": "Blakora - Item 8",
                 "access_rules": ["$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
-                "visibility_rules": ["$shop_count|8"]
+                "visibility_rules": ["$shop_count|8|Blakora"]
             },
             {
                 "name": "Carnovi - Item 1",
                 "access_rules": ["$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
-                "visibility_rules": ["$shop_count|1"]
+                "visibility_rules": ["$shop_count|1|Carnovi"]
             },
             {
                 "name": "Carnovi - Item 2",
                 "access_rules": ["$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
-                "visibility_rules": ["$shop_count|2"]
+                "visibility_rules": ["$shop_count|2|Carnovi"]
             },
             {
                 "name": "Carnovi - Item 3",
                 "access_rules": ["$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
-                "visibility_rules": ["$shop_count|3"]
+                "visibility_rules": ["$shop_count|3|Carnovi"]
             },
             {
                 "name": "Carnovi - Item 4",
                 "access_rules": ["$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
-                "visibility_rules": ["$shop_count|4"]
+                "visibility_rules": ["$shop_count|4|Carnovi"]
             },
             {
                 "name": "Carnovi - Item 5",
                 "access_rules": ["$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
-                "visibility_rules": ["$shop_count|5"]
+                "visibility_rules": ["$shop_count|5|Carnovi"]
             },
             {
                 "name": "Carnovi - Item 6",
                 "access_rules": ["$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
-                "visibility_rules": ["$shop_count|6"]
+                "visibility_rules": ["$shop_count|6|Carnovi"]
             },
             {
                 "name": "Carnovi - Item 7",
                 "access_rules": ["$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
-                "visibility_rules": ["$shop_count|7"]
+                "visibility_rules": ["$shop_count|7|Carnovi"]
             },
             {
                 "name": "Carnovi - Item 8",
                 "access_rules": ["$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
-                "visibility_rules": ["$shop_count|8"]
+                "visibility_rules": ["$shop_count|8|Carnovi"]
             },
             {
                 "name": "Papasso - Item 1",
                 "access_rules": ["$north_sea"],
-                "visibility_rules": ["$shop_count|1"]
+                "visibility_rules": ["$shop_count|1|Papasso"]
             },
             {
                 "name": "Papasso - Item 2",
                 "access_rules": ["$north_sea"],
-                "visibility_rules": ["$shop_count|2"]
+                "visibility_rules": ["$shop_count|2|Papasso"]
             },
             {
                 "name": "Papasso - Item 3",
                 "access_rules": ["$north_sea"],
-                "visibility_rules": ["$shop_count|3"]
+                "visibility_rules": ["$shop_count|3|Papasso"]
             },
             {
                 "name": "Papasso - Item 4",
                 "access_rules": ["$north_sea"],
-                "visibility_rules": ["$shop_count|4"]
+                "visibility_rules": ["$shop_count|4|Papasso"]
             },
             {
                 "name": "Papasso - Item 5",
                 "access_rules": ["$north_sea"],
-                "visibility_rules": ["$shop_count|5"]
+                "visibility_rules": ["$shop_count|5|Papasso"]
             },
             {
                 "name": "Papasso - Item 6",
                 "access_rules": ["$north_sea"],
-                "visibility_rules": ["$shop_count|6"]
+                "visibility_rules": ["$shop_count|6|Papasso"]
             },
             {
                 "name": "Papasso - Item 7",
                 "access_rules": ["$north_sea"],
-                "visibility_rules": ["$shop_count|7"]
+                "visibility_rules": ["$shop_count|7|Papasso"]
             },
             {
                 "name": "Papasso - Item 8",
                 "access_rules": ["$north_sea"],
-                "visibility_rules": ["$shop_count|8"]
+                "visibility_rules": ["$shop_count|8|Papasso"]
             },
             {
                 "name": "Rederi - Item 1",
                 "access_rules": ["$north_sea"],
-                "visibility_rules": ["$shop_count|1"]
+                "visibility_rules": ["$shop_count|1|Rederi"]
             },
             {
                 "name": "Rederi - Item 2",
                 "access_rules": ["$north_sea"],
-                "visibility_rules": ["$shop_count|2"]
+                "visibility_rules": ["$shop_count|2|Rederi"]
             },
             {
                 "name": "Rederi - Item 3",
                 "access_rules": ["$north_sea"],
-                "visibility_rules": ["$shop_count|3"]
+                "visibility_rules": ["$shop_count|3|Rederi"]
             },
             {
                 "name": "Rederi - Item 4",
                 "access_rules": ["$north_sea"],
-                "visibility_rules": ["$shop_count|4"]
+                "visibility_rules": ["$shop_count|4|Rederi"]
             },
             {
                 "name": "Rederi - Item 5",
                 "access_rules": ["$north_sea"],
-                "visibility_rules": ["$shop_count|5"]
+                "visibility_rules": ["$shop_count|5|Rederi"]
             },
             {
                 "name": "Rederi - Item 6",
                 "access_rules": ["$north_sea"],
-                "visibility_rules": ["$shop_count|6"]
+                "visibility_rules": ["$shop_count|6|Rederi"]
             },
             {
                 "name": "Rederi - Item 7",
                 "access_rules": ["$north_sea"],
-                "visibility_rules": ["$shop_count|7"]
+                "visibility_rules": ["$shop_count|7|Rederi"]
             },
             {
                 "name": "Rederi - Item 8",
                 "access_rules": ["$north_sea"],
-                "visibility_rules": ["$shop_count|8"]
+                "visibility_rules": ["$shop_count|8|Rederi"]
             },
             {
                 "name": "Granasori - Item 1",
                 "access_rules": ["$north_sea"],
-                "visibility_rules": ["$shop_count|1"]
+                "visibility_rules": ["$shop_count|1|Granasori"]
             },
             {
                 "name": "Granasori - Item 2",
                 "access_rules": ["$north_sea"],
-                "visibility_rules": ["$shop_count|2"]
+                "visibility_rules": ["$shop_count|2|Granasori"]
             },
             {
                 "name": "Granasori - Item 3",
                 "access_rules": ["$north_sea"],
-                "visibility_rules": ["$shop_count|3"]
+                "visibility_rules": ["$shop_count|3|Granasori"]
             },
             {
                 "name": "Granasori - Item 4",
                 "access_rules": ["$north_sea"],
-                "visibility_rules": ["$shop_count|4"]
+                "visibility_rules": ["$shop_count|4|Granasori"]
             },
             {
                 "name": "Granasori - Item 5",
                 "access_rules": ["$north_sea"],
-                "visibility_rules": ["$shop_count|5"]
+                "visibility_rules": ["$shop_count|5|Granasori"]
             },
             {
                 "name": "Granasori - Item 6",
                 "access_rules": ["$north_sea"],
-                "visibility_rules": ["$shop_count|6"]
+                "visibility_rules": ["$shop_count|6|Granasori"]
             },
             {
                 "name": "Granasori - Item 7",
                 "access_rules": ["$north_sea"],
-                "visibility_rules": ["$shop_count|7"]
+                "visibility_rules": ["$shop_count|7|Granasori"]
             },
             {
                 "name": "Granasori - Item 8",
                 "access_rules": ["$north_sea"],
-                "visibility_rules": ["$shop_count|8"]
+                "visibility_rules": ["$shop_count|8|Granasori"]
             },
             {
                 "name": "Rubiju - Item 1",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|1"]
+                "visibility_rules": ["$shop_count|1|Rubiju"]
             },
             {
                 "name": "Rubiju - Item 2",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|2"]
+                "visibility_rules": ["$shop_count|2|Rubiju"]
             },
             {
                 "name": "Rubiju - Item 3",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|3"]
+                "visibility_rules": ["$shop_count|3|Rubiju"]
             },
             {
                 "name": "Rubiju - Item 4",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|4"]
+                "visibility_rules": ["$shop_count|4|Rubiju"]
             },
             {
                 "name": "Rubiju - Item 5",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|5"]
+                "visibility_rules": ["$shop_count|5|Rubiju"]
             },
             {
                 "name": "Rubiju - Item 6",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|6"]
+                "visibility_rules": ["$shop_count|6|Rubiju"]
             },
             {
                 "name": "Rubiju - Item 7",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|7"]
+                "visibility_rules": ["$shop_count|7|Rubiju"]
             },
             {
                 "name": "Rubiju - Item 8",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|8"]
+                "visibility_rules": ["$shop_count|8|Rubiju"]
             },
             {
                 "name": "Lucaroparfé - Item 1",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|1"]
+                "visibility_rules": ["$shop_count|1|Lucaroparfé"]
             },
             {
                 "name": "Lucaroparfé - Item 2",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|2"]
+                "visibility_rules": ["$shop_count|2|Lucaroparfé"]
             },
             {
                 "name": "Lucaroparfé - Item 3",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|3"]
+                "visibility_rules": ["$shop_count|3|Lucaroparfé"]
             },
             {
                 "name": "Lucaroparfé - Item 4",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|4"]
+                "visibility_rules": ["$shop_count|4|Lucaroparfé"]
             },
             {
                 "name": "Lucaroparfé - Item 5",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|5"]
+                "visibility_rules": ["$shop_count|5|Lucaroparfé"]
             },
             {
                 "name": "Lucaroparfé - Item 6",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|6"]
+                "visibility_rules": ["$shop_count|6|Lucaroparfé"]
             },
             {
                 "name": "Lucaroparfé - Item 7",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|7"]
+                "visibility_rules": ["$shop_count|7|Lucaroparfé"]
             },
             {
                 "name": "Lucaroparfé - Item 8",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|8"]
+                "visibility_rules": ["$shop_count|8|Lucaroparfé"]
             },
             {
                 "name": "Citrelo - Item 1",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|1"]
+                "visibility_rules": ["$shop_count|1|Citrelo"]
             },
             {
                 "name": "Citrelo - Item 2",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|2"]
+                "visibility_rules": ["$shop_count|2|Citrelo"]
             },
             {
                 "name": "Citrelo - Item 3",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|3"]
+                "visibility_rules": ["$shop_count|3|Citrelo"]
             },
             {
                 "name": "Citrelo - Item 4",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|4"]
+                "visibility_rules": ["$shop_count|4|Citrelo"]
             },
             {
                 "name": "Citrelo - Item 5",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|5"]
+                "visibility_rules": ["$shop_count|5|Citrelo"]
             },
             {
                 "name": "Citrelo - Item 6",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|6"]
+                "visibility_rules": ["$shop_count|6|Citrelo"]
             },
             {
                 "name": "Citrelo - Item 7",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|7"]
+                "visibility_rules": ["$shop_count|7|Citrelo"]
             },
             {
                 "name": "Citrelo - Item 8",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|8"]
+                "visibility_rules": ["$shop_count|8|Citrelo"]
             },
             {
                 "name": "Pearo - Item 1",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|1"]
+                "visibility_rules": ["$shop_count|1|Pearo"]
             },
             {
                 "name": "Pearo - Item 2",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|2"]
+                "visibility_rules": ["$shop_count|2|Pearo"]
             },
             {
                 "name": "Pearo - Item 3",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|3"]
+                "visibility_rules": ["$shop_count|3|Pearo"]
             },
             {
                 "name": "Pearo - Item 4",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|4"]
+                "visibility_rules": ["$shop_count|4|Pearo"]
             },
             {
                 "name": "Pearo - Item 5",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|5"]
+                "visibility_rules": ["$shop_count|5|Pearo"]
             },
             {
                 "name": "Pearo - Item 6",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|6"]
+                "visibility_rules": ["$shop_count|6|Pearo"]
             },
             {
                 "name": "Pearo - Item 7",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|7"]
+                "visibility_rules": ["$shop_count|7|Pearo"]
             },
             {
                 "name": "Pearo - Item 8",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|8"]
+                "visibility_rules": ["$shop_count|8|Pearo"]
             },
             {
                 "name": "Sodasso - Item 1",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|1"]
+                "visibility_rules": ["$shop_count|1|Sodasso"]
             },
             {
                 "name": "Sodasso - Item 2",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|2"]
+                "visibility_rules": ["$shop_count|2|Sodasso"]
             },
             {
                 "name": "Sodasso - Item 3",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|3"]
+                "visibility_rules": ["$shop_count|3|Sodasso"]
             },
             {
                 "name": "Sodasso - Item 4",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|4"]
+                "visibility_rules": ["$shop_count|4|Sodasso"]
             },
             {
                 "name": "Sodasso - Item 5",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|5"]
+                "visibility_rules": ["$shop_count|5|Sodasso"]
             },
             {
                 "name": "Sodasso - Item 6",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|6"]
+                "visibility_rules": ["$shop_count|6|Sodasso"]
             },
             {
                 "name": "Sodasso - Item 7",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|7"]
+                "visibility_rules": ["$shop_count|7|Sodasso"]
             },
             {
                 "name": "Sodasso - Item 8",
                 "access_rules": ["$sky_no_pp"],
-                "visibility_rules": ["$shop_count|8"]
+                "visibility_rules": ["$shop_count|8|Sodasso"]
             },
 
 
