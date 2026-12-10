@@ -200,8 +200,9 @@ function apply_slot_data(slot_data)
 	local goalRequirementItem = Tracker:FindObjectForCode("goal_requirement")
 	goalRequirementItem.CurrentStage = goalRequirement
 
-	-- Characters not shuffled: the player has them all from the start
-	if not option_on(options['char_shuffle']) then
+	-- Characters not shuffled: count them all as owned, like the apworld (The Chosen Path has its own rule)
+	CHAR_SHUFFLE = option_on(options['char_shuffle'])
+	if not CHAR_SHUFFLE then
 		for _, character in ipairs({"Gustave", "Maelle", "Lune", "Sciel", "Monoco", "Verso"}) do
 			Tracker:FindObjectForCode(character).Active = true
 		end
