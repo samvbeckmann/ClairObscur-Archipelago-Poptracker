@@ -433,7 +433,7 @@
             },
             {
                 "name": "Sprong",
-                "access_rules": ["$south_sea,[paintedpower],[$calculate_picto_count_from_level|24]"],
+                "access_rules": ["$sky_no_pp,[$calculate_picto_count_from_level|24]"],
                 "visibility_rules": ["$should_endgame_location_be_visible|24"]
             },
             {
