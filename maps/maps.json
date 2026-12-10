@@ -1,21 +1,9 @@
 [
   {
-    "name": "South Continent",
+    "name": "Continent",
     "location_size": 20,
     "location_border_thickness": 2,
-    "img": "images/maps/south_continent.png"
-  },
-  {
-    "name": "Middle Continent",
-    "location_size": 24,
-    "location_border_thickness": 2,
-    "img": "images/maps/middle_continent.png"
-  },
-  {
-    "name": "North Continent",
-    "location_size": 20,
-    "location_border_thickness": 2,
-    "img": "images/maps/north_continent.png"
+    "img": "images/maps/world_continent.png"
   },
   {
     "name": "Spring Meadows",

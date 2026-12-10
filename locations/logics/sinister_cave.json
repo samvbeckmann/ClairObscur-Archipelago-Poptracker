@@ -3,7 +3,7 @@
         "name": "Entrance - Sinister Cave",
         "chest_unopened_img": "images/locked.png",
         "chest_opened_img": "images/checked.png",
-        "map_locations": [{"map": "North Continent", "x": 3081, "y": 2095, "shape": "trapezoid"}],
+        "map_locations": [{"map": "Continent", "x": 2476, "y": 1601, "shape": "trapezoid"}],
         "sections": [
             {
                 "name": "Near glowing nevron",
