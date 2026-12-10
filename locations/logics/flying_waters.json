@@ -55,7 +55,7 @@
             },
             {
                 "name": "Lumerian Streets - In Paint Spike",
-                "access_rules": ["paintbreak"]
+                "access_rules": ["PaintBreak"]
             },
             {
                 "name": "Entrance - In inlet in first room",

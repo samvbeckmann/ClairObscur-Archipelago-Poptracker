@@ -74,7 +74,7 @@
             },
             {
                 "name": "First Continent - Paint spike west of Flying Waters exit",
-                "access_rules": ["paintbreak,$firstcont_north","FlyingWaters,[$calculate_picto_count_from_level|3],paintbreak"]
+                "access_rules": ["PaintBreak,$firstcont_north","FlyingWaters,[$calculate_picto_count_from_level|3],PaintBreak"]
             },
             {
                 "name": "First Continent - Ruins between Gestral Village and Stone Wave Cliffs",
@@ -98,7 +98,7 @@
             },
             {
                 "name": "First Continent - Paint spike outside Gestral Village rock wall",
-                "access_rules": ["paintbreak,$firstcont_north","FlyingWaters,[$calculate_picto_count_from_level|3],paintbreak"]
+                "access_rules": ["PaintBreak,$firstcont_north","FlyingWaters,[$calculate_picto_count_from_level|3],PaintBreak"]
             },
             {
                 "name": "First Continent - Outside first Gestral Beach",
@@ -110,7 +110,7 @@
             },
             {
                 "name": "First Continent - Paint spike outside Yellow Harvest",
-                "access_rules": ["paintbreak,$firstcont_north_and_esquie","FlyingWaters,[$calculate_picto_count_from_level|3],paintbreak,esquie"]
+                "access_rules": ["PaintBreak,$firstcont_north_and_esquie","FlyingWaters,[$calculate_picto_count_from_level|3],PaintBreak,esquie"]
             },
             {
                 "name": "First Continent - Outside Gestral Village",
@@ -142,7 +142,7 @@
             },
             {
                 "name": "First Continent Sea - Paint spike outside Stone Wave Cliffs Cave",
-                "access_rules": ["paintbreak,$south_sea"]
+                "access_rules": ["PaintBreak,$south_sea"]
             },
             {
                 "name": "First Continent - Near Dark Shores",
@@ -174,7 +174,7 @@
             },
             {
                 "name": "Second Continent - Paint spike far north of Forgotten Battlefield exit",
-                "access_rules": ["$secondcont_south,paintbreak","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8],paintbreak"]
+                "access_rules": ["$secondcont_south,PaintBreak","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8],PaintBreak"]
             },
             {
                 "name": "Second Continent - North of the ruined bridge",
@@ -198,7 +198,7 @@
             },
             {
                 "name": "Second Continent - Paint spike on western plateau",
-                "access_rules": ["$sky_no_pp,paintbreak"]
+                "access_rules": ["$sky_no_pp,PaintBreak"]
             },
             {
                 "name": "Second Continent - Crashed ships next to Forgotten Battlefield",
@@ -238,7 +238,7 @@
             },
             {
                 "name": "North Sea - Paint spike on beach east of Sirene island",
-                "access_rules": ["paintbreak,$north_sea"]
+                "access_rules": ["PaintBreak,$north_sea"]
             },
             {
                 "name": "North Sea - Northeast plateau",
@@ -266,7 +266,7 @@
             },
             {
                 "name": "North Sea - Paint spike on yellow beach",
-                "access_rules": ["$north_sea,paintbreak"]
+                "access_rules": ["$north_sea,PaintBreak"]
             },
             {
                 "name": "Yellow plateau northeast of Frozen Hearts",
@@ -282,7 +282,7 @@
             },
             {
                 "name": "First Continent - Plateau with paint spikes",
-                "access_rules": ["$sky_no_pp,paintbreak"]
+                "access_rules": ["$sky_no_pp,PaintBreak"]
             },
             {
                 "name": "North Sea - Beach on island northeast of Sirene",
@@ -298,7 +298,7 @@
             },
             {
                 "name": "Southeast valley - Paint spike",
-                "access_rules": ["$sky_no_pp,paintbreak"]
+                "access_rules": ["$sky_no_pp,PaintBreak"]
             },
             {
                 "name": "Second Continent - Outside Sacred River",

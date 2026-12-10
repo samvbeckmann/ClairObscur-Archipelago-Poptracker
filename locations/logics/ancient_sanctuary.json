@@ -23,7 +23,7 @@
             },
             {
                 "name": "Gestral Totem - Base of the totem",
-                "access_rules": ["paintbreak"]
+                "access_rules": ["PaintBreak"]
             },
             {
                 "sections":  [{ "ref": "Entrance - Multiple Locations/Ancient Sanctuary or Forgotten Battlefield: Entrance - Across bridge or Fort Ruins - In left ruins near dead end" }],
@@ -48,7 +48,7 @@
             },
             {
                 "name": "Gestral Totem - Ink bottles on the cliff",
-                "access_rules": ["paintbreak"]
+                "access_rules": ["PaintBreak"]
             },
             {
                 "name": "Giant Bell Alley - After boss",
@@ -56,11 +56,11 @@
             },
             {
                 "name": "Gestral Totem - In shallow river",
-                "access_rules": ["paintbreak"]
+                "access_rules": ["PaintBreak"]
             },
             {
                 "name": "Gestral Totem - Jump the gaps",
-                "access_rules": ["paintbreak"]
+                "access_rules": ["PaintBreak"]
             },
             {
                 "name": "Sanctuary Maze - On Expeditioner corpse on path to flag 1 shortcut",
@@ -105,7 +105,7 @@
             },
             {
                 "name": "Flag - Gestral Totem",
-                "access_rules": ["paintbreak"],
+                "access_rules": ["PaintBreak"],
                 "visibility_rules": ["EnableFlags"]
             },
             {

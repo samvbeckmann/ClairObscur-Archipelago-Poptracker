@@ -125,7 +125,7 @@
 
             {
                 "name": "Small Bourgeon: Feed the White Nevron and loot his vomit",
-                "access_rules": ["$firstcont_north,bourgeonskin","FlyingWaters,bourgeonskin,[$calculate_picto_count_from_level|3]"]
+                "access_rules": ["$firstcont_north,BourgeonSkin","FlyingWaters,BourgeonSkin,[$calculate_picto_count_from_level|3]"]
             },
 
             {
