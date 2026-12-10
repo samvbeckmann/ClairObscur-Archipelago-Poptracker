@@ -83,11 +83,6 @@
                 "map_locations":  [{ "map": "Lumiere", "x": 846, "y": 312}]
             },
             {
-                "sections":  [{ "ref": "Entrance - Lumiere/Lumina 5" }],
-                "name":  "Lumina 5",
-                "map_locations":  [{ "map": "Lumiere", "x": 0, "y": 0}]
-            },
-            {
                 "sections":  [{ "ref": "Entrance - Lumiere/Shattered Alley - Behind Chromatic miniboss", "name": "Entrance - Lumiere/Shattered Alley - Behind Chromatic miniboss" }, 
                               { "ref": "Entrance - Lumiere/Shattered Alley - Next to Chromatic miniboss", "name": "Entrance - Lumiere/Shattered Alley - Next to Chromatic miniboss" }],
                 "map_locations":  [{ "map": "Lumiere", "x": 753, "y": 222}]
@@ -121,11 +116,6 @@
                 "sections":  [{ "ref": "Entrance - Lumiere/Opera House - In between buildings" }],
                 "name":  "Opera House - In between buildings",
                 "map_locations":  [{ "map": "Lumiere", "x": 426, "y": 109}]
-            },
-            {
-                "sections":  [{ "ref": "Entrance - Lumiere/Upgrade 6" }],
-                "name":  "Upgrade 6",
-                "map_locations":  [{ "map": "Lumiere", "x": 32, "y": 0}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Lumiere/Opera House - Cliffside overlooking ruined Lumiere" }],
@@ -201,11 +191,6 @@
                 "sections":  [{ "ref": "Entrance - Lumiere/Entrance - Left side near building" }],
                 "name":  "Entrance - Left side near building",
                 "map_locations":  [{ "map": "Lumiere", "x": 1340, "y": 460}]
-            },
-            {
-                "sections":  [{ "ref": "Entrance - Lumiere/Lumiere's Garden - Right side up stairs" }],
-                "name":  "Lumiere's Garden - Right side up stairs",
-                "map_locations":  [{ "map": "Lumiere", "x": 283, "y": 349}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Lumiere/Lumiere's Garden - Inside ruined statue item 1" }],
@@ -288,7 +273,15 @@
                 "map_locations":  [{ "map": "Lumiere", "x": 137, "y": 421, "shape": "diamond"}]
             },
             {
-                "sections":  [{ "ref": "Entrance - Lumiere/Merchant Cribappa" }],
+                "sections":  [{ "ref": "Entrance - Lumiere/Cribappa - Item 1", "name":  "Cribappa - Item 1" },
+                              { "ref": "Entrance - Lumiere/Cribappa - Item 2", "name":  "Cribappa - Item 2" },
+                              { "ref": "Entrance - Lumiere/Cribappa - Item 3", "name":  "Cribappa - Item 3" },
+                              { "ref": "Entrance - Lumiere/Cribappa - Item 4", "name":  "Cribappa - Item 4" },
+                              { "ref": "Entrance - Lumiere/Cribappa - Item 5", "name":  "Cribappa - Item 5" },
+                              { "ref": "Entrance - Lumiere/Cribappa - Item 6", "name":  "Cribappa - Item 6" },
+                              { "ref": "Entrance - Lumiere/Cribappa - Item 7", "name":  "Cribappa - Item 7" },
+                              { "ref": "Entrance - Lumiere/Cribappa - Item 8", "name":  "Cribappa - Item 8" }
+                             ],
                 "name":  "Merchant Cribappa",
                 "map_locations":  [{ "map": "Lumiere", "x": 458, "y": 320, "shape": "diamond"}]
             }

@@ -187,7 +187,7 @@
                 "map_locations": [{ "map": "Endless Tower", "x": 100, "y": 360}]
             },
             {
-                "sections": [{ "ref": "Simon, the Divergent Star" }],
+                "sections": [{ "ref": "Entrance - Endless Tower/Simon, the Divergent Star" }],
                 "name":  "Stage 11-3",
                 "map_locations": [{ "map": "Endless Tower", "x": 60, "y": 280}]
             }
