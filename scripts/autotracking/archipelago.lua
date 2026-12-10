@@ -451,7 +451,31 @@ function onItem(index, item_id, item_name, player_number)
 end
 
 -- called when a location gets cleared
+-- These pairs of chests used to share one check (the first id). A seed generated before the split
+-- doesn't have the second id: opening either chest sends the first, so clear both pins
+LEGACY_SHARED_LOCATIONS = {
+	[333306] = 334115, -- Ancient Sanctuary / Forgotten Battlefield
+	[333708] = 334116, -- Isle of the Eyes / The Crows
+	[333872] = 334117, -- Esquie's Nest / The Monolith
+}
+
+function seed_has_location(location_id)
+	for _, list in ipairs({ Archipelago.MissingLocations or {}, Archipelago.CheckedLocations or {} }) do
+		for _, id in ipairs(list) do
+			if id == location_id then
+				return true
+			end
+		end
+	end
+	return false
+end
+
 function onLocation(location_id, location_name)
+	local sibling = LEGACY_SHARED_LOCATIONS[location_id]
+	if sibling and not seed_has_location(sibling) then
+		onLocation(sibling, nil)
+	end
+
 	if AUTOTRACKER_ENABLE_DEBUG_LOGGING_AP then
 		print(string.format("called onLocation: %s, %s", location_id, location_name))
 	end
