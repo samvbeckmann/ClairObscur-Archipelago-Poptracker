@@ -308,7 +308,7 @@
             }
             
         ],
-        "access_rules": ["$sky_no_pp,Lumiere,[$calculate_picto_count_from_level|16]"],
+        "access_rules": ["$sky_no_pp,Lumiere,[PaintedPower],[$calculate_picto_count_from_level|16]"],
         "visibility_rules": ["$should_endgame_location_be_visible|16"]
     }
 ]

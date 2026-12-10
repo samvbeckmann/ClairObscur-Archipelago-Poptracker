@@ -165,7 +165,7 @@
                 "visibility_rules": ["EnableFlags"]
             }
         ],
-        "access_rules": ["$north_sea,$dive,RenoirsDrafts,[$calculate_picto_count_from_level|31]"],
+        "access_rules": ["$north_sea,$dive,RenoirsDrafts,[PaintedPower],[$calculate_picto_count_from_level|31]"],
         "visibility_rules": ["$should_endgame_location_be_visible|31"]
     }
 ]
