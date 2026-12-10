@@ -68,6 +68,20 @@ function has_five_characters()
     return count >= 5
 end
 
+-- The canvases need five characters. Shuffled: Lune, Sciel, Monoco, Maelle and Verso.
+-- Not shuffled: the areas where the story gives them (the apworld's rule for The Chosen Path)
+function chosen_path_party()
+    if CHAR_SHUFFLE then
+        for _, character in ipairs({"Lune", "Sciel", "Monoco", "Maelle", "Verso"}) do
+            if not has(character) then
+                return false
+            end
+        end
+        return true
+    end
+    return has("FlyingWaters") and has("GestralVillage") and has("StoneWaveCliffs") and has("MonocosStation")
+end
+
 function has_rock_crystal(count)
     return has_at_least("RockCrystal", tonumber(count))
 end
