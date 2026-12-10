@@ -129,12 +129,6 @@
             },
 
             {
-                "name": "Red Woods: Lumina 1",
-                "access_rules": ["$firstcont_north","FlyingWaters,[$calculate_picto_count_from_level|3]"],
-                "visibility_rules": ["hidden"]
-            },
-
-            {
                 "name": "The Fountain: In front of Blanche",
                 "access_rules": ["$sky_no_pp"]
             },

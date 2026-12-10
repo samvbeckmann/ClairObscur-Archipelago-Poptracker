@@ -70,11 +70,6 @@
                 "map_locations":  [{ "map": "Continent", "x": 949, "y": 4096}]
             },
             {
-                "sections":  [{ "ref": "Overview - Mini Levels/Red Woods: Lumina 1" }],
-                "name":  "Red Woods: Lumina 1",
-                "map_locations":  [{ "map": "Continent", "x": 872, "y": 4072}]
-            },
-            {
                 "sections":  [{ "ref": "Overview - Mini Levels/The Fountain: In front of Blanche" }],
                 "name":  "The Fountain: In front of Blanche",
                 "map_locations":  [{ "map": "Continent", "x": 669, "y": 4126}]

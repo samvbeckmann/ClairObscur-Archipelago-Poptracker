@@ -70,11 +70,6 @@
                 "access_rules": []
             },
             {
-                "name": "Lumina 5",
-                "access_rules": [],
-                "visibility_rules": ["false"]
-            },
-            {
                 "name": "Shattered Alley - Behind Chromatic miniboss",
                 "access_rules": []
             },
@@ -105,11 +100,6 @@
             {
                 "name": "Opera House - In between buildings",
                 "access_rules": []
-            },
-            {
-                "name": "Upgrade 6",
-                "access_rules": [],
-                "visibility_rules": ["false"]
             },
             {
                 "name": "Opera House - Cliffside overlooking ruined Lumiere",

@@ -48,7 +48,7 @@
                 "map_locations":  [{ "map": "Camp", "x": 80, "y": 500}]
             },
             {
-                "sections":  [{ "ref": "Overview - Camps/Gestrals - Break Paint Spike" }],
+                "sections":  [{ "ref": "Overview - Camp/Gestrals - Break Paint Spike" }],
                 "name":  "Gestrals - Break Paint Spike",
                 "map_locations":  [{ "map": "Camps", "x": 0, "y": 280}]
             }
