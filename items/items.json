@@ -94,6 +94,12 @@
     "type": "toggle"
   },
   {
+    "name": "Include Gestral Beach Rewards",
+    "codes": "include_gestral_beaches",
+    "img": "images/items/gestral_game.png",
+    "type": "toggle"
+  },
+  {
     "name": "Include Endless Tower",
     "codes": "include_endless_tower",
     "img": "images/items/endless_tower.png",

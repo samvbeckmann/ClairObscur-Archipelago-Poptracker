@@ -1264,6 +1264,51 @@
                 "name": "Lost Gestral on red island near the mimes",
                 "access_rules": ["$north_sea"],
                 "visibility_rules": ["gestral_shuffle"]
+            },
+            {
+                "name": "Gestral Beach: Wipeout - Reach the final Gestral",
+                "access_rules": ["$firstcont_north","FlyingWaters,[$calculate_picto_count_from_level|3]"],
+                "visibility_rules": ["include_gestral_beaches"]
+            },
+            {
+                "name": "Gestral Beach: Only Up - Reach the top",
+                "access_rules": ["$secondcont_nw"],
+                "visibility_rules": ["include_gestral_beaches"]
+            },
+            {
+                "name": "Gestral Beach: Beach Volley - Beat Easy mode",
+                "access_rules": ["$south_sea"],
+                "visibility_rules": ["include_gestral_beaches"]
+            },
+            {
+                "name": "Gestral Beach: Beach Volley - Beat Medium mode",
+                "access_rules": ["$south_sea"],
+                "visibility_rules": ["include_gestral_beaches"]
+            },
+            {
+                "name": "Gestral Beach: Beach Volley - Beat Hard mode",
+                "access_rules": ["$south_sea"],
+                "visibility_rules": ["include_gestral_beaches"]
+            },
+            {
+                "name": "Gestral Beach: Gestral Race - Bronze medal",
+                "access_rules": ["$north_sea"],
+                "visibility_rules": ["include_gestral_beaches"]
+            },
+            {
+                "name": "Gestral Beach: Gestral Race - Silver medal",
+                "access_rules": ["$north_sea"],
+                "visibility_rules": ["include_gestral_beaches"]
+            },
+            {
+                "name": "Gestral Beach: Gestral Race - Gold medal",
+                "access_rules": ["$north_sea"],
+                "visibility_rules": ["include_gestral_beaches"]
+            },
+            {
+                "name": "Gestral Beach: Climb Wall - Reach the top",
+                "access_rules": ["$sky_no_pp"],
+                "visibility_rules": ["include_gestral_beaches"]
             }
         ]
     }
