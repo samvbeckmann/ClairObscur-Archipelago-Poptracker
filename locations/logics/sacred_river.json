@@ -12,7 +12,7 @@
             
             {
                 "name": "Golgra",
-                "access_rules": ["Verso,Monoco,[paintedpower]","[Verso],Monoco,[paintedpower]","[Monoco],Verso,[paintedpower]"]
+                "access_rules": ["Verso,Monoco,[PaintedPower]","[Verso],Monoco,[PaintedPower]","[Monoco],Verso,[PaintedPower]"]
             },
 
             {
@@ -57,7 +57,7 @@
             },
             {
                 "name": "Gestral Merchant - Fight",
-                "access_rules": ["[paintedpower]"],
+                "access_rules": ["[PaintedPower]"],
                 "visibility_rules": ["shopsanity"]
             },
             {

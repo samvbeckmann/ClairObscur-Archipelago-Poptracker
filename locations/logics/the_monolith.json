@@ -185,7 +185,7 @@
             },
             {
                 "name": "Chromatic Clair Obscur",
-                "access_rules": ["[paintedpower]"]
+                "access_rules": ["[PaintedPower]"]
             },
             {
                 "name": "Mime",

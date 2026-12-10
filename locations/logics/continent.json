@@ -363,12 +363,12 @@
             },
             {
                 "name": "Chromatic Aberration",
-                "access_rules": ["$sky_no_pp,[paintedpower],[$calculate_picto_count_from_level|30]"],
+                "access_rules": ["$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|30]"],
                 "visibility_rules": ["$should_endgame_location_be_visible|30"]
             },
             {
                 "name": "Chromatic Benisseur",
-                "access_rules": ["$sky_no_pp,[paintedpower],[$calculate_picto_count_from_level|28]"],
+                "access_rules": ["$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|28]"],
                 "visibility_rules": ["$should_endgame_location_be_visible|28"]
             },
             {
@@ -377,12 +377,12 @@
             },
             {
                 "name": "Chromatic Demineur",
-                "access_rules": ["$sky_no_pp,[paintedpower],[$calculate_picto_count_from_level|24]"],
+                "access_rules": ["$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|24]"],
                 "visibility_rules": ["$should_endgame_location_be_visible|24"]
             },
             {
                 "name": "Chromatic Goblu",
-                "access_rules": ["$sky_no_pp,[paintedpower],[$calculate_picto_count_from_level|30]"],
+                "access_rules": ["$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|30]"],
                 "visibility_rules": ["$should_endgame_location_be_visible|30"]
             },
             {
@@ -392,7 +392,7 @@
             },
             {
                 "name": "Chromatic Petank",
-                "access_rules": ["$sky_no_pp,[paintedpower],[$calculate_picto_count_from_level|29]"],
+                "access_rules": ["$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|29]"],
                 "visibility_rules": ["$should_endgame_location_be_visible|29"]
             },
             {
@@ -405,7 +405,7 @@
             },
             {
                 "name": "Chromatic Portier",
-                "access_rules": ["$sky_no_pp,[paintedpower],[$calculate_picto_count_from_level|24]"],
+                "access_rules": ["$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|24]"],
                 "visibility_rules": ["$should_endgame_location_be_visible|24"]
             },
             {
@@ -419,7 +419,7 @@
             },
             {
                 "name": "Thunder Eveque",
-                "access_rules": ["$sky_no_pp,[paintedpower],[$calculate_picto_count_from_level|29]"],
+                "access_rules": ["$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|29]"],
                 "visibility_rules": ["$should_endgame_location_be_visible|29"]
             },
             {
@@ -428,12 +428,12 @@
             },
             {
                 "name": "Serpenphare",
-                "access_rules": ["$sky_no_pp,[paintedpower],[$calculate_picto_count_from_level|30]"],
+                "access_rules": ["$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|30]"],
                 "visibility_rules": ["$should_endgame_location_be_visible|30"]
             },
             {
                 "name": "Sprong",
-                "access_rules": ["$sky_no_pp,[$calculate_picto_count_from_level|24]"],
+                "access_rules": ["$south_sea,[PaintedPower],[$calculate_picto_count_from_level|24]"],
                 "visibility_rules": ["$should_endgame_location_be_visible|24"]
             },
             {
@@ -448,7 +448,7 @@
             },
             {
                 "name": "Second Continent - Bourgeon near Forgotten Battlefield",
-                "access_rules": ["$sky_no_pp,[paintedpower],[$calculate_picto_count_from_level|24]"],
+                "access_rules": ["$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|24]"],
                 "visibility_rules": ["$should_endgame_location_be_visible|24"]
             },
             {

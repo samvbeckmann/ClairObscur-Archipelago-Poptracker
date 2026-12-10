@@ -17,11 +17,11 @@
             
             {
                 "name": "Chromatic Boucheclier",
-                "access_rules": ["[paintedpower],FreeAim,[$calculate_picto_count_from_level|22]"]
+                "access_rules": ["[PaintedPower],FreeAim,[$calculate_picto_count_from_level|22]"]
             },
             {
                 "name": "Petank",
-                "access_rules": ["[paintedpower],[$calculate_picto_count_from_level|22]"]
+                "access_rules": ["[PaintedPower],[$calculate_picto_count_from_level|22]"]
             }
         ],
         "access_rules": ["$sky_no_pp"],

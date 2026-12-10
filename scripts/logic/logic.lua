@@ -184,7 +184,7 @@ function secondcont_ne()
 end
 
 function sky()
-    return has("fly") and has("paintedpower")
+    return has("fly") and has("PaintedPower")
 end
 
 function sky_no_pp()
