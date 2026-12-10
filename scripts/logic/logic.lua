@@ -17,7 +17,10 @@ end
 
 function has_lost_gestral(count)
     if has("gestral_shuffle") then
-        return has_at_least("LostGestral", tonumber(count))
+        if has_at_least("LostGestral", tonumber(count)) then
+            return AccessibilityLevel.Normal
+        end
+        return AccessibilityLevel.None
     end
 
     -- Each gestral's area access with how many gestrals it has; under-levelled routes count as sequence breaks
@@ -111,6 +114,7 @@ end
 
 -- Area functions return an AccessibilityLevel so that being under-levelled for a
 -- route shows its checks as a sequence break (yellow), not out of logic (red).
+-- Rules must call them with ^$ (not $): $ reads the result as a count, so a sequence break would be in logic.
 -- Use reaches() when Lua code needs a plain yes/no.
 
 local NORMAL = AccessibilityLevel.Normal
