@@ -4,11 +4,7 @@ LOCATION_MAPPING = {
     [333303]= {"@Entrance - Ancient Sanctuary/Giant Bell Alley - Up ramp after boss"},
     [333304]= {"@Entrance - Ancient Sanctuary/Giant Bell Alley - Before Expedition Flag near dismantled Gestral"},
     [333305]= {"@Entrance - Ancient Sanctuary/Gestral Totem - Base of the totem"},
-    [333306]= {
-        "@Entrance - Multiple Locations/Ancient Sanctuary or Forgotten Battlefield: Entrance - Across bridge or Fort Ruins - In left ruins near dead end",
-        "@Entrance - Ancient Sanctuary/Ancient Sanctuary or Forgotten Battlefield: Entrance - Across bridge or Fort Ruins - In left ruins near dead end",
-        "@Entrance - Forgotten Battlefield/Ancient Sanctuary or Forgotten Battlefield: Entrance - Across bridge or Fort Ruins - In left ruins near dead end"
-    }, -- multiple location
+    [333306]= {"@Entrance - Ancient Sanctuary/Entrance - Across bridge"},
     [333307]= {"@Entrance - Ancient Sanctuary/Sanctuary Maze - On path to flag 1 shortcut"},
     [333308]= {"@Entrance - Ancient Sanctuary/Sanctuary Maze - On cliff after Mime"},
     [333309]= {"@Entrance - Ancient Sanctuary/Sanctuary Maze - In hut near Mime"},
@@ -409,11 +405,7 @@ LOCATION_MAPPING = {
     [333705]= {"@Entrance - The Chosen Path/Complete all Canvases"},
     [333706]= {"@Entrance - Sky Island/At end of area"},
     [333707]= {"@Entrance - Isle of the Eyes/Item 1"},
-    [333708]= {
-        "@Entrance - Multiple Locations/Isle of the Eyes or The Crows: Item 2 or Item",
-        "@Entrance - Isle of the Eyes/Isle of the Eyes or The Crows: Item 2 or Item",
-        "@Entrance - The Crows/Isle of the Eyes or The Crows: Item 2 or Item"
-    },
+    [333708]= {"@Entrance - Isle of the Eyes/Item 2"},
     [333710]= {"@Entrance - Floating Cemetery/Upper level overlooking entrance"},
     [333711]= {"@Entrance - Floating Cemetery/Near barrels"},
     [333713]= {"@Entrance - Floating Cemetery/Next to Gramophone"},
@@ -576,11 +568,7 @@ LOCATION_MAPPING = {
     [333869]= {"@Entrance - Yellow Harvest/Harvester's Hollow - Peninsula facing sunken building"},
     [333870]= {"@Entrance - Yellow Harvest/Harvester's Hollow - On balcony of sunken building"},
     [333871]= {"@Entrance - Yellow Harvest/Harvester's Hollow - Near tent by sunken building"},
-    [333872]= {
-        "@Entrance - Multiple Locations/Esquie's Nest or Monolith: Get Outta My Way! - Go right from Sunniso or Tainted Lumiere - Left before Expedition Flag",
-        "@Entrance - Esquie's Nest/Esquie's Nest or Monolith: Get Outta My Way! - Go right from Sunniso or Tainted Lumiere - Left before Expedition Flag",
-        "@Entrance - The Monolith/Esquie's Nest or Monolith: Get Outta My Way! - Go right from Sunniso or Tainted Lumiere - Left before Expedition Flag"
-    },
+    [333872]= {"@Entrance - Esquie's Nest/Get Outta My Way! - Go right from Sunniso"},
     [333873]= {"@Overview - Camp/Gestrals - Break Paint Spike"},
     [333875]= {"@Entrance - Spring Meadows/Entrance - In the waterfall behind start"},
     [333876]= {"@Entrance - Continent/Dive - East of Lumiere"},
@@ -1353,6 +1341,9 @@ LOCATION_MAPPING = {
     [344079]= {"@Entrance - Verso's Drafts/Najabla - Extra Item 6"},
     [344080]= {"@Entrance - Verso's Drafts/Najabla - Extra Item 7"},
     [344081]= {"@Entrance - Verso's Drafts/Najabla - Extra Item 8"},
+    [334115]= {"@Entrance - Forgotten Battlefield/Fort Ruins - In left ruins near dead end"},
+    [334116]= {"@Entrance - The Crows/Item"},
+    [334117]= {"@Entrance - The Monolith/Tainted Lumiere - Left before Expedition Flag"},
     ["Level_Main_ForgottenBattlefield_V2=>MainGate"] = { "@Entrance - Forgotten Battlefield/Flag - Main Gate" },
     ["Level_Main_ForgottenBattlefield_V2=>MainRuins"] = { "@Entrance - Forgotten Battlefield/Flag - Fort Ruins" },
     ["Level_Main_ForgottenBattlefield_V2=>Battlefield"] = { "@Entrance - Forgotten Battlefield/Flag - Battlefield" },

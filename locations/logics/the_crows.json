@@ -6,8 +6,7 @@
         "map_locations": [{"map": "Continent", "x": 232, "y": 1642, "shape": "trapezoid"}],
         "sections": [
             {
-                "sections":  [{ "ref": "Entrance - Multiple Locations/Isle of the Eyes or The Crows: Item 2 or Item" }],
-                "name":  "Isle of the Eyes or The Crows: Item 2 or Item",
+                "name": "Item",
                 "access_rules": []
             },
             {

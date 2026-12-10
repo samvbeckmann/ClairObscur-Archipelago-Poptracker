@@ -26,8 +26,7 @@
                 "access_rules": ["PaintBreak"]
             },
             {
-                "sections":  [{ "ref": "Entrance - Multiple Locations/Ancient Sanctuary or Forgotten Battlefield: Entrance - Across bridge or Fort Ruins - In left ruins near dead end" }],
-                "name":  "Ancient Sanctuary or Forgotten Battlefield: Entrance - Across bridge or Fort Ruins - In left ruins near dead end",
+                "name": "Entrance - Across bridge",
                 "access_rules": []
             },
             {
