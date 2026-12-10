@@ -457,8 +457,7 @@
             {
                 "sections":  [{ "ref": "Entrance - Continent/Sprong" }],
                 "name":  "Sprong",
-                "map_locations":  [{ "map": "Continent", "x": 754, "y": 3380},
-                                   { "map": "Continent", "x": 773, "y": 3310}]
+                "map_locations":  [{ "map": "Continent", "x": 754, "y": 3380}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/First Continent - Bourgeon near Stone Wave Cliffs" }],
