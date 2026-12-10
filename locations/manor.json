@@ -5,7 +5,7 @@
             {
                 "sections":  [{ "ref": "Overview - Manor/Manor Door: From First Continent Sea - After library platforms", "name": "Overview - Manor/Manor Door: From First Continent Sea - After library platforms" },
                               { "ref": "Overview - Manor/Manor Door: From First Continent Sea - Behind fake bookshelf", "name": "Overview - Manor/Manor Door: From First Continent Sea - Behind fake bookshelf" }],
-                "map_locations":  [{ "map": "South Continent", "x": 584, "y": 168}]
+                "map_locations":  [{ "map": "Continent", "x": 888, "y": 3459}]
             },
             {
                 "sections":  [{ "ref": "Overview - Manor/Dining Hall Puzzle" }],
@@ -20,7 +20,7 @@
             {
                 "sections":  [{ "ref": "Overview - Manor/Manor Door: From World Map Sky Near Giant Petank - In closet" }],
                 "name":  "Manor Door: From World Map Sky Near Giant Petank - In closet",
-                "map_locations":  [{ "map": "South Continent", "x": 1700, "y": 1103}]
+                "map_locations":  [{ "map": "Continent", "x": 1725, "y": 4160}]
             },
             {
                 "sections":  [{ "ref": "Overview - Manor/Manor Door: From Gestral Village - In crawlspace", "name": "Overview - Manor/Manor Door: From Gestral Village - In crawlspace" },

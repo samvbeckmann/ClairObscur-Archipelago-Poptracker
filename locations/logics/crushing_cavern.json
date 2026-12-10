@@ -3,7 +3,7 @@
         "name": "Entrance - Crushing Cavern",
         "chest_unopened_img": "images/locked.png",
         "chest_opened_img": "images/checked.png",
-        "map_locations": [{"map": "South Continent", "x": 622, "y": 559, "shape": "trapezoid"}],
+        "map_locations": [{"map": "Continent", "x": 916, "y": 3752, "shape": "trapezoid"}],
         "sections": [
             {
                 "name": "Giant Sapling",

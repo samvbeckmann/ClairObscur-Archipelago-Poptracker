@@ -3,7 +3,7 @@
         "name": "Entrance - Floating Cemetery",
         "chest_unopened_img": "images/locked.png",
         "chest_opened_img": "images/checked.png",
-        "map_locations": [{"map": "Middle Continent", "x": 525, "y": 1507, "shape": "trapezoid"}],
+        "map_locations": [{"map": "Continent", "x": 424, "y": 2831, "shape": "trapezoid"}],
         "sections": [
             {
                 "name": "Upper level overlooking entrance",

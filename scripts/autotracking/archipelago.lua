@@ -542,7 +542,7 @@ function onDataStorageUpdate(key, value, oldValue)
 
 	-- Autotabbing
 	-- If the player is going to a level in the top half AUTOTAB_MAPPING, it tabs to that level
-	-- If the player is going to the Continent, it pulls the last level the player was in and uses the bottom half of AUTOTAB_MAPPING to determine which part of the Continent to tab to
+	-- If the player is going to the Continent, it pulls the last level the player was in and tabs to the Continent through the bottom half of AUTOTAB_MAPPING
 	-- it's probably inefficient, but it gets the job done. sue me (please don't)
 	-- looks for [SlotNumber]-coe33-currentLocation
 	if key == ap_autotab then
@@ -564,7 +564,7 @@ function onDataStorageUpdate(key, value, oldValue)
 						end
 					else
 						print("value does not exist. Add to autotab mapping!")
-						print("[\""..exitString.."\"] = { \"Continent\", \" Continent\" },")
+						print("[\""..exitString.."\"] = { \"Continent\" },")
 					end
 				else
 					tabs = AUTOTAB_MAPPING[tostring(value)]

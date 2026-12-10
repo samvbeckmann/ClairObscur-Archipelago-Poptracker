@@ -3,7 +3,7 @@
         "name": "Entrance - Endless Night Sanctuary",
         "chest_unopened_img": "images/locked.png",
         "chest_opened_img": "images/checked.png",
-        "map_locations": [{"map": "Middle Continent", "x": 3145, "y": 756, "shape": "trapezoid"}],
+        "map_locations": [{"map": "Continent", "x": 2389, "y": 2268, "shape": "trapezoid"}],
         "sections": [
             {
                 "name": "Warrior's Route - Near expeditioner corpse",

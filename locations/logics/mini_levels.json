@@ -3,7 +3,7 @@
         "name": "Overview - Mini Levels",
         "chest_unopened_img": "images/locked.png",
         "chest_opened_img": "images/checked.png",
-        "map_locations": [{"map": "South Continent", "x": 214, "y": 320, "shape": "trapezoid"}],
+        "map_locations": [{"map": "Continent", "x": 610, "y": 3573, "shape": "trapezoid"}],
         "sections": [
             {
                 "name": "The Meadows: Item",

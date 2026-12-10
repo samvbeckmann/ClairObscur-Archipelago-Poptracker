@@ -3,7 +3,7 @@
         "name": "Entrance - The Monolith",
         "chest_unopened_img": "images/locked.png",
         "chest_opened_img": "images/checked.png",
-        "map_locations": [{"map": "North Continent", "x": 1446, "y": 656, "shape": "trapezoid", "size": 32}],
+        "map_locations": [{"map": "Continent", "x": 1250, "y": 522, "shape": "trapezoid", "size": 32}],
         "sections": [
             {
                 "name": "Tainted Meadows - Detour near Eveque",

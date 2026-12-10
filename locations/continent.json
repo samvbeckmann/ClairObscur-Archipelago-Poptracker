@@ -5,475 +5,475 @@
             {
                 "sections":  [{ "ref": "Entrance - Continent/First Continent - Outside Ancient Gestral City" }],
                 "name":  "First Continent - Outside Ancient Gestral City",
-                "map_locations":  [{ "map": "South Continent", "x": 835, "y": 1136}]
+                "map_locations":  [{ "map": "Continent", "x": 1076, "y": 4185}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/First Continent - Outside Abbest Cave" }],
                 "name":  "First Continent - Outside Abbest Cave",
-                "map_locations":  [{ "map": "South Continent", "x": 696, "y": 1051}]
+                "map_locations":  [{ "map": "Continent", "x": 972, "y": 4121}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/First Continent - Northeast of Dark Shores beach" }],
                 "name":  "First Continent - Northeast of Dark Shores beach",
-                "map_locations":  [{ "map": "South Continent", "x": 787, "y": 1235}]
+                "map_locations":  [{ "map": "Continent", "x": 1040, "y": 4259}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/First Continent - Beach outside The Meadows", 
                                 "name":  "First Continent - Beach outside The Meadows"},
                               { "ref": "Entrance - Continent/First Continent - Bourgeon near The Meadows", 
                                 "name": "First Continent - Bourgeon near The Meadows" }],
-                "map_locations":  [{ "map": "South Continent", "x": 1124, "y": 1104}]
+                "map_locations":  [{ "map": "Continent", "x": 1293, "y": 4161}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/First Continent - Just outside Spring Meadows" }],
                 "name":  "First Continent - Just outside Spring Meadows",
-                "map_locations":  [{ "map": "South Continent", "x": 754, "y": 1134}]
+                "map_locations":  [{ "map": "Continent", "x": 1016, "y": 4184}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/First Continent - In crates before Flying Waters" }],
                 "name":  "First Continent - In crates before Flying Waters",
-                "map_locations":  [{ "map": "South Continent", "x": 785, "y": 1114}]
+                "map_locations":  [{ "map": "Continent", "x": 1039, "y": 4168}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/First Continent - Outside Twilight Quarry 1" }],
                 "name":  "First Continent - Outside Twilight Quarry 1",
-                "map_locations":  [{ "map": "South Continent", "x": 900, "y": 1000}]
+                "map_locations":  [{ "map": "Continent", "x": 1125, "y": 4083}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/First Continent - Outside Twilight Quarry 2" }],
                 "name":  "First Continent - Outside Twilight Quarry 2",
-                "map_locations":  [{ "map": "South Continent", "x": 875, "y": 1042}]
+                "map_locations":  [{ "map": "Continent", "x": 1106, "y": 4114}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Unknown 1" }],
                 "name":  "Unknown 1",
-                "map_locations":  [{ "map": "South Continent", "x": 214, "y": 342}]
+                "map_locations":  [{ "map": "Continent", "x": 610, "y": 3590}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/First Continent - Paint spike west of Flying Waters exit" }],
                 "name":  "First Continent - Paint spike west of Flying Waters exit",
-                "map_locations":  [{ "map": "South Continent", "x": 741, "y": 989}]
+                "map_locations":  [{ "map": "Continent", "x": 1006, "y": 4075}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/First Continent - Ruins between Gestral Village and Stone Wave Cliffs" }],
                 "name":  "First Continent - Ruins between Gestral Village and Stone Wave Cliffs",
-                "map_locations":  [{ "map": "South Continent", "x": 851, "y": 858}]
+                "map_locations":  [{ "map": "Continent", "x": 1088, "y": 3976}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/First Continent - Past bourgeon outside Stone Wave Cliffs" }],
                 "name":  "First Continent - Past bourgeon outside Stone Wave Cliffs",
-                "map_locations":  [{ "map": "South Continent", "x": 946, "y": 687}]
+                "map_locations":  [{ "map": "Continent", "x": 1160, "y": 3848}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/First Continent - Past blue spikes leading to Stone Wave Cliffs" }],
                 "name":  "First Continent - Past blue spikes leading to Stone Wave Cliffs",
-                "map_locations":  [{ "map": "South Continent", "x": 845, "y": 786}]
+                "map_locations":  [{ "map": "Continent", "x": 1084, "y": 3922}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/First Continent - Arc de Triomphe on the north beach" }],
                 "name":  "First Continent - Arc de Triomphe on the north beach",
-                "map_locations":  [{ "map": "South Continent", "x": 810, "y": 763}]
+                "map_locations":  [{ "map": "Continent", "x": 1058, "y": 3905}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/First Continent - Paint spike outside Gestral Village rock wall" }],
                 "name":  "First Continent - Paint spike outside Gestral Village rock wall",
-                "map_locations":  [{ "map": "South Continent", "x": 794, "y": 808}]
+                "map_locations":  [{ "map": "Continent", "x": 1046, "y": 3939}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/First Continent - Outside first Gestral Beach" }],
                 "name":  "First Continent - Outside first Gestral Beach",
-                "map_locations":  [{ "map": "South Continent", "x": 576, "y": 833}]
+                "map_locations":  [{ "map": "Continent", "x": 882, "y": 3958}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/First Continent - Just outside The Small Bourgeon" }],
                 "name":  "First Continent - Just outside The Small Bourgeon",
-                "map_locations":  [{ "map": "South Continent", "x": 682, "y": 950}]
+                "map_locations":  [{ "map": "Continent", "x": 962, "y": 4046}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/First Continent - Paint spike outside Yellow Harvest" }],
                 "name":  "First Continent - Paint spike outside Yellow Harvest",
-                "map_locations":  [{ "map": "South Continent", "x": 599, "y": 800}]
+                "map_locations":  [{ "map": "Continent", "x": 899, "y": 3933}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/First Continent - Outside Gestral Village" }],
                 "name":  "First Continent - Outside Gestral Village",
-                "map_locations":  [{ "map": "South Continent", "x": 780, "y": 863}]
+                "map_locations":  [{ "map": "Continent", "x": 1035, "y": 3980}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/On the island with White Tree" }],
                 "name":  "On the island with White Tree",
-                "map_locations":  [{ "map": "South Continent", "x": 342, "y": 764}]
+                "map_locations":  [{ "map": "Continent", "x": 706, "y": 3906}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Beach at the base of Endless Tower" }],
                 "name":  "Beach at the base of Endless Tower",
-                "map_locations":  [{ "map": "South Continent", "x": 359, "y": 491}]
+                "map_locations":  [{ "map": "Continent", "x": 719, "y": 3701}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Bottom of the cliff next to Endless Tower" }],
                 "name":  "Bottom of the cliff next to Endless Tower",
-                "map_locations":  [{ "map": "South Continent", "x": 486, "y": 505}]
+                "map_locations":  [{ "map": "Continent", "x": 814, "y": 3712}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/First Continent Sea - Next to merchant on island near Sprong" }],
                 "name":  "First Continent Sea - Next to merchant on island near Sprong",
-                "map_locations":  [{ "map": "South Continent", "x": 540, "y": 291}]
+                "map_locations":  [{ "map": "Continent", "x": 855, "y": 3551}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/First Continent Sea - On the beach near Sprong" }],
                 "name":  "First Continent Sea - On the beach near Sprong",
-                "map_locations":  [{ "map": "South Continent", "x": 528, "y": 144}]
+                "map_locations":  [{ "map": "Continent", "x": 846, "y": 3441}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/First Continent Sea - Paint spike outside Stone Wave Cliffs Cave" }],
                 "name":  "First Continent Sea - Paint spike outside Stone Wave Cliffs Cave",
-                "map_locations":  [{ "map": "South Continent", "x": 1299, "y": 738}]
+                "map_locations":  [{ "map": "Continent", "x": 1424, "y": 3886}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/First Continent - Near Dark Shores" }],
                 "name":  "First Continent - Near Dark Shores",
-                "map_locations":  [{ "map": "South Continent", "x": 586, "y": 1473}]
+                "map_locations":  [{ "map": "Continent", "x": 890, "y": 4438}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Sky - Cliff near Endless Tower" }],
                 "name":  "Sky - Cliff near Endless Tower",
-                "map_locations":  [{ "map": "South Continent", "x": 387, "y": 479}]
+                "map_locations":  [{ "map": "Continent", "x": 740, "y": 3692}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Second Continent - Outside Boat Graveyard" }],
                 "name":  "Second Continent - Outside Boat Graveyard",
-                "map_locations":  [{ "map": "Middle Continent", "x": 1782, "y": 1805}]
+                "map_locations":  [{ "map": "Continent", "x": 1366, "y": 3055}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Second Continent - Ruined wall near Coastal Cave" }],
                 "name":  "Second Continent - Ruined wall near Coastal Cave",
-                "map_locations":  [{ "map": "Middle Continent", "x": 1982, "y": 1522}]
+                "map_locations":  [{ "map": "Continent", "x": 1516, "y": 2842}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Bourgeon plateau southeast of Forgotten Battlefield" }],
                 "name":  "Bourgeon plateau southeast of Forgotten Battlefield",
-                "map_locations":  [{ "map": "Middle Continent", "x": 1607, "y": 2037}]
+                "map_locations":  [{ "map": "Continent", "x": 1235, "y": 3229}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Second Continent - On the hill north of Stone Quarry" }],
                 "name":  "Second Continent - On the hill north of Stone Quarry",
-                "map_locations":  [{ "map": "Middle Continent", "x": 1618, "y": 1449}]
+                "map_locations":  [{ "map": "Continent", "x": 1244, "y": 2788}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/West of Forgotten Battlefield exit" }],
                 "name":  "West of Forgotten Battlefield exit",
-                "map_locations":  [{ "map": "Middle Continent", "x": 1397, "y": 1607}]
+                "map_locations":  [{ "map": "Continent", "x": 1078, "y": 2906}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Second Continent - Paint spike far north of Forgotten Battlefield exit" }],
                 "name":  "Second Continent - Paint spike far north of Forgotten Battlefield exit",
-                "map_locations":  [{ "map": "Middle Continent", "x": 1476, "y": 1274}]
+                "map_locations":  [{ "map": "Continent", "x": 1137, "y": 2656}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Second Continent - North of the ruined bridge" }],
                 "name":  "Second Continent - North of the ruined bridge",
-                "map_locations":  [{ "map": "Middle Continent", "x": 1496, "y": 1374}]
+                "map_locations":  [{ "map": "Continent", "x": 1152, "y": 2732}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Second Continent - Old camp northwest of Forgotten Battlefield exit" }],
                 "name":  "Second Continent - Old camp northwest of Forgotten Battlefield exit",
-                "map_locations":  [{ "map": "Middle Continent", "x": 1396, "y": 1498}]
+                "map_locations":  [{ "map": "Continent", "x": 1077, "y": 2824}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Second Continent - Plateau west of Forgotten Battlefield exit" }],
                 "name":  "Second Continent - Plateau west of Forgotten Battlefield exit",
-                "map_locations":  [{ "map": "Middle Continent", "x": 1328, "y": 1664}]
+                "map_locations":  [{ "map": "Continent", "x": 1026, "y": 2949}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Second Continent - Outside The Carousel" }],
                 "name":  "Second Continent - Outside The Carousel",
-                "map_locations":  [{ "map": "Middle Continent", "x": 1498, "y": 966}]
+                "map_locations":  [{ "map": "Continent", "x": 1154, "y": 2426}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Second Continent - Southwest of The Carousel" }],
                 "name":  "Second Continent - Southwest of The Carousel",
-                "map_locations":  [{ "map": "Middle Continent", "x": 1389, "y": 1088}]
+                "map_locations":  [{ "map": "Continent", "x": 1072, "y": 2517}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Second Continent - Paint spike on western plateau" }],
                 "name":  "Second Continent - Paint spike on western plateau",
-                "map_locations":  [{ "map": "Middle Continent", "x": 559, "y": 956}]
+                "map_locations":  [{ "map": "Continent", "x": 449, "y": 2418}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Second Continent - Crashed ships next to Forgotten Battlefield" }],
                 "name":  "Second Continent - Crashed ships next to Forgotten Battlefield",
-                "map_locations":  [{ "map": "Middle Continent", "x": 1382, "y": 1894}]
+                "map_locations":  [{ "map": "Continent", "x": 1066, "y": 3122}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Second Continent - Ruins far south of Old Lumiere entrance" }],
                 "name":  "Second Continent - Ruins far south of Old Lumiere entrance",
-                "map_locations":  [{ "map": "Middle Continent", "x": 927, "y": 1097}]
+                "map_locations":  [{ "map": "Continent", "x": 725, "y": 2524}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Second Continent - Outside Old Lumiere" }],
                 "name":  "Second Continent - Outside Old Lumiere",
-                "map_locations":  [{ "map": "Middle Continent", "x": 921, "y": 942}]
+                "map_locations":  [{ "map": "Continent", "x": 721, "y": 2408}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Second Continent - Ruins near bent lighthouse" }],
                 "name":  "Second Continent - Ruins near bent lighthouse",
-                "map_locations":  [{ "map": "Middle Continent", "x": 760, "y": 997}]
+                "map_locations":  [{ "map": "Continent", "x": 600, "y": 2449}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Second Continent - Behind western bourgeon" }],
                 "name":  "Second Continent - Behind western bourgeon",
-                "map_locations":  [{ "map": "Middle Continent", "x": 624, "y": 1111}]
+                "map_locations":  [{ "map": "Continent", "x": 498, "y": 2534}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Second Continent - Southeast of the very tall Gestral Beach" }],
                 "name":  "Second Continent - Southeast of the very tall Gestral Beach",
-                "map_locations":  [{ "map": "Middle Continent", "x": 1025, "y": 1421}]
+                "map_locations":  [{ "map": "Continent", "x": 799, "y": 2767}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Second Continent - East each along western river" }],
                 "name":  "Second Continent - East each along western river",
-                "map_locations":  [{ "map": "Middle Continent", "x": 564, "y": 1219}]
+                "map_locations":  [{ "map": "Continent", "x": 453, "y": 2615}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/West beach along western river" }],
                 "name":  "West beach along western river",
-                "map_locations":  [{ "map": "Middle Continent", "x": 213, "y": 1190}]
+                "map_locations":  [{ "map": "Continent", "x": 190, "y": 2594}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/First Continent Sea - Island southeast of Forgotten Battlefield" }],
                 "name":  "First Continent Sea - Island southeast of Forgotten Battlefield",
-                "map_locations":  [{ "map": "South Continent", "x": 1223, "y": 110}]
+                "map_locations":  [{ "map": "Continent", "x": 1367, "y": 3416}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/North Sea - Paint spike on beach east of Sirene island" }],
                 "name":  "North Sea - Paint spike on beach east of Sirene island",
-                "map_locations":  [{ "map": "North Continent", "x": 2629, "y": 2149}]
+                "map_locations":  [{ "map": "Continent", "x": 2137, "y": 1642}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/North Sea - Northeast plateau" }],
                 "name":  "North Sea - Northeast plateau",
-                "map_locations":  [{ "map": "North Continent", "x": 2549, "y": 1501}]
+                "map_locations":  [{ "map": "Continent", "x": 2077, "y": 1156}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/North Sea - Small island south of Sirene" }],
                 "name":  "North Sea - Small island south of Sirene",
-                "map_locations":  [{ "map": "Middle Continent", "x": 1762, "y": 263}]
+                "map_locations":  [{ "map": "Continent", "x": 1352, "y": 1898}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Second Continent Sea - Beach along east river" }],
                 "name":  "Second Continent Sea - Beach along east river",
-                "map_locations":  [{ "map": "Middle Continent", "x": 1858, "y": 868}]
+                "map_locations":  [{ "map": "Continent", "x": 1424, "y": 2352}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Second Continent - Beach east of Old Lumiere north exit" }],
                 "name":  "Second Continent - Beach east of Old Lumiere north exit",
-                "map_locations":  [{ "map": "Middle Continent", "x": 1307, "y": 558}]
+                "map_locations":  [{ "map": "Continent", "x": 1010, "y": 2120}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/North Sea - Paint spike on yellow beach" }],
                 "name":  "North Sea - Paint spike on yellow beach",
-                "map_locations":  [{ "map": "North Continent", "x": 258, "y": 1666}]
+                "map_locations":  [{ "map": "Continent", "x": 358, "y": 1280}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Yellow plateau northeast of Frozen Hearts" }],
                 "name":  "Yellow plateau northeast of Frozen Hearts",
-                "map_locations":  [{ "map": "Middle Continent", "x": 1969, "y": 731}]
+                "map_locations":  [{ "map": "Continent", "x": 1507, "y": 2249}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Eastern red forest near Endless Night Sanctuary" }],
                 "name":  "Eastern red forest near Endless Night Sanctuary",
-                "map_locations":  [{ "map": "Middle Continent", "x": 3069, "y": 463}]
+                "map_locations":  [{ "map": "Continent", "x": 2332, "y": 2048}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Second Continent - Snow plateau" }],
                 "name":  "Second Continent - Snow plateau",
-                "map_locations":  [{ "map": "Middle Continent", "x": 1514, "y": 1220}]
+                "map_locations":  [{ "map": "Continent", "x": 1166, "y": 2616}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/First Continent - Plateau with paint spikes" }],
                 "name":  "First Continent - Plateau with paint spikes",
-                "map_locations":  [{ "map": "South Continent", "x": 623, "y": 1108}]
+                "map_locations":  [{ "map": "Continent", "x": 917, "y": 4164}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/North Sea - Beach on island northeast of Sirene" }],
                 "name":  "North Sea - Beach on island northeast of Sirene",
-                "map_locations":  [{ "map": "North Continent", "x": 2071, "y": 1371}]
+                "map_locations":  [{ "map": "Continent", "x": 1718, "y": 1058}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Southeast valley - In the northern field" }],
                 "name":  "Southeast valley - In the northern field",
-                "map_locations":  [{ "map": "South Continent", "x": 1848, "y": 276}]
+                "map_locations":  [{ "map": "Continent", "x": 1836, "y": 3540}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Southeast valley - Near the ferris wheel" }],
                 "name":  "Southeast valley - Near the ferris wheel",
-                "map_locations":  [{ "map": "South Continent", "x": 1720, "y": 1314}]
+                "map_locations":  [{ "map": "Continent", "x": 1740, "y": 4318}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Southeast valley - Paint spike" }],
                 "name":  "Southeast valley - Paint spike",
-                "map_locations":  [{ "map": "South Continent", "x": 1824, "y": 820}]
+                "map_locations":  [{ "map": "Continent", "x": 1818, "y": 3948}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Second Continent - Outside Sacred River" }],
                 "name":  "Second Continent - Outside Sacred River",
-                "map_locations":  [{ "map": "Middle Continent", "x": 1319, "y": 920}]
+                "map_locations":  [{ "map": "Continent", "x": 1019, "y": 2391}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Dive - East of Lumiere" }],
                 "name":  "Dive - East of Lumiere",
-                "map_locations":  [{ "map": "South Continent", "x": 1608, "y": 1717}]
+                "map_locations":  [{ "map": "Continent", "x": 1656, "y": 4621}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Dive - Near The Meadows" }],
                 "name":  "Dive - Near The Meadows",
-                "map_locations":  [{ "map": "South Continent", "x": 1245, "y": 1286}]
+                "map_locations":  [{ "map": "Continent", "x": 1384, "y": 4298}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Dive - Near Gestral Beach Tower" }],
                 "name":  "Dive - Near Gestral Beach Tower",
-                "map_locations":  [{ "map": "Middle Continent", "x": 2546, "y": 693}]
+                "map_locations":  [{ "map": "Continent", "x": 1940, "y": 2221}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Dive - Under Serpenphare" }],
                 "name":  "Dive - Under Serpenphare",
-                "map_locations":  [{ "map": "Middle Continent", "x": 2114, "y": 1796}]
+                "map_locations":  [{ "map": "Continent", "x": 1616, "y": 3048}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Dive - NE of White Sands" }],
                 "name":  "Dive - NE of White Sands",
-                "map_locations":  [{ "map": "Middle Continent", "x": 2806, "y": 1401}]
+                "map_locations":  [{ "map": "Continent", "x": 2134, "y": 2752}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Dive - Below The Chosen Path" }],
                 "name":  "Dive - Below The Chosen Path",
-                "map_locations":  [{ "map": "Middle Continent", "x": 1521, "y": 807}]
+                "map_locations":  [{ "map": "Continent", "x": 1171, "y": 2306}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Dive - N of Sirene" }],
                 "name":  "Dive - N of Sirene",
-                "map_locations":  [{ "map": "North Continent", "x": 1655, "y": 1575}]
+                "map_locations":  [{ "map": "Continent", "x": 1406, "y": 1211}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Dive - Near SE Manor Door" }],
                 "name":  "Dive - Near SE Manor Door",
-                "map_locations":  [{ "map": "South Continent", "x": 1910, "y": 1150}]
+                "map_locations":  [{ "map": "Continent", "x": 1882, "y": 4196}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Dive - Below Endless Tower" }],
                 "name":  "Dive - Below Endless Tower",
-                "map_locations":  [{ "map": "South Continent", "x": 236, "y": 548}]
+                "map_locations":  [{ "map": "Continent", "x": 627, "y": 3744}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Dive - Below Floating Cemetery" }],
                 "name":  "Dive - Below Floating Cemetery",
-                "map_locations":  [{ "map": "Middle Continent", "x": 392, "y": 1363}]
+                "map_locations":  [{ "map": "Continent", "x": 324, "y": 2723}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Dive - S of Sinister Cave" }],
                 "name":  "Dive - S of Sinister Cave",
-                "map_locations":  [{ "map": "North Continent", "x": 3166, "y": 2323}]
+                "map_locations":  [{ "map": "Continent", "x": 2540, "y": 1772}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Dive - Near The Crows" }],
                 "name":  "Dive - Near The Crows",
-                "map_locations":  [{ "map": "North Continent", "x": 330, "y": 2263}]
+                "map_locations":  [{ "map": "Continent", "x": 412, "y": 1727}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Chromatic Aberration" }],
                 "name":  "Chromatic Aberration",
-                "map_locations":  [{ "map": "South Continent", "x": 413, "y": 1245}]
+                "map_locations":  [{ "map": "Continent", "x": 760, "y": 4267}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Chromatic Benisseur" }],
                 "name":  "Chromatic Benisseur",
-                "map_locations":  [{ "map": "South Continent", "x": 2000, "y": 1274}]
+                "map_locations":  [{ "map": "Continent", "x": 1950, "y": 4288}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Chromatic Bruler", "name": "Entrance - Continent/Chromatic Bruler" },
                               { "ref": "Entrance - Continent/First Continent - Near Chromatic Bruler", "name": "Entrance - Continent/First Continent - Near Chromatic Bruler" }],
-                "map_locations":  [{ "map": "South Continent", "x": 708, "y": 800}]
+                "map_locations":  [{ "map": "Continent", "x": 981, "y": 3933}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Chromatic Demineur", "name": "Entrance - Continent/Chromatic Demineur" },
                               { "ref": "Entrance - Continent/Second Continent - On broken bridge near Chromatic Demineur", "name": "Entrance - Continent/Second Continent - On broken bridge near Chromatic Demineur" }],
-                "map_locations":  [{ "map": "Middle Continent", "x": 1517, "y": 1488}]
+                "map_locations":  [{ "map": "Continent", "x": 1168, "y": 2817}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Chromatic Goblu", "name": "Entrance - Continent/Chromatic Goblu" },
                               { "ref": "Entrance - Continent/East underwater plateau with Chromatic Goblu", "name": "Entrance - Continent/East underwater plateau with Chromatic Goblu" }],
-                "map_locations":  [{ "map": "Middle Continent", "x": 2229, "y": 944}]
+                "map_locations":  [{ "map": "Continent", "x": 1702, "y": 2409}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Chromatic Moissoneuse", "name": "Entrance - Continent/Chromatic Moissoneuse" },
                               { "ref": "Entrance - Continent/North Sea - West beach of southernmost red island", "name": "Entrance - Continent/North Sea - West beach of southernmost red island" }],
-                "map_locations":  [{ "map": "Middle Continent", "x": 372, "y": 312}]
+                "map_locations":  [{ "map": "Continent", "x": 309, "y": 1935}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Chromatic Petank" }],
                 "name":  "Chromatic Petank",
-                "map_locations":  [{ "map": "South Continent", "x": 1787, "y": 340}]
+                "map_locations":  [{ "map": "Continent", "x": 1790, "y": 3588}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Chromatic Jar", "name": "Entrance - Continent/Chromatic Jar" },
                               { "ref": "Entrance - Continent/Island southwest of White Tree island", "name": "Entrance - Continent/Island southwest of White Tree island" }],
-                "map_locations":  [{ "map": "South Continent", "x": 171, "y": 853}]
+                "map_locations":  [{ "map": "Continent", "x": 578, "y": 3973}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Chromatic Reaper Cultist" }],
                 "name":  "Chromatic Reaper Cultist",
-                "map_locations":  [{ "map": "Middle Continent", "x": 2412, "y": 1401}]
+                "map_locations":  [{ "map": "Continent", "x": 1839, "y": 2752}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Chromatic Portier" }],
                 "name":  "Chromatic Portier",
-                "map_locations":  [{ "map": "South Continent", "x": 1618, "y": 1307}]
+                "map_locations":  [{ "map": "Continent", "x": 1664, "y": 4313}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Mime", "name": "Entrance - Continent/Mime" },
                               { "ref": "Entrance - Continent/Lost Gestral on red island near the mimes", "name": "Entrance - Continent/Lost Gestral on red island near the mimes" }],
-                "map_locations":  [{ "map": "Middle Continent", "x": 639, "y": 218}]
+                "map_locations":  [{ "map": "Continent", "x": 509, "y": 1864}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Frost Eveque" }],
                 "name":  "Frost Eveque",
-                "map_locations":  [{ "map": "Middle Continent", "x": 1653, "y": 1409}]
+                "map_locations":  [{ "map": "Continent", "x": 1270, "y": 2758}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Thunder Eveque" }],
                 "name":  "Thunder Eveque",
-                "map_locations":  [{ "map": "South Continent", "x": 1475, "y": 644}]
+                "map_locations":  [{ "map": "Continent", "x": 1556, "y": 3816}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Grosse Tete" }],
                 "name":  "Grosse Tete",
-                "map_locations":  [{ "map": "Middle Continent", "x": 1935, "y": 1477}]
+                "map_locations":  [{ "map": "Continent", "x": 1481, "y": 2809}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Serpenphare" }],
                 "name":  "Serpenphare",
-                "map_locations":  [{ "map": "Middle Continent", "x": 2326, "y": 1633}]
+                "map_locations":  [{ "map": "Continent", "x": 1774, "y": 2926}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Sprong" }],
                 "name":  "Sprong",
-                "map_locations":  [{ "map": "South Continent", "x": 406, "y": 62},
-                                   { "map": "Middle Continent", "x": 991, "y": 2145}]
+                "map_locations":  [{ "map": "Continent", "x": 754, "y": 3380},
+                                   { "map": "Continent", "x": 773, "y": 3310}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/First Continent - Bourgeon near Stone Wave Cliffs" }],
                 "name":  "First Continent - Bourgeon near Stone Wave Cliffs",
-                "map_locations":  [{ "map": "South Continent", "x": 961, "y": 752}]
+                "map_locations":  [{ "map": "Continent", "x": 1171, "y": 3897}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Second Continent - Bourgeon near Forgotten Battlefield" }],
                 "name":  "Second Continent - Bourgeon near Forgotten Battlefield",
-                "map_locations":  [{ "map": "Middle Continent", "x": 1573, "y": 2102}]
+                "map_locations":  [{ "map": "Continent", "x": 1210, "y": 3278}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Second Continent - Bourgeon far west" }],
                 "name":  "Second Continent - Bourgeon far west",
-                "map_locations":  [{ "map": "Middle Continent", "x": 710, "y": 1138}]
+                "map_locations":  [{ "map": "Continent", "x": 562, "y": 2554}]
             },
 
 
@@ -487,7 +487,7 @@
                               { "ref": "Entrance - Continent/Blabary - Item 7", "name":  "Blabary - Item 7" },
                               { "ref": "Entrance - Continent/Blabary - Item 8", "name":  "Blabary - Item 8" }
                              ],
-                "map_locations":  [{ "map": "South Continent", "x": 715, "y": 957}]
+                "map_locations":  [{ "map": "Continent", "x": 986, "y": 4051}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Carrabi - Item 1", "name":  "Carrabi - Item 1" },
@@ -499,7 +499,7 @@
                               { "ref": "Entrance - Continent/Carrabi - Item 7", "name":  "Carrabi - Item 7" },
                               { "ref": "Entrance - Continent/Carrabi - Item 8", "name":  "Carrabi - Item 8" }
                              ],
-                "map_locations":  [{ "map": "South Continent", "x": 928, "y": 834}]
+                "map_locations":  [{ "map": "Continent", "x": 1146, "y": 3958}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Jumeliba - Item 1", "name":  "Jumeliba - Item 1" },
@@ -511,7 +511,7 @@
                               { "ref": "Entrance - Continent/Jumeliba - Item 7", "name":  "Jumeliba - Item 7" },
                               { "ref": "Entrance - Continent/Jumeliba - Item 8", "name":  "Jumeliba - Item 8" }
                              ],
-                "map_locations":  [{ "map": "South Continent", "x": 792, "y": 741}]
+                "map_locations":  [{ "map": "Continent", "x": 1044, "y": 3889}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Appla - Item 1", "name":  "Appla - Item 1" },
@@ -523,7 +523,7 @@
                               { "ref": "Entrance - Continent/Appla - Item 7", "name":  "Appla - Item 7" },
                               { "ref": "Entrance - Continent/Appla - Item 8", "name":  "Appla - Item 8" }
                              ],
-                "map_locations":  [{ "map": "South Continent", "x": 1270, "y": 710}]
+                "map_locations":  [{ "map": "Continent", "x": 1402, "y": 3866}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Colaro - Item 1", "name":  "Colaro - Item 1" },
@@ -535,7 +535,7 @@
                               { "ref": "Entrance - Continent/Colaro - Item 7", "name":  "Colaro - Item 7" },
                               { "ref": "Entrance - Continent/Colaro - Item 8", "name":  "Colaro - Item 8" }
                              ],
-                "map_locations":  [{ "map": "South Continent", "x": 900, "y": 584}]
+                "map_locations":  [{ "map": "Continent", "x": 1125, "y": 3771}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Geranjo - Item 1", "name":  "Geranjo - Item 1" },
@@ -547,7 +547,7 @@
                               { "ref": "Entrance - Continent/Geranjo - Item 7", "name":  "Geranjo - Item 7" },
                               { "ref": "Entrance - Continent/Geranjo - Item 8", "name":  "Geranjo - Item 8" }
                              ],
-                "map_locations":  [{ "map": "South Continent", "x": 537, "y": 271}]
+                "map_locations":  [{ "map": "Continent", "x": 853, "y": 3536}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Chic Gestral Merchant - Item 1", "name":  "Chic Gestral Merchant - Item 1" },
@@ -559,7 +559,7 @@
                               { "ref": "Entrance - Continent/Chic Gestral Merchant - Item 7", "name":  "Chic Gestral Merchant - Item 7" },
                               { "ref": "Entrance - Continent/Chic Gestral Merchant - Item 8", "name":  "Chic Gestral Merchant - Item 8" }
                              ],
-                "map_locations":  [{ "map": "Middle Continent", "x": 1930, "y": 1390}]
+                "map_locations":  [{ "map": "Continent", "x": 1478, "y": 2744}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Pecha - Item 1", "name":  "Pecha - Item 1" },
@@ -571,7 +571,7 @@
                               { "ref": "Entrance - Continent/Pecha - Item 7", "name":  "Pecha - Item 7" },
                               { "ref": "Entrance - Continent/Pecha - Item 8", "name":  "Pecha - Item 8" }
                              ],
-                "map_locations":  [{ "map": "Middle Continent", "x": 1234, "y": 1486}]
+                "map_locations":  [{ "map": "Continent", "x": 956, "y": 2816}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Strabami - Item 1", "name":  "Strabami - Item 1" },
@@ -583,7 +583,7 @@
                               { "ref": "Entrance - Continent/Strabami - Item 7", "name":  "Strabami - Item 7" },
                               { "ref": "Entrance - Continent/Strabami - Item 8", "name":  "Strabami - Item 8" }
                              ],
-                "map_locations":  [{ "map": "Middle Continent", "x": 1428, "y": 1315}]
+                "map_locations":  [{ "map": "Continent", "x": 1101, "y": 2687}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Blakora - Item 1", "name":  "Blakora - Item 1" },
@@ -595,7 +595,7 @@
                               { "ref": "Entrance - Continent/Blakora - Item 7", "name":  "Blakora - Item 7" },
                               { "ref": "Entrance - Continent/Blakora - Item 8", "name":  "Blakora - Item 8" }
                              ],
-                "map_locations":  [{ "map": "Middle Continent", "x": 975, "y": 1415}]
+                "map_locations":  [{ "map": "Continent", "x": 761, "y": 2762}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Carnovi - Item 1", "name":  "Carnovi - Item 1" },
@@ -607,7 +607,7 @@
                               { "ref": "Entrance - Continent/Carnovi - Item 7", "name":  "Carnovi - Item 7" },
                               { "ref": "Entrance - Continent/Carnovi - Item 8", "name":  "Carnovi - Item 8" }
                              ],
-                "map_locations":  [{ "map": "Middle Continent", "x": 675, "y": 1150}]
+                "map_locations":  [{ "map": "Continent", "x": 536, "y": 2564}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Papasso - Item 1", "name":  "Papasso - Item 1" },
@@ -619,7 +619,7 @@
                               { "ref": "Entrance - Continent/Papasso - Item 7", "name":  "Papasso - Item 7" },
                               { "ref": "Entrance - Continent/Papasso - Item 8", "name":  "Papasso - Item 8" }
                              ],
-                "map_locations":  [{ "map": "Middle Continent", "x": 560, "y": 1190}]
+                "map_locations":  [{ "map": "Continent", "x": 450, "y": 2594}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Rederi - Item 1", "name":  "Rederi - Item 1" },
@@ -631,7 +631,7 @@
                               { "ref": "Entrance - Continent/Rederi - Item 7", "name":  "Rederi - Item 7" },
                               { "ref": "Entrance - Continent/Rederi - Item 8", "name":  "Rederi - Item 8" }
                              ],
-                "map_locations":  [{ "map": "Middle Continent", "x": 1765, "y": 220}]
+                "map_locations":  [{ "map": "Continent", "x": 1354, "y": 1866}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Granasori - Item 1", "name":  "Granasori - Item 1" },
@@ -643,7 +643,7 @@
                               { "ref": "Entrance - Continent/Granasori - Item 7", "name":  "Granasori - Item 7" },
                               { "ref": "Entrance - Continent/Granasori - Item 8", "name":  "Granasori - Item 8" }
                              ],
-                "map_locations":  [{ "map": "North Continent", "x": 1120, "y": 1260}]
+                "map_locations":  [{ "map": "Continent", "x": 1005, "y": 975}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Rubiju - Item 1", "name":  "Rubiju - Item 1" },
@@ -655,7 +655,7 @@
                               { "ref": "Entrance - Continent/Rubiju - Item 7", "name":  "Rubiju - Item 7" },
                               { "ref": "Entrance - Continent/Rubiju - Item 8", "name":  "Rubiju - Item 8" }
                              ],
-                "map_locations":  [{ "map": "North Continent", "x": 585, "y": 1740}]
+                "map_locations":  [{ "map": "Continent", "x": 604, "y": 1335}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Lucaroparfé - Item 1", "name":  "Lucaroparfé - Item 1" },
@@ -667,7 +667,7 @@
                               { "ref": "Entrance - Continent/Lucaroparfé - Item 7", "name":  "Lucaroparfé - Item 7" },
                               { "ref": "Entrance - Continent/Lucaroparfé - Item 8", "name":  "Lucaroparfé - Item 8" }
                              ],
-                "map_locations":  [{ "map": "South Continent", "x": 1940, "y": 1285}]
+                "map_locations":  [{ "map": "Continent", "x": 1905, "y": 4297}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Citrelo - Item 1", "name":  "Citrelo - Item 1" },
@@ -679,7 +679,7 @@
                               { "ref": "Entrance - Continent/Citrelo - Item 7", "name":  "Citrelo - Item 7" },
                               { "ref": "Entrance - Continent/Citrelo - Item 8", "name":  "Citrelo - Item 8" }
                              ],
-                "map_locations":  [{ "map": "Middle Continent", "x": 1315, "y": 890}]
+                "map_locations":  [{ "map": "Continent", "x": 1016, "y": 2368}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Pearo - Item 1", "name":  "Pearo - Item 1" },
@@ -691,7 +691,7 @@
                               { "ref": "Entrance - Continent/Pearo - Item 7", "name":  "Pearo - Item 7" },
                               { "ref": "Entrance - Continent/Pearo - Item 8", "name":  "Pearo - Item 8" }
                              ],
-                "map_locations":  [{ "map": "North Continent", "x": 2000, "y": 1775}]
+                "map_locations":  [{ "map": "Continent", "x": 1665, "y": 1361}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Sodasso - Item 1", "name":  "Sodasso - Item 1" },
@@ -703,74 +703,74 @@
                               { "ref": "Entrance - Continent/Sodasso - Item 7", "name":  "Sodasso - Item 7" },
                               { "ref": "Entrance - Continent/Sodasso - Item 8", "name":  "Sodasso - Item 8" }
                              ],
-                "map_locations":  [{ "map": "North Continent", "x": 188, "y": 1803}]
+                "map_locations":  [{ "map": "Continent", "x": 306, "y": 1382}]
             },
 
 
             {
                 "sections":  [{ "ref": "Entrance - Continent/Lost Gestral near Esquie's Nest" }],
                 "name":  "Lost Gestral near Esquie's Nest",
-                "map_locations":  [{ "map": "South Continent", "x": 873, "y": 915}]
+                "map_locations":  [{ "map": "Continent", "x": 1105, "y": 4019}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Lost Gestral near Stone Wave Cliffs" }],
                 "name":  "Lost Gestral near Stone Wave Cliffs",
-                "map_locations":  [{ "map": "South Continent", "x": 986, "y": 713}]
+                "map_locations":  [{ "map": "Continent", "x": 1190, "y": 3868}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Lost Gestral near Endless Night Sanctuary" }],
                 "name":  "Lost Gestral near Endless Night Sanctuary",
-                "map_locations":  [{ "map": "Middle Continent", "x": 3052, "y": 692}]
+                "map_locations":  [{ "map": "Continent", "x": 2319, "y": 2220}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Lost Gestral near White Tree" }],
                 "name":  "Lost Gestral near White Tree",
-                "map_locations":  [{ "map": "South Continent", "x": 277, "y": 695}]
+                "map_locations":  [{ "map": "Continent", "x": 658, "y": 3854}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Lost Gestral near Monoco's Station" }],
                 "name":  "Lost Gestral near Monoco's Station",
-                "map_locations":  [{ "map": "Middle Continent", "x": 1453, "y": 1362}]
+                "map_locations":  [{ "map": "Continent", "x": 1120, "y": 2722}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Lost Gestral on flying island" }],
                 "name":  "Lost Gestral on flying island",
-                "map_locations":  [{ "map": "South Continent", "x": 174, "y": 488}]
+                "map_locations":  [{ "map": "Continent", "x": 580, "y": 3699}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Lost Gestral near Coastal Cave" }],
                 "name":  "Lost Gestral near Coastal Cave",
-                "map_locations":  [{ "map": "Middle Continent", "x": 1933, "y": 1276}]
+                "map_locations":  [{ "map": "Continent", "x": 1480, "y": 2658}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Lost Gestral near The Reacher" }],
                 "name":  "Lost Gestral near The Reacher",
-                "map_locations":  [{ "map": "North Continent", "x": 119, "y": 1886}]
+                "map_locations":  [{ "map": "Continent", "x": 254, "y": 1444}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Gestral Beach: Wipeout - Reach the final Gestral" }],
                 "name":  "Gestral Beach - Wipeout",
-                "map_locations":  [{ "map": "South Continent", "x": 598, "y": 850}]
+                "map_locations":  [{ "map": "Continent", "x": 898, "y": 3970}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Gestral Beach: Only Up - Reach the top" }],
                 "name":  "Gestral Beach - Only Up",
-                "map_locations":  [{ "map": "Middle Continent", "x": 832, "y": 1268}]
+                "map_locations":  [{ "map": "Continent", "x": 654, "y": 2652}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Gestral Beach: Beach Volley - Beat Easy mode" }, { "ref": "Entrance - Continent/Gestral Beach: Beach Volley - Beat Medium mode" }, { "ref": "Entrance - Continent/Gestral Beach: Beach Volley - Beat Hard mode" }],
                 "name":  "Gestral Beach - Beach Volley",
-                "map_locations":  [{ "map": "South Continent", "x": 1457, "y": 238}]
+                "map_locations":  [{ "map": "Continent", "x": 1543, "y": 3512}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Gestral Beach: Gestral Race - Bronze medal" }, { "ref": "Entrance - Continent/Gestral Beach: Gestral Race - Silver medal" }, { "ref": "Entrance - Continent/Gestral Beach: Gestral Race - Gold medal" }],
                 "name":  "Gestral Beach - Gestral Race",
-                "map_locations":  [{ "map": "North Continent", "x": 2426, "y": 2097}]
+                "map_locations":  [{ "map": "Continent", "x": 1984, "y": 1603}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Gestral Beach: Climb Wall - Reach the top" }],
                 "name":  "Gestral Beach - Climb Wall",
-                "map_locations":  [{ "map": "Middle Continent", "x": 2490, "y": 464}]
+                "map_locations":  [{ "map": "Continent", "x": 1898, "y": 2049}]
             }
         ]
 

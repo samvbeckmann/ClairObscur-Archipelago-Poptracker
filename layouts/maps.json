@@ -5,35 +5,9 @@
             {
                 "title": "Continent",
                 "content": {
-                    "type": "tabbed",
-                    "tabs": [
-                        {
-                            "title": "South Continent",
-                            "content": {
-                                "type": "map",
-                                "maps": [
-                                    "South Continent"
-                                ]
-                            }
-                        },
-                        {
-                            "title": "Middle Continent",
-                            "content": {
-                                "type": "map",
-                                "maps": [
-                                    "Middle Continent"
-                                ]
-                            }
-                        },
-                        {
-                            "title": "North Continent",
-                            "content": {
-                                "type": "map",
-                                "maps": [
-                                    "North Continent"
-                                ]
-                            }
-                        }
+                    "type": "map",
+                    "maps": [
+                        "Continent"
                     ]
                 }
             },
