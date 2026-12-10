@@ -3,7 +3,7 @@
         "name": "Entrance - Sirene",
         "chest_unopened_img": "images/locked.png",
         "chest_opened_img": "images/checked.png",
-        "map_locations": [{"map": "Continent", "x": 1238, "y": 1484, "shape": "trapezoid", "size": 32}],
+        "map_locations": [{"map": "Continent", "x": 1238, "y": 1484, "shape": "trapezoid", "size": 26}],
         "sections": [
             {
                 "name": "Dancing Classes - Down verical zipline in first room",

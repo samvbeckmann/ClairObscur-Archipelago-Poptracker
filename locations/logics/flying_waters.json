@@ -3,7 +3,7 @@
         "name": "Entrance - Flying Waters",
         "chest_unopened_img": "images/locked.png",
         "chest_opened_img": "images/checked.png",
-        "map_locations": [{"map": "Continent", "x": 1049, "y": 4124, "shape": "trapezoid", "size": 32}],
+        "map_locations": [{"map": "Continent", "x": 1049, "y": 4124, "shape": "trapezoid", "size": 26}],
         "sections": [
             {
                 "name": "Coral Cave - On raised platform",

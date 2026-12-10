@@ -3,8 +3,8 @@
         "name": "Entrance - Yellow Harvest",
         "chest_unopened_img": "images/locked.png",
         "chest_opened_img": "images/checked.png",
-        "map_locations": [{"map": "Continent", "x": 909, "y": 3892, "shape": "trapezoid", "size": 32},
-                          {"map": "Continent", "x": 880, "y": 3862, "shape": "trapezoid", "size": 32}],
+        "map_locations": [{"map": "Continent", "x": 909, "y": 3892, "shape": "trapezoid", "size": 26},
+                          {"map": "Continent", "x": 880, "y": 3862, "shape": "trapezoid", "size": 26}],
         "sections": [
             {
                 "name": "Entrance - Near broken fountain",
