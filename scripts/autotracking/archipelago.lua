@@ -152,6 +152,11 @@ function incrementItem(item_code, item_type, multiplier)
 	end
 end
 
+-- Option values arrive as numbers or booleans. Toggles need a real boolean: in Lua, 0 is true
+local function option_on(value)
+	return value == true or (tonumber(value) or 0) ~= 0
+end
+
 -- apply everything needed from slot_data, called from onClear
 function apply_slot_data(slot_data)
 	-- put any code here that slot_data should affect (toggling setting items for example)
@@ -175,7 +180,7 @@ function apply_slot_data(slot_data)
 
 	-- Default autotab to on
 	local autotabItem = Tracker:FindObjectForCode("autotab")
-	autotabItem.Active = 1
+	autotabItem.Active = true
 
 	for _, goal_code in pairs(GOAL_CODES) do
 		local goalItem = Tracker:FindObjectForCode(goal_code)
@@ -202,21 +207,18 @@ function apply_slot_data(slot_data)
 		local itemOption = Tracker:FindObjectForCode("shuffle_free_aim")
 		--print("shuffle_free_aim: "..setOption)
 
-		itemOption.Active = setOption
-		if setOption == 1 then
-			item.Active = 0
-		elseif setOption == 0 then
-			item.Active = 1
-		end
+		-- Shuffled: Free Aim has to be found. Not shuffled: the player has it from the start
+		itemOption.Active = option_on(setOption)
+		item.Active = not option_on(setOption)
 	end
 
 	-- Gestral Shuffle
 	if options['gestral_shuffle'] then
 		local setOption = options['gestral_shuffle']
 		local itemOption = Tracker:FindObjectForCode("gestral_shuffle")
-		print("gestral_shuffle: "..setOption)
+		print("gestral_shuffle: "..tostring(setOption))
 
-		itemOption.Active = setOption
+		itemOption.Active = option_on(setOption)
 	end
 
 	-- include Endgame Locations
@@ -224,13 +226,14 @@ function apply_slot_data(slot_data)
 	if options['exclude_endgame_locations'] and goal_tier < 3 then
 		local setOption = options['exclude_endgame_locations']
 		local itemOption = Tracker:FindObjectForCode("include_endgame_locations")
-		print("exclude_endgame_locations: "..setOption)
+		print("exclude_endgame_locations: "..tostring(setOption))
 
-		itemOption.Active = setOption
+		-- excluded (0) hides them, filler and included show them
+		itemOption.Active = option_on(setOption)
 	else
 		print("Marking include_endgame_locations because the goal is tier 3")
 		local itemOption = Tracker:FindObjectForCode("include_endgame_locations")
-		itemOption.Active = 1
+		itemOption.Active = true
 	end
 
 	-- Gestral beach minigame rewards: excluded (0) hides them, filler and included show them
@@ -245,13 +248,10 @@ function apply_slot_data(slot_data)
 		local setOption = options['exclude_endless_tower']
 		local itemOption = Tracker:FindObjectForCode("include_endless_tower")
 		
-		print("exclude_endless_tower: "..setOption)
+		print("exclude_endless_tower: "..tostring(setOption))
 
-		if setOption == 0 then
-			itemOption.Active = 0
-		else
-			itemOption.Active = 1
-		end
+		-- excluded (0) hides it, filler and included show it
+		itemOption.Active = option_on(setOption)
 		
 	end
 
@@ -263,16 +263,10 @@ function apply_slot_data(slot_data)
 		local setOption = options['exclude_superbosses']
 		local itemOption = Tracker:FindObjectForCode("include_superbosses")
 
-		print("exclude_superbosses: "..setOption)
+		print("exclude_superbosses: "..tostring(setOption))
 
-		-- If exclude_superbosses is 0 (bosses are hidden), do not activate include_superbosses
-		if setOption == 0 then
-			itemOption.Active = 0
-		
-		-- If exclude_superbosses is 0 or 1 (don't care if incl or filler), activate to display
-		else 
-			itemOption.Active = 1
-		end
+		-- excluded (0) hides them, filler and included show them
+		itemOption.Active = option_on(setOption)
 	end
 
 
@@ -285,16 +279,16 @@ function apply_slot_data(slot_data)
 		local loc = 2
 		local extra_loc = 3
 
-		itemOptions[shopsanity].Active = shopOptions[shopsanity]
+		itemOptions[shopsanity].Active = option_on(shopOptions[shopsanity])
 		--print("shopsanity.Active is:")
 		--print(itemOptions[shopsanity].Active)
 
-		itemOptions[loc].Active = 1
+		itemOptions[loc].Active = true
 		itemOptions[loc].AcquiredCount = shopOptions[loc]
 		--print("location_per_shop.AcquiredCount is:")
 		--print(itemOptions[loc].AcquiredCount)
 
-		itemOptions[extra_loc].Active = 1
+		itemOptions[extra_loc].Active = true
 		itemOptions[extra_loc].AcquiredCount = shopOptions[extra_loc]
 		--print("extra_location_per_shop.AcquiredCount is:")
 		--print(itemOptions[extra_loc].AcquiredCount)
