@@ -45,11 +45,6 @@
                 "map_locations":  [{ "map": "Continent", "x": 1106, "y": 4114}]
             },
             {
-                "sections":  [{ "ref": "Entrance - Continent/Unknown 1" }],
-                "name":  "Unknown 1",
-                "map_locations":  [{ "map": "Continent", "x": 610, "y": 3590}]
-            },
-            {
                 "sections":  [{ "ref": "Entrance - Continent/First Continent - Paint spike west of Flying Waters exit" }],
                 "name":  "First Continent - Paint spike west of Flying Waters exit",
                 "map_locations":  [{ "map": "Continent", "x": 1006, "y": 4075}]
