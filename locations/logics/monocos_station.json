@@ -3,9 +3,9 @@
         "name": "Entrance - Monoco's Station",
         "chest_unopened_img": "images/locked.png",
         "chest_opened_img": "images/checked.png",
-        "map_locations": [{"map": "Continent", "x": 934, "y": 2643, "shape": "trapezoid", "size": 32},
-                          {"map": "Continent", "x": 880, "y": 2572, "shape": "trapezoid", "size": 32},
-                          {"map": "Continent", "x": 962, "y": 2561, "shape": "trapezoid", "size": 32}],
+        "map_locations": [{"map": "Continent", "x": 934, "y": 2643, "shape": "trapezoid", "size": 26},
+                          {"map": "Continent", "x": 880, "y": 2572, "shape": "trapezoid", "size": 26},
+                          {"map": "Continent", "x": 962, "y": 2561, "shape": "trapezoid", "size": 26}],
         "sections": [
             {
                 "name": "Back of station",

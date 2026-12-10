@@ -3,7 +3,7 @@
         "name": "Overview - Manor",
         "chest_unopened_img": "images/locked.png",
         "chest_opened_img": "images/checked.png",
-        "map_locations": [{"map": "Continent", "x": 592, "y": 3590, "shape": "trapezoid"}],
+        "map_locations": [{"map": "Continent", "x": 608, "y": 3582, "shape": "trapezoid"}],
         "sections": [
             {
                 "name": "Manor Door: From First Continent Sea - After library platforms",

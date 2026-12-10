@@ -3,8 +3,8 @@
         "name": "Entrance - Stone Wave Cliffs",
         "chest_unopened_img": "images/locked.png",
         "chest_opened_img": "images/checked.png",
-        "map_locations": [{"map": "Continent", "x": 1132, "y": 3862, "shape": "trapezoid", "size": 32},
-                          {"map": "Continent", "x": 1126, "y": 3795, "shape": "trapezoid", "size": 32}],
+        "map_locations": [{"map": "Continent", "x": 1132, "y": 3862, "shape": "trapezoid", "size": 26},
+                          {"map": "Continent", "x": 1126, "y": 3795, "shape": "trapezoid", "size": 26}],
         "sections": [
             {
                 "name": "Old Farm - Near Chromatic Gault 2",

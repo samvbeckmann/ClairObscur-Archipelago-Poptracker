@@ -3,7 +3,7 @@
         "name": "Entrance - Gestral Village",
         "chest_unopened_img": "images/locked.png",
         "chest_opened_img": "images/checked.png",
-        "map_locations": [{"map": "Continent", "x": 1016, "y": 3968, "shape": "trapezoid", "size": 32}],
+        "map_locations": [{"map": "Continent", "x": 1016, "y": 3968, "shape": "trapezoid", "size": 26}],
         "sections": [
             {
                 "name": "Steal from Victorifo",

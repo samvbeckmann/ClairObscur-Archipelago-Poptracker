@@ -3,8 +3,8 @@
         "name": "Entrance - Forgotten Battlefield",
         "chest_unopened_img": "images/locked.png",
         "chest_opened_img": "images/checked.png",
-        "map_locations": [{"map": "Continent", "x": 1117, "y": 3069, "shape": "trapezoid", "size": 32},
-                          {"map": "Continent", "x": 1162, "y": 2956, "shape": "trapezoid", "size": 32}],
+        "map_locations": [{"map": "Continent", "x": 1117, "y": 3069, "shape": "trapezoid", "size": 26},
+                          {"map": "Continent", "x": 1162, "y": 2956, "shape": "trapezoid", "size": 26}],
         "sections": [
             {
                 "name": "Main Gate - Left side wooden deck",

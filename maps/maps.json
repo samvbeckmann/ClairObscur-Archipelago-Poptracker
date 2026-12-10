@@ -1,7 +1,7 @@
 [
   {
     "name": "Continent",
-    "location_size": 20,
+    "location_size": 16,
     "location_border_thickness": 2,
     "img": "images/maps/world_continent.png"
   },
@@ -61,7 +61,7 @@
   },
   {
     "name": "Visages",
-    "location_size": 20,
+    "location_size": 16,
     "location_border_thickness": 2,
     "img": "images/maps/visages.png"
   },
@@ -73,7 +73,7 @@
   },
   {
     "name": "The Monolith",
-    "location_size": 20,
+    "location_size": 16,
     "location_border_thickness": 2,
     "img": "images/maps/the_monolith.png"
   },
@@ -109,7 +109,7 @@
   },
   {
     "name": "Frozen Hearts",
-    "location_size": 20,
+    "location_size": 16,
     "location_border_thickness": 2,
     "img": "images/maps/frozen_hearts.png"
   },
