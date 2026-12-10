@@ -17,7 +17,7 @@
             {
                 "sections":  [{ "ref": "Entrance - Multiple Locations/Ancient Sanctuary or Forgotten Battlefield: Entrance - Across bridge or Fort Ruins - In left ruins near dead end" }],
                 "name":  "Ancient Sanctuary or Forgotten Battlefield: Entrance - Across bridge or Fort Ruins - In left ruins near dead end",
-                "access_rules": ["paintbreak"]
+                "access_rules": ["PaintBreak"]
             },
             {
                 "name": "Battlefield - On wooden platform near Petank end",
@@ -101,7 +101,7 @@
             },
             {
                 "name": "Fort Ruins - Behind Paint Spike",
-                "access_rules": ["paintbreak"]
+                "access_rules": ["PaintBreak"]
             },
             {
                 "name": "Battlefield - Paint Cage",

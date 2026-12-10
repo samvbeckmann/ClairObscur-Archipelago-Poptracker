@@ -43,7 +43,7 @@
             },
             {
                 "name": "Gestrals - Break Paint Spike",
-                "access_rules": ["paintbreak"]
+                "access_rules": ["PaintBreak"]
             }
         ]
 
