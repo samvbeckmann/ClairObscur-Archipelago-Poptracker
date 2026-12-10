@@ -186,12 +186,12 @@
             },
             {
                 "name": "Clea Unleashed",
-                "access_rules": ["EndlessTower,$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|32]"],
+                "access_rules": ["EndlessTower,$sky_no_pp,FlyingManor,[PaintedPower],[$calculate_picto_count_from_level|32]"],
                 "visibility_rules": ["include_superbosses"]
             },
             {
                 "name": "Simon, the Divergent Star",
-                "access_rules": ["EndlessTower,$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|32]"],
+                "access_rules": ["EndlessTower,$sky_no_pp,RenoirsDrafts,$dive,[PaintedPower],[$calculate_picto_count_from_level|32]"],
                 "visibility_rules": ["include_superbosses"]
             }
         ],
