@@ -187,15 +187,15 @@
 
             {
                 "name": "The Curator",
-                "access_rules":  ["[paintedpower],$goal_finishes_run|curator","[paintedpower],[Verso]","[paintedpower],[Maelle]"]
+                "access_rules":  ["[PaintedPower],$goal_finishes_run|curator","[PaintedPower],[Verso]","[PaintedPower],[Maelle]"]
             },
             {
                 "name": "Chromatic Echassier",
-                "access_rules":  ["[paintedpower]"]
+                "access_rules":  ["[PaintedPower]"]
             },
             {
                 "name": "Creation",
-                "access_rules":  ["[paintedpower]"]
+                "access_rules":  ["[PaintedPower]"]
             },
 
 

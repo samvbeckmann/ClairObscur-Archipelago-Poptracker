@@ -56,11 +56,11 @@
 
             {
                 "name": "Simon",
-                "access_rules": ["[paintedpower]"]
+                "access_rules": ["[PaintedPower]"]
             },
             {
                 "name": "Entrance - Chromatic Creation",
-                "access_rules": ["PaintBreak,[paintedpower]"]
+                "access_rules": ["PaintBreak,[PaintedPower]"]
             },
 
             {

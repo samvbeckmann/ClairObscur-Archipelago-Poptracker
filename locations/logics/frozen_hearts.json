@@ -169,19 +169,19 @@
 
             {
                 "name": "Gargant",
-                "access_rules": ["[paintedpower]"]
+                "access_rules": ["[PaintedPower]"]
             },
             {
                 "name": "Chromatic Veilleur",
-                "access_rules": ["[paintedpower]"]
+                "access_rules": ["[PaintedPower]"]
             },
             {
                 "name": "Mime",
-                "access_rules": ["[paintedpower]"]
+                "access_rules": ["[PaintedPower]"]
             },
             {
                 "name": "Petank",
-                "access_rules": ["[paintedpower]"]
+                "access_rules": ["[PaintedPower]"]
             },
 
             {

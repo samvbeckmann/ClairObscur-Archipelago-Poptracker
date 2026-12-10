@@ -7,7 +7,7 @@
         "sections": [
             {
                 "name": "Chromatic Glissando",
-                "access_rules": ["[paintedpower]"]
+                "access_rules": ["[PaintedPower]"]
             }
         ],
         "access_rules": ["$sky_no_pp,[$calculate_picto_count_from_level|20]"],
