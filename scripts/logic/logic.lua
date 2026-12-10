@@ -18,45 +18,34 @@ end
 function has_lost_gestral(count)
     if has("gestral_shuffle") then
         return has_at_least("LostGestral", tonumber(count))
-    else
-        local calculatedCount = 0
+    end
 
-        --Esquies Nest (1)
-        if(firstcont_north()) then
-            calculatedCount = calculatedCount + 1
+    -- Each gestral's area access with how many gestrals it has; under-levelled routes count as sequence breaks
+    local areas = {
+        {firstcont_north(), 1},             --Esquies Nest (1)
+        {firstcont_north_and_esquie(), 1},  --Outside SWC (2)
+        {south_sea(), 1},                   --White Tree (3)
+        {secondcont_south(), 1},            --near Monoco's Station (4)
+        {north_sea(), 2},                   --Near Costal Cave and mimes on red island after OL (6)
+        {sky_no_pp(), 3},                   --ENS, Reacher, and ET (9)
+    }
+    local inLogic, withBreaks = 0, 0
+    for _, area in ipairs(areas) do
+        local access = area[1]
+        if access == true or access == AccessibilityLevel.Normal then
+            inLogic = inLogic + area[2]
         end
+        if reaches(access) then
+            withBreaks = withBreaks + area[2]
+        end
+    end
 
-        --Outside SWC (2)
-        if(firstcont_north_and_esquie()) then
-            calculatedCount = calculatedCount + 1
-        end
-
-        --White Tree (3)
-        if(south_sea()) then
-            calculatedCount = calculatedCount + 1
-        end
-
-        --near Monoco's Station (4)
-        if(secondcont_south()) then
-            calculatedCount = calculatedCount + 1
-        end
-
-        --Near Costal Cave and mimes on red island after OL (6)
-        if(north_sea()) then
-            calculatedCount = calculatedCount + 2
-        end
-
-        --ENS, Reacher, and ET (9)
-        if(sky_no_pp()) then
-            calculatedCount = calculatedCount + 3
-        end
-
-        if(calculatedCount >= tonumber(count)) then
-            return true
-        else
-            return false
-        end
-    end 
+    if inLogic >= tonumber(count) then
+        return AccessibilityLevel.Normal
+    elseif withBreaks >= tonumber(count) then
+        return AccessibilityLevel.SequenceBreak
+    end
+    return AccessibilityLevel.None
 end
 
 function has_beast_part(count)
@@ -120,24 +109,78 @@ function firstcont_south()
     return true --for random starting location, if that is ever added.
 end
 
+-- Area functions return an AccessibilityLevel so that being under-levelled for a
+-- route shows its checks as a sequence break (yellow), not out of logic (red).
+-- Use reaches() when Lua code needs a plain yes/no.
+
+local NORMAL = AccessibilityLevel.Normal
+local SEQUENCE_BREAK = AccessibilityLevel.SequenceBreak
+local NONE = AccessibilityLevel.None
+
+-- Normal at this gear level, otherwise only a sequence break
+local function level_access(level)
+    if calculate_picto_count_from_level(level) then
+        return NORMAL
+    end
+    return SEQUENCE_BREAK
+end
+
+local function weakest(a, b)
+    return math.min(a, b)
+end
+
+-- True when an area function's result is reachable in logic or by sequence break
+function reaches(access)
+    return access ~= nil and access ~= false and access ~= NONE
+end
+
 function firstcont_north()
-    return (has("swim") or (has("FlyingWaters") and calculate_picto_count_from_level(3)) or has("fly")) --Picto level 3 gotten from the flying_waters.json in the logic folder
+    if has("swim") or has("fly") then
+        return NORMAL
+    end
+    if has("FlyingWaters") then
+        return level_access(3) --Picto level 3 gotten from the flying_waters.json in the logic folder
+    end
+    return NONE
 end
 
 function firstcont_north_and_esquie()
-    return has("esquie") and firstcont_north()
+    if not has("esquie") then
+        return NONE
+    end
+    return firstcont_north()
 end
 
 function secondcont_south()
-    return (south_sea() and has("ForgottenBattlefield") and calculate_picto_count_from_level(8)) or north_sea() --Picto level 8 gotten from the forgotten_battlefield.json in the logic folder
+    if north_sea() then
+        return NORMAL
+    end
+    if south_sea() and has("ForgottenBattlefield") then
+        return level_access(8) --Picto level 8 gotten from the forgotten_battlefield.json in the logic folder
+    end
+    return NONE
+end
+
+-- Through Monoco's Station from the south of the second continent
+local function through_monocos_station()
+    if not has("MonocosStation") then
+        return NONE
+    end
+    return weakest(secondcont_south(), level_access(9)) --Picto level 9 gotten from the monocos_station.json in the logic folder
 end
 
 function secondcont_nw()
-    return (secondcont_south() and has("MonocosStation") and calculate_picto_count_from_level(9)) or has("coral") or has("fly") --Picto level 9 gotten from the monocos_station.json in the logic folder
+    if has("coral") or has("fly") then
+        return NORMAL
+    end
+    return through_monocos_station()
 end
 
 function secondcont_ne()
-    return (secondcont_south() and has("MonocosStation") and calculate_picto_count_from_level(9)) or has("fly") --Picto level 9 gotten from the monocos_station.json in the logic folder
+    if has("fly") then
+        return NORMAL
+    end
+    return through_monocos_station()
 end
 
 function sky()
