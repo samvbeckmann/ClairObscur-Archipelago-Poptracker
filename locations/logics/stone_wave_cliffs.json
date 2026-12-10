@@ -293,6 +293,6 @@
                 "visibility_rules": ["EnableFlags"]
             }
         ],
-        "access_rules": ["$firstcont_north_and_esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]","FlyingWaters,esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]"]
+        "access_rules": ["^$firstcont_north_and_esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]","FlyingWaters,esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]"]
     }
 ]
