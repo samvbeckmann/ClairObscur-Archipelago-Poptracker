@@ -270,6 +270,6 @@
                 "visibility_rules": ["EnableFlags"]
             }
         ],
-        "access_rules": ["$north_sea,Sirene,[$calculate_picto_count_from_level|13]"]
+        "access_rules": ["^$north_sea,Sirene,[$calculate_picto_count_from_level|13]"]
     }
 ]

@@ -200,6 +200,9 @@ function apply_slot_data(slot_data)
 	local goalRequirementItem = Tracker:FindObjectForCode("goal_requirement")
 	goalRequirementItem.CurrentStage = goalRequirement
 
+	-- Area logic paces the sea crossings (older seeds don't send it: no gates then)
+	AREA_LOGIC = tonumber(options['area_logic']) or 0
+
 	-- Characters not shuffled: count them all as owned, like the apworld (The Chosen Path has its own rule)
 	CHAR_SHUFFLE = option_on(options['char_shuffle'])
 	if not CHAR_SHUFFLE then

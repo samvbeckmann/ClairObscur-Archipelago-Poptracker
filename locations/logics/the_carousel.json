@@ -14,7 +14,7 @@
                 "access_rules": []
             }
         ],
-        "access_rules": ["^$secondcont_ne","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"]
+        "access_rules": ["^$secondcont_ne","^$south_sea,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"]
 
     }
 ]

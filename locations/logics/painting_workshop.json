@@ -9,11 +9,11 @@
         "sections": [
             {
                 "name": "Lampmaster",
-                "access_rules": ["$has_beast_part|3,$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|30]"],
+                "access_rules": ["$has_beast_part|3,^$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|30]"],
                 "visibility_rules": []
             }
         ],
-        "access_rules": ["$south_sea"],
+        "access_rules": ["^$south_sea"],
         "visibility_rules": ["$should_endgame_location_be_visible|30"]
 
     }

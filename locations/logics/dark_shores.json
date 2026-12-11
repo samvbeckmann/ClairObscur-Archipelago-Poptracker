@@ -47,7 +47,7 @@
                 "visibility_rules": ["EnableFlags"]
             }
         ],
-        "access_rules": ["$south_sea,[PaintedPower],[$calculate_picto_count_from_level|23]"],
+        "access_rules": ["^$south_sea,[PaintedPower],[$calculate_picto_count_from_level|23]"],
         "visibility_rules": ["$should_endgame_location_be_visible|23"]
 
     }

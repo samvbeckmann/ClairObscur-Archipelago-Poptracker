@@ -133,7 +133,7 @@
                 "visibility_rules": ["EnableFlags"]
             }
         ],
-        "access_rules": ["FallingLeaves,$north_sea,[$calculate_picto_count_from_level|14]"]
+        "access_rules": ["FallingLeaves,^$north_sea,[$calculate_picto_count_from_level|14]"]
 
     }
 ]

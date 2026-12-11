@@ -11,7 +11,7 @@
                 "visibility_rules": []
             }
         ],
-        "access_rules": ["$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|31]"],
+        "access_rules": ["^$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|31]"],
         "visibility_rules": ["$should_endgame_location_be_visible|31"]
 
     }
