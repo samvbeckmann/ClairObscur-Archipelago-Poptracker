@@ -122,7 +122,7 @@
 
             {
                 "name": "Alicia",
-                "access_rules": ["[Maelle],Gustave", "[Gustave],Maelle"]
+                "access_rules": ["$party_member|Maelle"]
             },
             {
                 "name": "Peak - Chromatic Braseleur",
@@ -262,7 +262,7 @@
                 "visibility_rules": ["EnableFlags"]
             }
         ],
-        "access_rules": ["^$sky_no_pp,TheReacher,$party_member|Maelle,[PaintedPower],[$calculate_picto_count_from_level|20]"],
+        "access_rules": ["^$sky_no_pp,TheReacher,[PaintedPower],[$calculate_picto_count_from_level|20]"],
         "visibility_rules": ["$should_endgame_location_be_visible|20"]
     }
 ]
