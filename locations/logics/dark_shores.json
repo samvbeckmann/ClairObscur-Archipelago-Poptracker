@@ -40,6 +40,11 @@
             {
                 "name": "Dark Shores: In boxes 1",
                 "access_rules": []
+            },
+            {
+                "name": "Flag - Entrance",
+                "access_rules": [],
+                "visibility_rules": ["EnableFlags"]
             }
         ],
         "access_rules": ["$south_sea,[PaintedPower],[$calculate_picto_count_from_level|23]"],

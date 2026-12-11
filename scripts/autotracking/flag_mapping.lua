@@ -94,6 +94,7 @@ FLAG_MAPPING = {
     ["Level_Side_VersosDraft=>CandyLand"] = { "@Entrance - Verso's Drafts/Flag - Candy Land" },
     ["Level_Side_VersosDraft=>OpenField"] = { "@Entrance - Verso's Drafts/Flag - Open Playground" },
     ["Level_Side_VersosDraft=>LicornapiedStation"] = { "@Entrance - Verso's Drafts/Flag - Licornapieds Station" },
-    ["Level_Small_EsquieRealCousin=>MainField"] = { "@Entrance - Verso's Drafts/Flag - Root of All Evil" }
+    ["Level_Small_EsquieRealCousin=>MainField"] = { "@Entrance - Verso's Drafts/Flag - Root of All Evil" },
+    ["Level_DarkShores_Main_V1=>Entry"] = { "@Entrance - Dark Shores/Flag - Entrance" }
     
 }
