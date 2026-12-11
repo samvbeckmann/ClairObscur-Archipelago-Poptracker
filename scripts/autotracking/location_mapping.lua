@@ -1351,6 +1351,7 @@ LOCATION_MAPPING = {
     ["Level_Main_ForgottenBattlefield_V2=>DuallistArena"] = { "@Entrance - Forgotten Battlefield/Flag - Ancient Bridge" },
     ["Level_YellowForest_Main=>Lake"] = { "@Entrance - Yellow Harvest/Flag - Harvester's Hollow" },
     ["Level_YellowForest_Main=>Entry"] = { "@Entrance - Yellow Harvest/Flag - Entrance" },
+    ["Level_DarkShores_Main_V1=>Entry"] = { "@Entrance - Dark Shores/Flag - Entrance" },
     ["Level_YellowForest_Main=>Arena"] = { "@Entrance - Yellow Harvest/Flag - Yellow Spire Wrecks" },
     ["Level_OraneForest_Main=>CenterPlazza"] = { "@Entrance - Falling Leaves/Flag - Resinveil Grove" },
     ["Level_OraneForest_Main=>Scavenger"] = { "@Entrance - Falling Leaves/Flag - Scavenger" },

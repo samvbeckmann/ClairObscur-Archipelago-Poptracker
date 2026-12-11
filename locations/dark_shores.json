@@ -46,6 +46,11 @@
                 "sections":  [{ "ref": "Entrance - Dark Shores/Dark Shores: In boxes 1" }],
                 "name":  "Dark Shores: In boxes 1",
                 "map_locations":  [{ "map": "Dark Shores", "x": 39, "y": 107}]
+            },
+            {
+                "sections":  [{ "ref": "Entrance - Dark Shores/Flag - Entrance" }],
+                "name":  "Flag - Entrance",
+                "map_locations":  [{ "map": "Dark Shores", "x": 98, "y": 242, "shape": "diamond"}]
             }
         ]
 
