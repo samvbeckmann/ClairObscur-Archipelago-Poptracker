@@ -340,7 +340,7 @@
                 "visibility_rules": ["EnableFlags"]
             }
         ],
-        "access_rules": ["VersosDrafts,$dive,[PaintedPower],[$calculate_picto_count_from_level|29]"],
+        "access_rules": ["VersosDrafts,$dive,^$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|29]"],
         "visibility_rules": ["$should_endgame_location_be_visible|31"]
     }
 ]
