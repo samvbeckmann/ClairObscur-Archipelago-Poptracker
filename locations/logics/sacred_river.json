@@ -12,7 +12,7 @@
             
             {
                 "name": "Golgra",
-                "access_rules": ["Verso,Monoco,[PaintedPower]","[Verso],Monoco,[PaintedPower]","[Monoco],Verso,[PaintedPower]"]
+                "access_rules": ["$party_member|Monoco,[PaintedPower]"]
             },
 
             {
@@ -101,7 +101,7 @@
                 "visibility_rules": ["$extra_shop_count|8|Gestral Merchant"]
             }
         ],
-        "access_rules": ["$sky_no_pp"],
+        "access_rules": ["^$sky_no_pp"],
         "visibility_rules": ["$should_endgame_location_be_visible|15"]
 
     }

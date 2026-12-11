@@ -23,7 +23,7 @@
                 "access_rules": ["[PaintedPower],[$calculate_picto_count_from_level|22]"]
             }
         ],
-        "access_rules": ["$sky_no_pp,[PaintedPower]"],
+        "access_rules": ["^$sky_no_pp,[PaintedPower]"],
         "visibility_rules": ["$should_endgame_location_be_visible|22"]
 
     }

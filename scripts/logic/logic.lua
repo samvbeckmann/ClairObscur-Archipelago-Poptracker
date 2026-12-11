@@ -70,6 +70,11 @@ end
 
 -- The canvases need five characters. Shuffled: Lune, Sciel, Monoco, Maelle and Verso.
 -- Not shuffled: the areas where the story gives them (the apworld's rule for The Chosen Path)
+-- A character the apworld requires for an area when characters are shuffled (they're all owned otherwise)
+function party_member(character)
+    return not CHAR_SHUFFLE or has(character)
+end
+
 function chosen_path_party()
     if CHAR_SHUFFLE then
         for _, character in ipairs({"Lune", "Sciel", "Monoco", "Maelle", "Verso"}) do
@@ -114,14 +119,6 @@ end
 
 -- Continent Pathing Functions
 
-function south_sea()
-    return has("swim")
-end
-
-function north_sea()
-    return (has("coral")) or has("fly")
-end
-
 function firstcont_south()
     return true --for random starting location, if that is ever added.
 end
@@ -152,14 +149,69 @@ function reaches(access)
     return access ~= nil and access ~= false and access ~= NONE
 end
 
+local function best(a, b)
+    return math.max(a, b)
+end
+
+-- The apworld's pacing gates at the sea crossings. They pace the fill, not the game: crossing without them
+-- is a sequence break. Area logic (slot data area_logic: 0 none, 1 normal, 2 hard) wants area tickets,
+-- character shuffle wants a party of 3 for the South Sea and 4 for the North Sea.
+local function has_count(codes, needed)
+    local count = 0
+    for _, code in ipairs(codes) do
+        if has(code) then
+            count = count + 1
+        end
+    end
+    return count >= needed
+end
+
+local function gate(area_codes, area_total, party)
+    local area_logic = AREA_LOGIC or 0
+    if area_logic > 0 and not has_count(area_codes, area_total // area_logic) then
+        return SEQUENCE_BREAK
+    end
+    if CHAR_SHUFFLE and party and not has_count({"Gustave", "Maelle", "Lune", "Sciel", "Monoco", "Verso"}, party) then
+        return SEQUENCE_BREAK
+    end
+    return NORMAL
+end
+
+-- First Continent South -> South Sea
+local function south_sea_gate()
+    return gate({"FlyingWaters", "AncientSanctuary", "YellowHarvest", "StoneWaveCliffs"}, 4, 3)
+end
+
+-- South Sea -> North Sea, after the South Sea's own gate
+local function north_sea_gate()
+    return weakest(south_sea_gate(), gate({"ForgottenBattlefield", "OldLumiere"}, 2, 4))
+end
+
+-- North Sea -> The Monolith and North Sea -> Sky
+function upper_gate()
+    return weakest(north_sea_gate(), gate({"Visages", "Sirene"}, 2, nil))
+end
+
+function south_sea()
+    if not has("swim") then
+        return NONE
+    end
+    return south_sea_gate()
+end
+
+function north_sea()
+    if not (has("coral") or has("fly")) then
+        return NONE
+    end
+    return north_sea_gate()
+end
+
 function firstcont_north()
-    if has("swim") or has("fly") then
-        return NORMAL
-    end
+    local access = south_sea()
     if has("FlyingWaters") then
-        return level_access(3) --Picto level 3 gotten from the flying_waters.json in the logic folder
+        access = best(access, level_access(3)) --Picto level 3 gotten from the flying_waters.json in the logic folder
     end
-    return NONE
+    return access
 end
 
 function firstcont_north_and_esquie()
@@ -170,13 +222,14 @@ function firstcont_north_and_esquie()
 end
 
 function secondcont_south()
-    if north_sea() then
-        return NORMAL
+    local access = NONE
+    if has("coral") or has("fly") then
+        access = south_sea() --South Sea -> Second Continent South with the third rock
     end
-    if south_sea() and has("ForgottenBattlefield") then
-        return level_access(8) --Picto level 8 gotten from the forgotten_battlefield.json in the logic folder
+    if has("ForgottenBattlefield") then
+        access = best(access, weakest(south_sea(), level_access(8))) --Picto level 8 gotten from the forgotten_battlefield.json in the logic folder
     end
-    return NONE
+    return access
 end
 
 -- Through Monoco's Station from the south of the second continent
@@ -188,25 +241,29 @@ local function through_monocos_station()
 end
 
 function secondcont_nw()
+    local access = through_monocos_station()
     if has("coral") or has("fly") then
-        return NORMAL
+        access = best(access, south_sea()) --South Sea -> Second Continent NW with the third rock
     end
-    return through_monocos_station()
+    return access
 end
 
 function secondcont_ne()
-    if has("fly") then
-        return NORMAL
-    end
-    return through_monocos_station()
+    return best(through_monocos_station(), sky_no_pp())
 end
 
 function sky()
-    return has("fly") and has("PaintedPower")
+    if not has("PaintedPower") then
+        return NONE
+    end
+    return sky_no_pp()
 end
 
 function sky_no_pp()
-    return has("fly")
+    if not has("fly") then
+        return NONE
+    end
+    return upper_gate()
 end
 
 function dive()

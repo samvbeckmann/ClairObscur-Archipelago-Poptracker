@@ -19,7 +19,7 @@
                 "access_rules": []
             }
         ],
-        "access_rules": ["$south_sea,[$calculate_picto_count_from_level|9]"]
+        "access_rules": ["^$south_sea,[$calculate_picto_count_from_level|9]"]
 
     }
 ]

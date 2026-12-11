@@ -293,7 +293,7 @@
                 "visibility_rules": ["hidden"]
             }
         ],
-        "access_rules": ["$sky_no_pp,FlyingManor,[PaintedPower],[$calculate_picto_count_from_level|28]"],
+        "access_rules": ["^$sky_no_pp,FlyingManor,[PaintedPower],[$calculate_picto_count_from_level|28]"],
         "visibility_rules": ["$should_endgame_location_be_visible|28"]
     }
 ]

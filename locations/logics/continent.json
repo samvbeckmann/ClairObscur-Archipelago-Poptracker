@@ -42,7 +42,7 @@
         "sections": [
             {
                 "name": "Journal - Expedition 64",
-                "access_rules": ["$south_sea"],
+                "access_rules": ["^$south_sea"],
                 "visibility_rules": ["journal_locations"]
             },
             {
@@ -52,37 +52,37 @@
             },
             {
                 "name": "Journal - Expedition 48",
-                "access_rules": ["^$secondcont_south", "swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
+                "access_rules": ["^$secondcont_south", "^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
                 "visibility_rules": ["journal_locations"]
             },
             {
                 "name": "Journal - Expedition 47",
-                "access_rules": ["^$secondcont_south", "swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
+                "access_rules": ["^$secondcont_south", "^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
                 "visibility_rules": ["journal_locations"]
             },
             {
                 "name": "Journal - Expedition 43",
-                "access_rules": ["$north_sea"],
+                "access_rules": ["^$north_sea"],
                 "visibility_rules": ["journal_locations"]
             },
             {
                 "name": "Journal - Expedition 40",
-                "access_rules": ["$north_sea"],
+                "access_rules": ["^$north_sea"],
                 "visibility_rules": ["journal_locations"]
             },
             {
                 "name": "Journal - Expedition 37",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["journal_locations"]
             },
             {
                 "name": "Journal - Julie Search and Rescue",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["journal_locations"]
             },
             {
                 "name": "Journal - Verso",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["journal_locations"]
             },
             {
@@ -95,11 +95,11 @@
             },
             {
                 "name": "First Continent - Northeast of Dark Shores beach",
-                "access_rules": ["$sky_no_pp"]
+                "access_rules": ["^$sky_no_pp"]
             },
             {
                 "name": "First Continent - Beach outside The Meadows",
-                "access_rules": ["$south_sea"]
+                "access_rules": ["^$south_sea"]
             },
             {
                 "name": "First Continent - Just outside Spring Meadows",
@@ -159,256 +159,256 @@
             },
             {
                 "name": "First Continent - Outside Gestral Village",
-                "access_rules": ["^$firstcont_north,AncientSanctuary,[$calculate_picto_count_from_level|4]","$sky_no_pp","FlyingWaters,AncientSanctuary,[$calculate_picto_count_from_level|4]"]
+                "access_rules": ["^$firstcont_north,AncientSanctuary,[$calculate_picto_count_from_level|4]","^$sky_no_pp","FlyingWaters,AncientSanctuary,[$calculate_picto_count_from_level|4]"]
             },
             {
                 "name": "On the island with White Tree",
-                "access_rules": ["$south_sea"]
+                "access_rules": ["^$south_sea"]
             },
             {
                 "name": "Island southwest of White Tree island",
-                "access_rules": ["$south_sea"]
+                "access_rules": ["^$south_sea"]
             },
             {
                 "name": "Beach at the base of Endless Tower",
-                "access_rules": ["$south_sea"]
+                "access_rules": ["^$south_sea"]
             },
             {
                 "name": "Bottom of the cliff next to Endless Tower",
-                "access_rules": ["$south_sea"]
+                "access_rules": ["^$south_sea"]
             },
             {
                 "name": "First Continent Sea - Next to merchant on island near Sprong",
-                "access_rules": ["$south_sea"]
+                "access_rules": ["^$south_sea"]
             },
             {
                 "name": "First Continent Sea - On the beach near Sprong",
-                "access_rules": ["$south_sea"]
+                "access_rules": ["^$south_sea"]
             },
             {
                 "name": "First Continent Sea - Paint spike outside Stone Wave Cliffs Cave",
-                "access_rules": ["PaintBreak,$south_sea"]
+                "access_rules": ["PaintBreak,^$south_sea"]
             },
             {
                 "name": "First Continent - Near Dark Shores",
-                "access_rules": ["$south_sea"]
+                "access_rules": ["^$south_sea"]
             },
             {
                 "name": "Sky - Cliff near Endless Tower",
-                "access_rules": ["$sky_no_pp"]
+                "access_rules": ["^$sky_no_pp"]
             },
             {
                 "name": "Second Continent - Outside Boat Graveyard",
-                "access_rules": ["^$secondcont_south","coral","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"]
+                "access_rules": ["^$secondcont_south","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"]
             },
             {
                 "name": "Second Continent - Ruined wall near Coastal Cave",
-                "access_rules": ["^$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"]
+                "access_rules": ["^$secondcont_south","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"]
             },
             {
                 "name": "Bourgeon plateau southeast of Forgotten Battlefield",
-                "access_rules": ["$sky_no_pp"]
+                "access_rules": ["^$sky_no_pp"]
             },
             {
                 "name": "Second Continent - On the hill north of Stone Quarry",
-                "access_rules": ["^$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"]
+                "access_rules": ["^$secondcont_south","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"]
             },
             {
                 "name": "West of Forgotten Battlefield exit",
-                "access_rules": ["^$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"]
+                "access_rules": ["^$secondcont_south","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"]
             },
             {
                 "name": "Second Continent - Paint spike far north of Forgotten Battlefield exit",
-                "access_rules": ["^$secondcont_south,PaintBreak","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8],PaintBreak"]
+                "access_rules": ["^$secondcont_south,PaintBreak","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8],PaintBreak"]
             },
             {
                 "name": "Second Continent - North of the ruined bridge",
-                "access_rules": ["^$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"]
+                "access_rules": ["^$secondcont_south","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"]
             },
             {
                 "name": "Second Continent - Old camp northwest of Forgotten Battlefield exit",
-                "access_rules": ["^$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"]
+                "access_rules": ["^$secondcont_south","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"]
             },
             {
                 "name": "Second Continent - Plateau west of Forgotten Battlefield exit",
-                "access_rules": ["$sky_no_pp"]
+                "access_rules": ["^$sky_no_pp"]
             },
             {
                 "name": "Second Continent - Outside The Carousel",
-                "access_rules": ["^$secondcont_ne","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"]
+                "access_rules": ["^$secondcont_ne","^$south_sea,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"]
             },
             {
                 "name": "Second Continent - Southwest of The Carousel",
-                "access_rules": ["^$secondcont_ne","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"]
+                "access_rules": ["^$secondcont_ne","^$south_sea,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"]
             },
             {
                 "name": "Second Continent - Paint spike on western plateau",
-                "access_rules": ["$sky_no_pp,PaintBreak"]
+                "access_rules": ["^$sky_no_pp,PaintBreak"]
             },
             {
                 "name": "Second Continent - Crashed ships next to Forgotten Battlefield",
-                "access_rules": ["$south_sea"]
+                "access_rules": ["^$south_sea"]
             },
             {
                 "name": "Second Continent - Ruins far south of Old Lumiere entrance",
-                "access_rules": ["^$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"]
+                "access_rules": ["^$secondcont_nw","^$south_sea,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"]
             },
             {
                 "name": "Second Continent - Outside Old Lumiere",
-                "access_rules": ["^$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"]
+                "access_rules": ["^$secondcont_nw","^$south_sea,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"]
             },
             {
                 "name": "Second Continent - Ruins near bent lighthouse",
-                "access_rules": ["^$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"]
+                "access_rules": ["^$secondcont_nw","^$south_sea,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"]
             },
             {
                 "name": "Second Continent - Behind western bourgeon",
-                "access_rules": ["^$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"]
+                "access_rules": ["^$secondcont_nw","^$south_sea,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"]
             },
             {
                 "name": "Second Continent - Southeast of the very tall Gestral Beach",
-                "access_rules": ["^$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"]
+                "access_rules": ["^$secondcont_nw","^$south_sea,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"]
             },
             {
                 "name": "Second Continent - East each along western river",
-                "access_rules": ["$north_sea"]
+                "access_rules": ["^$north_sea"]
             },
             {
                 "name": "West beach along western river",
-                "access_rules": ["$north_sea"]
+                "access_rules": ["^$north_sea"]
             },
             {
                 "name": "First Continent Sea - Island southeast of Forgotten Battlefield",
-                "access_rules": ["$south_sea"]
+                "access_rules": ["^$south_sea"]
             },
             {
                 "name": "North Sea - Paint spike on beach east of Sirene island",
-                "access_rules": ["PaintBreak,$north_sea"]
+                "access_rules": ["PaintBreak,^$north_sea"]
             },
             {
                 "name": "North Sea - Northeast plateau",
-                "access_rules": ["$sky_no_pp"]
+                "access_rules": ["^$sky_no_pp"]
             },
             {
                 "name": "East underwater plateau with Chromatic Goblu",
-                "access_rules": ["$sky_no_pp"]
+                "access_rules": ["^$sky_no_pp"]
             },
             {
                 "name": "North Sea - Small island south of Sirene",
-                "access_rules": ["$north_sea"]
+                "access_rules": ["^$north_sea"]
             },
             {
                 "name": "Second Continent Sea - Beach along east river",
-                "access_rules": ["$north_sea"]
+                "access_rules": ["^$north_sea"]
             },
             {
                 "name": "Second Continent - Beach east of Old Lumiere north exit",
-                "access_rules": ["$north_sea"]
+                "access_rules": ["^$north_sea"]
             },
             {
                 "name": "North Sea - West beach of southernmost red island",
-                "access_rules": ["$north_sea"]
+                "access_rules": ["^$north_sea"]
             },
             {
                 "name": "North Sea - Paint spike on yellow beach",
-                "access_rules": ["$north_sea,PaintBreak"]
+                "access_rules": ["^$north_sea,PaintBreak"]
             },
             {
                 "name": "Yellow plateau northeast of Frozen Hearts",
-                "access_rules": ["$sky_no_pp"]
+                "access_rules": ["^$sky_no_pp"]
             },
             {
                 "name": "Eastern red forest near Endless Night Sanctuary",
-                "access_rules": ["$sky_no_pp"]
+                "access_rules": ["^$sky_no_pp"]
             },
             {
                 "name": "Second Continent - Snow plateau",
-                "access_rules": ["$sky_no_pp"]
+                "access_rules": ["^$sky_no_pp"]
             },
             {
                 "name": "First Continent - Plateau with paint spikes",
-                "access_rules": ["$sky_no_pp,PaintBreak"]
+                "access_rules": ["^$sky_no_pp,PaintBreak"]
             },
             {
                 "name": "North Sea - Beach on island northeast of Sirene",
-                "access_rules": ["$north_sea"]
+                "access_rules": ["^$north_sea"]
             },
             {
                 "name": "Southeast valley - In the northern field",
-                "access_rules": ["$sky_no_pp"]
+                "access_rules": ["^$sky_no_pp"]
             },
             {
                 "name": "Southeast valley - Near the ferris wheel",
-                "access_rules": ["$sky_no_pp"]
+                "access_rules": ["^$sky_no_pp"]
             },
             {
                 "name": "Southeast valley - Paint spike",
-                "access_rules": ["$sky_no_pp,PaintBreak"]
+                "access_rules": ["^$sky_no_pp,PaintBreak"]
             },
             {
                 "name": "Second Continent - Outside Sacred River",
-                "access_rules": ["$sky_no_pp"]
+                "access_rules": ["^$sky_no_pp"]
             },
             {
                 "name": "Second Continent - On broken bridge near Chromatic Demineur",
-                "access_rules": ["$sky_no_pp"]
+                "access_rules": ["^$sky_no_pp"]
             },
             {
                 "name": "Dive - East of Lumiere",
-                "access_rules": ["$dive,$sky_no_pp"]
+                "access_rules": ["$dive,^$sky_no_pp"]
             },
             {
                 "name": "Dive - Near The Meadows",
-                "access_rules": ["$dive"]
+                "access_rules": ["$dive,^$sky_no_pp"]
             },
             {
                 "name": "Dive - Near Gestral Beach Tower",
-                "access_rules": ["$dive,$sky_no_pp"]
+                "access_rules": ["$dive,^$sky_no_pp"]
             },
             {
                 "name": "Dive - Under Serpenphare",
-                "access_rules": ["$dive,$north_sea"]
+                "access_rules": ["$dive,^$sky_no_pp"]
             },
             {
                 "name": "Dive - NE of White Sands",
-                "access_rules": ["$dive,$north_sea"]
+                "access_rules": ["$dive,^$sky_no_pp"]
             },
             {
                 "name": "Dive - Below The Chosen Path",
-                "access_rules": ["$dive,$north_sea"]
+                "access_rules": ["$dive,^$sky_no_pp"]
             },
             {
                 "name": "Dive - N of Sirene",
-                "access_rules": ["$dive,$north_sea"]
+                "access_rules": ["$dive,^$sky_no_pp"]
             },
             {
                 "name": "Dive - Near SE Manor Door",
-                "access_rules": ["$dive,$sky_no_pp"]
+                "access_rules": ["$dive,^$sky_no_pp"]
             },
             {
                 "name": "Dive - Below Endless Tower",
-                "access_rules": ["$dive"]
+                "access_rules": ["$dive,^$sky_no_pp"]
             },
             {
                 "name": "Dive - Below Floating Cemetery",
-                "access_rules": ["$dive,$north_sea"]
+                "access_rules": ["$dive,^$sky_no_pp"]
             },
             {
                 "name": "Dive - S of Sinister Cave",
-                "access_rules": ["$dive,$north_sea"]
+                "access_rules": ["$dive,^$sky_no_pp"]
             },
             {
                 "name": "Dive - Near The Crows",
-                "access_rules": ["$dive,$north_sea"]
+                "access_rules": ["$dive,^$sky_no_pp"]
             },
             {
                 "name": "Chromatic Aberration",
-                "access_rules": ["$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|30]"],
+                "access_rules": ["^$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|30]"],
                 "visibility_rules": ["$should_endgame_location_be_visible|30"]
             },
             {
                 "name": "Chromatic Benisseur",
-                "access_rules": ["$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|28]"],
+                "access_rules": ["^$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|28]"],
                 "visibility_rules": ["$should_endgame_location_be_visible|28"]
             },
             {
@@ -417,63 +417,63 @@
             },
             {
                 "name": "Chromatic Demineur",
-                "access_rules": ["$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|24]"],
+                "access_rules": ["^$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|24]"],
                 "visibility_rules": ["$should_endgame_location_be_visible|24"]
             },
             {
                 "name": "Chromatic Goblu",
-                "access_rules": ["$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|30]"],
+                "access_rules": ["^$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|30]"],
                 "visibility_rules": ["$should_endgame_location_be_visible|30"]
             },
             {
                 "name": "Chromatic Moissoneuse",
-                "access_rules": ["$north_sea,[$calculate_picto_count_from_level|17]"],
+                "access_rules": ["^$north_sea,[$calculate_picto_count_from_level|17]"],
                 "visibility_rules": ["$should_endgame_location_be_visible|17"]
             },
             {
                 "name": "Chromatic Petank",
-                "access_rules": ["$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|29]"],
+                "access_rules": ["^$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|29]"],
                 "visibility_rules": ["$should_endgame_location_be_visible|29"]
             },
             {
                 "name": "Chromatic Jar",
-                "access_rules": ["$south_sea,[$calculate_picto_count_from_level|13]"]
+                "access_rules": ["^$south_sea,[$calculate_picto_count_from_level|13]"]
             },
             {
                 "name": "Chromatic Reaper Cultist",
-                "access_rules": ["$north_sea,[$calculate_picto_count_from_level|12]"]
+                "access_rules": ["^$north_sea,[$calculate_picto_count_from_level|12]"]
             },
             {
                 "name": "Chromatic Portier",
-                "access_rules": ["$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|24]"],
+                "access_rules": ["^$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|24]"],
                 "visibility_rules": ["$should_endgame_location_be_visible|24"]
             },
             {
                 "name": "Mime",
-                "access_rules": ["$north_sea,[$calculate_picto_count_from_level|11]"]
+                "access_rules": ["^$north_sea,[$calculate_picto_count_from_level|11]"]
             },
             {
                 "name": "Frost Eveque",
-                "access_rules": ["^$secondcont_south,[$calculate_picto_count_from_level|17]","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|17]"],
+                "access_rules": ["^$secondcont_south,[$calculate_picto_count_from_level|17]","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|17]"],
                 "visibility_rules": ["$should_endgame_location_be_visible|17"]
             },
             {
                 "name": "Thunder Eveque",
-                "access_rules": ["$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|29]"],
+                "access_rules": ["^$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|29]"],
                 "visibility_rules": ["$should_endgame_location_be_visible|29"]
             },
             {
                 "name": "Grosse Tete",
-                "access_rules": ["^$secondcont_south,[$calculate_picto_count_from_level|15]","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|15]"]
+                "access_rules": ["^$secondcont_south,[$calculate_picto_count_from_level|15]","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|15]"]
             },
             {
                 "name": "Serpenphare",
-                "access_rules": ["$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|30]"],
+                "access_rules": ["^$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|30]"],
                 "visibility_rules": ["$should_endgame_location_be_visible|30"]
             },
             {
                 "name": "Sprong",
-                "access_rules": ["$south_sea,[PaintedPower],[$calculate_picto_count_from_level|24]"],
+                "access_rules": ["^$south_sea,[PaintedPower],[$calculate_picto_count_from_level|24]"],
                 "visibility_rules": ["$should_endgame_location_be_visible|24"]
             },
             {
@@ -483,17 +483,17 @@
             },
             {
                 "name": "First Continent - Bourgeon near The Meadows",
-                "access_rules": ["$south_sea,[$calculate_picto_count_from_level|10]"],
+                "access_rules": ["^$south_sea,[$calculate_picto_count_from_level|10]"],
                 "visibility_rules": []
             },
             {
                 "name": "Second Continent - Bourgeon near Forgotten Battlefield",
-                "access_rules": ["$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|24]"],
+                "access_rules": ["^$sky_no_pp,[PaintedPower],[$calculate_picto_count_from_level|24]"],
                 "visibility_rules": ["$should_endgame_location_be_visible|24"]
             },
             {
                 "name": "Second Continent - Bourgeon far west",
-                "access_rules": ["^$secondcont_nw,[$calculate_picto_count_from_level|9]","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
+                "access_rules": ["^$secondcont_nw,[$calculate_picto_count_from_level|9]","^$south_sea,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
                 "visibility_rules": []
             },
 
@@ -620,642 +620,642 @@
             },
             {
                 "name": "Appla - Item 1",
-                "access_rules": ["$south_sea"],
+                "access_rules": ["^$south_sea"],
                 "visibility_rules": ["$shop_count|1|Appla"]
             },
             {
                 "name": "Appla - Item 2",
-                "access_rules": ["$south_sea"],
+                "access_rules": ["^$south_sea"],
                 "visibility_rules": ["$shop_count|2|Appla"]
             },
             {
                 "name": "Appla - Item 3",
-                "access_rules": ["$south_sea"],
+                "access_rules": ["^$south_sea"],
                 "visibility_rules": ["$shop_count|3|Appla"]
             },
             {
                 "name": "Appla - Item 4",
-                "access_rules": ["$south_sea"],
+                "access_rules": ["^$south_sea"],
                 "visibility_rules": ["$shop_count|4|Appla"]
             },
             {
                 "name": "Appla - Item 5",
-                "access_rules": ["$south_sea"],
+                "access_rules": ["^$south_sea"],
                 "visibility_rules": ["$shop_count|5|Appla"]
             },
             {
                 "name": "Appla - Item 6",
-                "access_rules": ["$south_sea"],
+                "access_rules": ["^$south_sea"],
                 "visibility_rules": ["$shop_count|6|Appla"]
             },
             {
                 "name": "Appla - Item 7",
-                "access_rules": ["$south_sea"],
+                "access_rules": ["^$south_sea"],
                 "visibility_rules": ["$shop_count|7|Appla"]
             },
             {
                 "name": "Appla - Item 8",
-                "access_rules": ["$south_sea"],
+                "access_rules": ["^$south_sea"],
                 "visibility_rules": ["$shop_count|8|Appla"]
             },
             {
                 "name": "Colaro - Item 1",
-                "access_rules": ["$south_sea","^$firstcont_north_and_esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]","FlyingWaters,esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]"],
+                "access_rules": ["^$south_sea","^$firstcont_north_and_esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]","FlyingWaters,esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]"],
                 "visibility_rules": ["$shop_count|1|Colaro"]
             },
             {
                 "name": "Colaro - Item 2",
-                "access_rules": ["$south_sea","^$firstcont_north_and_esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]","FlyingWaters,esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]"],
+                "access_rules": ["^$south_sea","^$firstcont_north_and_esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]","FlyingWaters,esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]"],
                 "visibility_rules": ["$shop_count|2|Colaro"]
             },
             {
                 "name": "Colaro - Item 3",
-                "access_rules": ["$south_sea","^$firstcont_north_and_esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]","FlyingWaters,esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]"],
+                "access_rules": ["^$south_sea","^$firstcont_north_and_esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]","FlyingWaters,esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]"],
                 "visibility_rules": ["$shop_count|3|Colaro"]
             },
             {
                 "name": "Colaro - Item 4",
-                "access_rules": ["$south_sea","^$firstcont_north_and_esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]","FlyingWaters,esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]"],
+                "access_rules": ["^$south_sea","^$firstcont_north_and_esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]","FlyingWaters,esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]"],
                 "visibility_rules": ["$shop_count|4|Colaro"]
             },
             {
                 "name": "Colaro - Item 5",
-                "access_rules": ["$south_sea","^$firstcont_north_and_esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]","FlyingWaters,esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]"],
+                "access_rules": ["^$south_sea","^$firstcont_north_and_esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]","FlyingWaters,esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]"],
                 "visibility_rules": ["$shop_count|5|Colaro"]
             },
             {
                 "name": "Colaro - Item 6",
-                "access_rules": ["$south_sea","^$firstcont_north_and_esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]","FlyingWaters,esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]"],
+                "access_rules": ["^$south_sea","^$firstcont_north_and_esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]","FlyingWaters,esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]"],
                 "visibility_rules": ["$shop_count|6|Colaro"]
             },
             {
                 "name": "Colaro - Item 7",
-                "access_rules": ["$south_sea","^$firstcont_north_and_esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]","FlyingWaters,esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]"],
+                "access_rules": ["^$south_sea","^$firstcont_north_and_esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]","FlyingWaters,esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]"],
                 "visibility_rules": ["$shop_count|7|Colaro"]
             },
             {
                 "name": "Colaro - Item 8",
-                "access_rules": ["$south_sea","^$firstcont_north_and_esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]","FlyingWaters,esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]"],
+                "access_rules": ["^$south_sea","^$firstcont_north_and_esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]","FlyingWaters,esquie,StoneWaveCliffs,[$calculate_picto_count_from_level|7]"],
                 "visibility_rules": ["$shop_count|8|Colaro"]
             },
             {
                 "name": "Geranjo - Item 1",
-                "access_rules": ["$south_sea"],
+                "access_rules": ["^$south_sea"],
                 "visibility_rules": ["$shop_count|1|Geranjo"]
             },
             {
                 "name": "Geranjo - Item 2",
-                "access_rules": ["$south_sea"],
+                "access_rules": ["^$south_sea"],
                 "visibility_rules": ["$shop_count|2|Geranjo"]
             },
             {
                 "name": "Geranjo - Item 3",
-                "access_rules": ["$south_sea"],
+                "access_rules": ["^$south_sea"],
                 "visibility_rules": ["$shop_count|3|Geranjo"]
             },
             {
                 "name": "Geranjo - Item 4",
-                "access_rules": ["$south_sea"],
+                "access_rules": ["^$south_sea"],
                 "visibility_rules": ["$shop_count|4|Geranjo"]
             },
             {
                 "name": "Geranjo - Item 5",
-                "access_rules": ["$south_sea"],
+                "access_rules": ["^$south_sea"],
                 "visibility_rules": ["$shop_count|5|Geranjo"]
             },
             {
                 "name": "Geranjo - Item 6",
-                "access_rules": ["$south_sea"],
+                "access_rules": ["^$south_sea"],
                 "visibility_rules": ["$shop_count|6|Geranjo"]
             },
             {
                 "name": "Geranjo - Item 7",
-                "access_rules": ["$south_sea"],
+                "access_rules": ["^$south_sea"],
                 "visibility_rules": ["$shop_count|7|Geranjo"]
             },
             {
                 "name": "Geranjo - Item 8",
-                "access_rules": ["$south_sea"],
+                "access_rules": ["^$south_sea"],
                 "visibility_rules": ["$shop_count|8|Geranjo"]
             },
             {
                 "name": "Chic Gestral Merchant - Item 1",
-                "access_rules": ["^$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
+                "access_rules": ["^$secondcont_south","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
                 "visibility_rules": ["$shop_count|1|Chic Gestral Merchant"]
             },
             {
                 "name": "Chic Gestral Merchant - Item 2",
-                "access_rules": ["^$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
+                "access_rules": ["^$secondcont_south","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
                 "visibility_rules": ["$shop_count|2|Chic Gestral Merchant"]
             },
             {
                 "name": "Chic Gestral Merchant - Item 3",
-                "access_rules": ["^$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
+                "access_rules": ["^$secondcont_south","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
                 "visibility_rules": ["$shop_count|3|Chic Gestral Merchant"]
             },
             {
                 "name": "Chic Gestral Merchant - Item 4",
-                "access_rules": ["^$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
+                "access_rules": ["^$secondcont_south","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
                 "visibility_rules": ["$shop_count|4|Chic Gestral Merchant"]
             },
             {
                 "name": "Chic Gestral Merchant - Item 5",
-                "access_rules": ["^$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
+                "access_rules": ["^$secondcont_south","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
                 "visibility_rules": ["$shop_count|5|Chic Gestral Merchant"]
             },
             {
                 "name": "Chic Gestral Merchant - Item 6",
-                "access_rules": ["^$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
+                "access_rules": ["^$secondcont_south","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
                 "visibility_rules": ["$shop_count|6|Chic Gestral Merchant"]
             },
             {
                 "name": "Chic Gestral Merchant - Item 7",
-                "access_rules": ["^$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
+                "access_rules": ["^$secondcont_south","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
                 "visibility_rules": ["$shop_count|7|Chic Gestral Merchant"]
             },
             {
                 "name": "Chic Gestral Merchant - Item 8",
-                "access_rules": ["^$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
+                "access_rules": ["^$secondcont_south","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
                 "visibility_rules": ["$shop_count|8|Chic Gestral Merchant"]
             },
             {
                 "name": "Pecha - Item 1",
-                "access_rules": ["^$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
+                "access_rules": ["^$secondcont_south","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
                 "visibility_rules": ["$shop_count|1|Pecha"]
             },
             {
                 "name": "Pecha - Item 2",
-                "access_rules": ["^$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
+                "access_rules": ["^$secondcont_south","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
                 "visibility_rules": ["$shop_count|2|Pecha"]
             },
             {
                 "name": "Pecha - Item 3",
-                "access_rules": ["^$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
+                "access_rules": ["^$secondcont_south","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
                 "visibility_rules": ["$shop_count|3|Pecha"]
             },
             {
                 "name": "Pecha - Item 4",
-                "access_rules": ["^$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
+                "access_rules": ["^$secondcont_south","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
                 "visibility_rules": ["$shop_count|4|Pecha"]
             },
             {
                 "name": "Pecha - Item 5",
-                "access_rules": ["^$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
+                "access_rules": ["^$secondcont_south","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
                 "visibility_rules": ["$shop_count|5|Pecha"]
             },
             {
                 "name": "Pecha - Item 6",
-                "access_rules": ["^$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
+                "access_rules": ["^$secondcont_south","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
                 "visibility_rules": ["$shop_count|6|Pecha"]
             },
             {
                 "name": "Pecha - Item 7",
-                "access_rules": ["^$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
+                "access_rules": ["^$secondcont_south","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
                 "visibility_rules": ["$shop_count|7|Pecha"]
             },
             {
                 "name": "Pecha - Item 8",
-                "access_rules": ["^$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
+                "access_rules": ["^$secondcont_south","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
                 "visibility_rules": ["$shop_count|8|Pecha"]
             },
             {
                 "name": "Strabami - Item 1",
-                "access_rules": ["^$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
+                "access_rules": ["^$secondcont_south","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
                 "visibility_rules": ["$shop_count|1|Strabami"]
             },
             {
                 "name": "Strabami - Item 2",
-                "access_rules": ["^$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
+                "access_rules": ["^$secondcont_south","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
                 "visibility_rules": ["$shop_count|2|Strabami"]
             },
             {
                 "name": "Strabami - Item 3",
-                "access_rules": ["^$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
+                "access_rules": ["^$secondcont_south","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
                 "visibility_rules": ["$shop_count|3|Strabami"]
             },
             {
                 "name": "Strabami - Item 4",
-                "access_rules": ["^$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
+                "access_rules": ["^$secondcont_south","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
                 "visibility_rules": ["$shop_count|4|Strabami"]
             },
             {
                 "name": "Strabami - Item 5",
-                "access_rules": ["^$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
+                "access_rules": ["^$secondcont_south","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
                 "visibility_rules": ["$shop_count|5|Strabami"]
             },
             {
                 "name": "Strabami - Item 6",
-                "access_rules": ["^$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
+                "access_rules": ["^$secondcont_south","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
                 "visibility_rules": ["$shop_count|6|Strabami"]
             },
             {
                 "name": "Strabami - Item 7",
-                "access_rules": ["^$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
+                "access_rules": ["^$secondcont_south","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
                 "visibility_rules": ["$shop_count|7|Strabami"]
             },
             {
                 "name": "Strabami - Item 8",
-                "access_rules": ["^$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
+                "access_rules": ["^$secondcont_south","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
                 "visibility_rules": ["$shop_count|8|Strabami"]
             },
             {
                 "name": "Blakora - Item 1",
-                "access_rules": ["^$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
+                "access_rules": ["^$secondcont_nw","^$south_sea,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
                 "visibility_rules": ["$shop_count|1|Blakora"]
             },
             {
                 "name": "Blakora - Item 2",
-                "access_rules": ["^$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
+                "access_rules": ["^$secondcont_nw","^$south_sea,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
                 "visibility_rules": ["$shop_count|2|Blakora"]
             },
             {
                 "name": "Blakora - Item 3",
-                "access_rules": ["^$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
+                "access_rules": ["^$secondcont_nw","^$south_sea,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
                 "visibility_rules": ["$shop_count|3|Blakora"]
             },
             {
                 "name": "Blakora - Item 4",
-                "access_rules": ["^$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
+                "access_rules": ["^$secondcont_nw","^$south_sea,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
                 "visibility_rules": ["$shop_count|4|Blakora"]
             },
             {
                 "name": "Blakora - Item 5",
-                "access_rules": ["^$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
+                "access_rules": ["^$secondcont_nw","^$south_sea,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
                 "visibility_rules": ["$shop_count|5|Blakora"]
             },
             {
                 "name": "Blakora - Item 6",
-                "access_rules": ["^$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
+                "access_rules": ["^$secondcont_nw","^$south_sea,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
                 "visibility_rules": ["$shop_count|6|Blakora"]
             },
             {
                 "name": "Blakora - Item 7",
-                "access_rules": ["^$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
+                "access_rules": ["^$secondcont_nw","^$south_sea,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
                 "visibility_rules": ["$shop_count|7|Blakora"]
             },
             {
                 "name": "Blakora - Item 8",
-                "access_rules": ["^$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
+                "access_rules": ["^$secondcont_nw","^$south_sea,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
                 "visibility_rules": ["$shop_count|8|Blakora"]
             },
             {
                 "name": "Carnovi - Item 1",
-                "access_rules": ["^$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
+                "access_rules": ["^$secondcont_nw","^$south_sea,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
                 "visibility_rules": ["$shop_count|1|Carnovi"]
             },
             {
                 "name": "Carnovi - Item 2",
-                "access_rules": ["^$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
+                "access_rules": ["^$secondcont_nw","^$south_sea,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
                 "visibility_rules": ["$shop_count|2|Carnovi"]
             },
             {
                 "name": "Carnovi - Item 3",
-                "access_rules": ["^$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
+                "access_rules": ["^$secondcont_nw","^$south_sea,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
                 "visibility_rules": ["$shop_count|3|Carnovi"]
             },
             {
                 "name": "Carnovi - Item 4",
-                "access_rules": ["^$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
+                "access_rules": ["^$secondcont_nw","^$south_sea,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
                 "visibility_rules": ["$shop_count|4|Carnovi"]
             },
             {
                 "name": "Carnovi - Item 5",
-                "access_rules": ["^$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
+                "access_rules": ["^$secondcont_nw","^$south_sea,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
                 "visibility_rules": ["$shop_count|5|Carnovi"]
             },
             {
                 "name": "Carnovi - Item 6",
-                "access_rules": ["^$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
+                "access_rules": ["^$secondcont_nw","^$south_sea,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
                 "visibility_rules": ["$shop_count|6|Carnovi"]
             },
             {
                 "name": "Carnovi - Item 7",
-                "access_rules": ["^$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
+                "access_rules": ["^$secondcont_nw","^$south_sea,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
                 "visibility_rules": ["$shop_count|7|Carnovi"]
             },
             {
                 "name": "Carnovi - Item 8",
-                "access_rules": ["^$secondcont_nw","swim,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
+                "access_rules": ["^$secondcont_nw","^$south_sea,ForgottenBattlefield,MonocosStation,[$calculate_picto_count_from_level|9]"],
                 "visibility_rules": ["$shop_count|8|Carnovi"]
             },
             {
                 "name": "Papasso - Item 1",
-                "access_rules": ["$north_sea"],
+                "access_rules": ["^$north_sea"],
                 "visibility_rules": ["$shop_count|1|Papasso"]
             },
             {
                 "name": "Papasso - Item 2",
-                "access_rules": ["$north_sea"],
+                "access_rules": ["^$north_sea"],
                 "visibility_rules": ["$shop_count|2|Papasso"]
             },
             {
                 "name": "Papasso - Item 3",
-                "access_rules": ["$north_sea"],
+                "access_rules": ["^$north_sea"],
                 "visibility_rules": ["$shop_count|3|Papasso"]
             },
             {
                 "name": "Papasso - Item 4",
-                "access_rules": ["$north_sea"],
+                "access_rules": ["^$north_sea"],
                 "visibility_rules": ["$shop_count|4|Papasso"]
             },
             {
                 "name": "Papasso - Item 5",
-                "access_rules": ["$north_sea"],
+                "access_rules": ["^$north_sea"],
                 "visibility_rules": ["$shop_count|5|Papasso"]
             },
             {
                 "name": "Papasso - Item 6",
-                "access_rules": ["$north_sea"],
+                "access_rules": ["^$north_sea"],
                 "visibility_rules": ["$shop_count|6|Papasso"]
             },
             {
                 "name": "Papasso - Item 7",
-                "access_rules": ["$north_sea"],
+                "access_rules": ["^$north_sea"],
                 "visibility_rules": ["$shop_count|7|Papasso"]
             },
             {
                 "name": "Papasso - Item 8",
-                "access_rules": ["$north_sea"],
+                "access_rules": ["^$north_sea"],
                 "visibility_rules": ["$shop_count|8|Papasso"]
             },
             {
                 "name": "Rederi - Item 1",
-                "access_rules": ["$north_sea"],
+                "access_rules": ["^$north_sea"],
                 "visibility_rules": ["$shop_count|1|Rederi"]
             },
             {
                 "name": "Rederi - Item 2",
-                "access_rules": ["$north_sea"],
+                "access_rules": ["^$north_sea"],
                 "visibility_rules": ["$shop_count|2|Rederi"]
             },
             {
                 "name": "Rederi - Item 3",
-                "access_rules": ["$north_sea"],
+                "access_rules": ["^$north_sea"],
                 "visibility_rules": ["$shop_count|3|Rederi"]
             },
             {
                 "name": "Rederi - Item 4",
-                "access_rules": ["$north_sea"],
+                "access_rules": ["^$north_sea"],
                 "visibility_rules": ["$shop_count|4|Rederi"]
             },
             {
                 "name": "Rederi - Item 5",
-                "access_rules": ["$north_sea"],
+                "access_rules": ["^$north_sea"],
                 "visibility_rules": ["$shop_count|5|Rederi"]
             },
             {
                 "name": "Rederi - Item 6",
-                "access_rules": ["$north_sea"],
+                "access_rules": ["^$north_sea"],
                 "visibility_rules": ["$shop_count|6|Rederi"]
             },
             {
                 "name": "Rederi - Item 7",
-                "access_rules": ["$north_sea"],
+                "access_rules": ["^$north_sea"],
                 "visibility_rules": ["$shop_count|7|Rederi"]
             },
             {
                 "name": "Rederi - Item 8",
-                "access_rules": ["$north_sea"],
+                "access_rules": ["^$north_sea"],
                 "visibility_rules": ["$shop_count|8|Rederi"]
             },
             {
                 "name": "Granasori - Item 1",
-                "access_rules": ["$north_sea"],
+                "access_rules": ["^$north_sea"],
                 "visibility_rules": ["$shop_count|1|Granasori"]
             },
             {
                 "name": "Granasori - Item 2",
-                "access_rules": ["$north_sea"],
+                "access_rules": ["^$north_sea"],
                 "visibility_rules": ["$shop_count|2|Granasori"]
             },
             {
                 "name": "Granasori - Item 3",
-                "access_rules": ["$north_sea"],
+                "access_rules": ["^$north_sea"],
                 "visibility_rules": ["$shop_count|3|Granasori"]
             },
             {
                 "name": "Granasori - Item 4",
-                "access_rules": ["$north_sea"],
+                "access_rules": ["^$north_sea"],
                 "visibility_rules": ["$shop_count|4|Granasori"]
             },
             {
                 "name": "Granasori - Item 5",
-                "access_rules": ["$north_sea"],
+                "access_rules": ["^$north_sea"],
                 "visibility_rules": ["$shop_count|5|Granasori"]
             },
             {
                 "name": "Granasori - Item 6",
-                "access_rules": ["$north_sea"],
+                "access_rules": ["^$north_sea"],
                 "visibility_rules": ["$shop_count|6|Granasori"]
             },
             {
                 "name": "Granasori - Item 7",
-                "access_rules": ["$north_sea"],
+                "access_rules": ["^$north_sea"],
                 "visibility_rules": ["$shop_count|7|Granasori"]
             },
             {
                 "name": "Granasori - Item 8",
-                "access_rules": ["$north_sea"],
+                "access_rules": ["^$north_sea"],
                 "visibility_rules": ["$shop_count|8|Granasori"]
             },
             {
                 "name": "Rubiju - Item 1",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|1|Rubiju"]
             },
             {
                 "name": "Rubiju - Item 2",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|2|Rubiju"]
             },
             {
                 "name": "Rubiju - Item 3",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|3|Rubiju"]
             },
             {
                 "name": "Rubiju - Item 4",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|4|Rubiju"]
             },
             {
                 "name": "Rubiju - Item 5",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|5|Rubiju"]
             },
             {
                 "name": "Rubiju - Item 6",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|6|Rubiju"]
             },
             {
                 "name": "Rubiju - Item 7",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|7|Rubiju"]
             },
             {
                 "name": "Rubiju - Item 8",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|8|Rubiju"]
             },
             {
                 "name": "Lucaroparfé - Item 1",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|1|Lucaroparfé"]
             },
             {
                 "name": "Lucaroparfé - Item 2",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|2|Lucaroparfé"]
             },
             {
                 "name": "Lucaroparfé - Item 3",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|3|Lucaroparfé"]
             },
             {
                 "name": "Lucaroparfé - Item 4",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|4|Lucaroparfé"]
             },
             {
                 "name": "Lucaroparfé - Item 5",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|5|Lucaroparfé"]
             },
             {
                 "name": "Lucaroparfé - Item 6",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|6|Lucaroparfé"]
             },
             {
                 "name": "Lucaroparfé - Item 7",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|7|Lucaroparfé"]
             },
             {
                 "name": "Lucaroparfé - Item 8",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|8|Lucaroparfé"]
             },
             {
                 "name": "Citrelo - Item 1",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|1|Citrelo"]
             },
             {
                 "name": "Citrelo - Item 2",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|2|Citrelo"]
             },
             {
                 "name": "Citrelo - Item 3",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|3|Citrelo"]
             },
             {
                 "name": "Citrelo - Item 4",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|4|Citrelo"]
             },
             {
                 "name": "Citrelo - Item 5",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|5|Citrelo"]
             },
             {
                 "name": "Citrelo - Item 6",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|6|Citrelo"]
             },
             {
                 "name": "Citrelo - Item 7",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|7|Citrelo"]
             },
             {
                 "name": "Citrelo - Item 8",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|8|Citrelo"]
             },
             {
                 "name": "Pearo - Item 1",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|1|Pearo"]
             },
             {
                 "name": "Pearo - Item 2",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|2|Pearo"]
             },
             {
                 "name": "Pearo - Item 3",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|3|Pearo"]
             },
             {
                 "name": "Pearo - Item 4",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|4|Pearo"]
             },
             {
                 "name": "Pearo - Item 5",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|5|Pearo"]
             },
             {
                 "name": "Pearo - Item 6",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|6|Pearo"]
             },
             {
                 "name": "Pearo - Item 7",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|7|Pearo"]
             },
             {
                 "name": "Pearo - Item 8",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|8|Pearo"]
             },
             {
                 "name": "Sodasso - Item 1",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|1|Sodasso"]
             },
             {
                 "name": "Sodasso - Item 2",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|2|Sodasso"]
             },
             {
                 "name": "Sodasso - Item 3",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|3|Sodasso"]
             },
             {
                 "name": "Sodasso - Item 4",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|4|Sodasso"]
             },
             {
                 "name": "Sodasso - Item 5",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|5|Sodasso"]
             },
             {
                 "name": "Sodasso - Item 6",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|6|Sodasso"]
             },
             {
                 "name": "Sodasso - Item 7",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|7|Sodasso"]
             },
             {
                 "name": "Sodasso - Item 8",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["$shop_count|8|Sodasso"]
             },
 
@@ -1272,37 +1272,37 @@
             },
             {
                 "name": "Lost Gestral near The Reacher",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["gestral_shuffle"]
             },
             {
                 "name": "Lost Gestral near Endless Night Sanctuary",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["gestral_shuffle"]
             },
             {
                 "name": "Lost Gestral near White Tree",
-                "access_rules": ["$south_sea"],
+                "access_rules": ["^$south_sea"],
                 "visibility_rules": ["gestral_shuffle"]
             },
             {
                 "name": "Lost Gestral near Monoco's Station",
-                "access_rules": ["^$secondcont_south","swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
+                "access_rules": ["^$secondcont_south","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
                 "visibility_rules": ["gestral_shuffle"]
             },
             {
                 "name": "Lost Gestral on flying island",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["gestral_shuffle"]
             },
             {
                 "name": "Lost Gestral near Coastal Cave",
-                "access_rules": ["$north_sea"],
+                "access_rules": ["^$north_sea"],
                 "visibility_rules": ["gestral_shuffle"]
             },
             {
                 "name": "Lost Gestral on red island near the mimes",
-                "access_rules": ["$north_sea"],
+                "access_rules": ["^$north_sea"],
                 "visibility_rules": ["gestral_shuffle"]
             },
             {
@@ -1317,37 +1317,37 @@
             },
             {
                 "name": "Gestral Beach: Beach Volley - Beat Easy mode",
-                "access_rules": ["$south_sea"],
+                "access_rules": ["^$south_sea"],
                 "visibility_rules": ["include_gestral_beaches"]
             },
             {
                 "name": "Gestral Beach: Beach Volley - Beat Medium mode",
-                "access_rules": ["$south_sea"],
+                "access_rules": ["^$south_sea"],
                 "visibility_rules": ["include_gestral_beaches"]
             },
             {
                 "name": "Gestral Beach: Beach Volley - Beat Hard mode",
-                "access_rules": ["$south_sea"],
+                "access_rules": ["^$south_sea"],
                 "visibility_rules": ["include_gestral_beaches"]
             },
             {
                 "name": "Gestral Beach: Gestral Race - Bronze medal",
-                "access_rules": ["$north_sea"],
+                "access_rules": ["^$north_sea"],
                 "visibility_rules": ["include_gestral_beaches"]
             },
             {
                 "name": "Gestral Beach: Gestral Race - Silver medal",
-                "access_rules": ["$north_sea"],
+                "access_rules": ["^$north_sea"],
                 "visibility_rules": ["include_gestral_beaches"]
             },
             {
                 "name": "Gestral Beach: Gestral Race - Gold medal",
-                "access_rules": ["$north_sea"],
+                "access_rules": ["^$north_sea"],
                 "visibility_rules": ["include_gestral_beaches"]
             },
             {
                 "name": "Gestral Beach: Climb Wall - Reach the top",
-                "access_rules": ["$sky_no_pp"],
+                "access_rules": ["^$sky_no_pp"],
                 "visibility_rules": ["include_gestral_beaches"]
             }
         ]

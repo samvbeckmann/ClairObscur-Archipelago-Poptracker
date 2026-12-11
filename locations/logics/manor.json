@@ -7,12 +7,12 @@
         "sections": [
             {
                 "name": "Manor Door: From First Continent Sea - After library platforms",
-                "access_rules": ["$south_sea"]
+                "access_rules": ["^$south_sea"]
             },
             {
                 "name": "Dining Hall Puzzle",
                 "access_rules": ["FlyingWaters,[$calculate_picto_count_from_level|3]", 
-                                 "$south_sea", 
+                                 "^$south_sea", 
                                  "^$firstcont_north,GestralVillage,AncientSanctuary,[$calculate_picto_count_from_level|4]",
                                  "^$secondcont_nw,OldLumiere,[$calculate_picto_count_from_level|10]",
                                  "^$firstcont_north,StoneWaveCliffs,[$calculate_picto_count_from_level|7]",
@@ -23,7 +23,7 @@
             {
                 "name": "Through fake painting",
                 "access_rules": ["FlyingWaters,[$calculate_picto_count_from_level|3]", 
-                                 "$south_sea", 
+                                 "^$south_sea", 
                                  "^$firstcont_north,GestralVillage,AncientSanctuary,[$calculate_picto_count_from_level|4]",
                                  "^$secondcont_nw,OldLumiere,[$calculate_picto_count_from_level|10]",
                                  "^$firstcont_north,StoneWaveCliffs,[$calculate_picto_count_from_level|7]",
@@ -32,36 +32,36 @@
             },
             {
                 "name": "Manor Door: From World Map Sky Near Giant Petank - In closet",
-                "access_rules": ["$sky_no_pp"]
+                "access_rules": ["^$sky_no_pp"]
             },
             {
                 "name": "Manor Door: From Gestral Village - In crawlspace",
                 "access_rules": ["^$firstcont_north,GestralVillage,AncientSanctuary,[$calculate_picto_count_from_level|4]",
                                  "FlyingWaters,AncientSanctuary,GestralVillage,[$calculate_picto_count_from_level|4]",
-                                 "$sky_no_pp,GestralVillage,[$calculate_picto_count_from_level|4]"]
+                                 "^$sky_no_pp,GestralVillage,[$calculate_picto_count_from_level|4]"]
             },
             {
                 "name": "Manor Door: From Gestral Village - In boxes",
                 "access_rules": ["^$firstcont_north,GestralVillage,AncientSanctuary,[$calculate_picto_count_from_level|4]",
                                 "FlyingWaters,AncientSanctuary,GestralVillage,[$calculate_picto_count_from_level|4]",
-                                 "$sky_no_pp,GestralVillage,[$calculate_picto_count_from_level|4]"]
+                                 "^$sky_no_pp,GestralVillage,[$calculate_picto_count_from_level|4]"]
             },
             {
                 "name": "Manor Door: From Falling Leaves - On the desk",
-                "access_rules": ["$north_sea,FallingLeaves,[$calculate_picto_count_from_level|14]"]
+                "access_rules": ["^$north_sea,FallingLeaves,[$calculate_picto_count_from_level|14]"]
             },
             {
                 "name": "Manor Door: From Inside the Monolith - Near the vase on a table",
-                "access_rules": ["$north_sea,TheMonolith,[$calculate_picto_count_from_level|15]"]
+                "access_rules": ["^$north_sea,^$upper_gate,TheMonolith,[$calculate_picto_count_from_level|15]"]
             },
             {
                 "name": "Manor Door: From Old Lumiere - In the sink",
-                "access_rules": ["^$secondcont_nw,OldLumiere,[$calculate_picto_count_from_level|10]","swim,ForgottenBattlefield,MonocosStation,OldLumiere,[$calculate_picto_count_from_level|10]"]
+                "access_rules": ["^$secondcont_nw,OldLumiere,[$calculate_picto_count_from_level|10]","^$south_sea,ForgottenBattlefield,MonocosStation,OldLumiere,[$calculate_picto_count_from_level|10]"]
             },
             {
                 "name": "Renoir's Atelier",
                 "access_rules": ["FlyingWaters,FamilyCanvas,[$calculate_picto_count_from_level|3]", 
-                                 "$south_sea,FamilyCanvas", 
+                                 "^$south_sea,FamilyCanvas", 
                                  "^$firstcont_north,GestralVillage,AncientSanctuary,FamilyCanvas,[$calculate_picto_count_from_level|4]",
                                  "^$secondcont_nw,OldLumiere,FamilyCanvas,[$calculate_picto_count_from_level|10]",
                                  "^$firstcont_north_and_esquie,StoneWaveCliffs,FamilyCanvas,[$calculate_picto_count_from_level|7]",
@@ -70,7 +70,7 @@
             },
             {
                 "name": "Manor Door: From Visages - Next to piano",
-                "access_rules": ["$north_sea,Visages,[$calculate_picto_count_from_level|11]"]
+                "access_rules": ["^$north_sea,Visages,[$calculate_picto_count_from_level|11]"]
             },
             {
                 "name": "Manor Door: From Stone Wave Cliffs - In the wardrobe",
@@ -79,7 +79,7 @@
             },
             {
                 "name": "Manor Door: From Sirene - Break the bathroom mirror",
-                "access_rules": ["$north_sea,Sirene,[$calculate_picto_count_from_level|13]"]
+                "access_rules": ["^$north_sea,Sirene,[$calculate_picto_count_from_level|13]"]
             },
             {
                 "name": "Manor Door: From Frozen Hearts - At the harp",
@@ -88,7 +88,7 @@
             },
             {
                 "name": "Manor Door: From First Continent Sea - Behind fake bookshelf",
-                "access_rules": ["$south_sea"]
+                "access_rules": ["^$south_sea"]
             }
         ]
 

@@ -445,6 +445,6 @@
                 "visibility_rules": ["EnableFlags"]
             }
         ],
-        "access_rules": ["$north_sea,TheMonolith,[$calculate_picto_count_from_level|15]"]
+        "access_rules": ["^$north_sea,^$upper_gate,TheMonolith,[$calculate_picto_count_from_level|15]"]
     }
 ]

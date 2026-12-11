@@ -18,7 +18,7 @@
                 "access_rules": []
             }
         ],
-        "access_rules": ["$sky_no_pp"],
+        "access_rules": ["^$sky_no_pp"],
         "visibility_rules": ["$should_endgame_location_be_visible|21"]
 
     }
