@@ -3,6 +3,16 @@
         "name": "Reacher",
         "children": [
             {
+                "sections":  [{ "ref": "Entrance - Reacher/Journal - Expedition 61" }],
+                "name":  "Journal - Expedition 61",
+                "map_locations":  [{ "map": "Reacher", "x": 406, "y": 1171}]
+            },
+            {
+                "sections":  [{ "ref": "Entrance - Reacher/Journal - Unknown (Reacher)" }],
+                "name":  "Journal - Unknown (Reacher)",
+                "map_locations":  [{ "map": "Reacher", "x": 651, "y": 92}]
+            },
+            {
                 "sections":  [{ "ref": "Entrance - Reacher/Entrance - early handholds" }],
                 "name":  "Entrance - early handholds",
                 "map_locations":  [{ "map": "Reacher", "x": 914, "y": 468}]

@@ -41,6 +41,51 @@
                 ],
         "sections": [
             {
+                "name": "Journal - Expedition 64",
+                "access_rules": ["$south_sea"],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
+                "name": "Journal - Expedition 62",
+                "access_rules": ["^$firstcont_north_and_esquie", "FlyingWaters,[$calculate_picto_count_from_level|3],esquie"],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
+                "name": "Journal - Expedition 48",
+                "access_rules": ["^$secondcont_south", "swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
+                "name": "Journal - Expedition 47",
+                "access_rules": ["^$secondcont_south", "swim,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
+                "name": "Journal - Expedition 43",
+                "access_rules": ["$north_sea"],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
+                "name": "Journal - Expedition 40",
+                "access_rules": ["$north_sea"],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
+                "name": "Journal - Expedition 37",
+                "access_rules": ["$sky_no_pp"],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
+                "name": "Journal - Julie Search and Rescue",
+                "access_rules": ["$sky_no_pp"],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
+                "name": "Journal - Verso",
+                "access_rules": ["$sky_no_pp"],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
                 "name": "First Continent - Outside Ancient Gestral City",
                 "access_rules": ["esquie"]
             },

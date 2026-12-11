@@ -6,6 +6,16 @@
         "map_locations": [{"map": "Continent", "x": 578, "y": 2959, "shape": "trapezoid"}],
         "sections": [
             {
+                "name": "Journal - Expedition 49",
+                "access_rules": [],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
+                "name": "Journal - Expedition 35",
+                "access_rules": [],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
                 "name": "Left path past Persik near fossilized expeditioners",
                 "access_rules": []
             },

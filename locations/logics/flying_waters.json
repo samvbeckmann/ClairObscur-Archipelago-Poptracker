@@ -6,6 +6,11 @@
         "map_locations": [{"map": "Continent", "x": 1049, "y": 4124, "shape": "trapezoid", "size": 26}],
         "sections": [
             {
+                "name": "Journal - Expedition 68",
+                "access_rules": [],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
                 "name": "Coral Cave - On raised platform",
                 "access_rules": []
             },

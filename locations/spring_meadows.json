@@ -3,6 +3,11 @@
         "name": "Spring Meadows",
         "children": [
             {
+                "sections":  [{ "ref": "Entrance - Spring Meadows/Journal - Expedition 81" }],
+                "name":  "Journal - Expedition 81",
+                "map_locations":  [{ "map": "Spring Meadows", "x": 749, "y": 334}]
+            },
+            {
                 "sections":  [{ "ref": "Entrance - Spring Meadows/Meadows Corridor - On the path" }],
                 "name":  "Meadows Corridor - On the path",
                 "map_locations":  [{ "map": "Spring Meadows", "x": 335, "y": 300}]

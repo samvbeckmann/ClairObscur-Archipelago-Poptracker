@@ -7,6 +7,21 @@
                           {"map": "Continent", "x": 1126, "y": 3795, "shape": "trapezoid", "size": 26}],
         "sections": [
             {
+                "name": "Journal - Expedition 78",
+                "access_rules": [],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
+                "name": "Journal - Expedition 56",
+                "access_rules": [],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
+                "name": "Journal - Expedition 50",
+                "access_rules": [],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
                 "name": "Old Farm - Near Chromatic Gault 2",
                 "access_rules": ["PaintBreak"]
             },

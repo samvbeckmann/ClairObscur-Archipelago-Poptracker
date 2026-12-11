@@ -7,6 +7,26 @@
                           {"map": "Continent", "x": 790, "y": 2120, "shape": "trapezoid", "size": 26}],
         "sections": [
             {
+                "name": "Journal - Expedition 58",
+                "access_rules": [],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
+                "name": "Journal - Expedition 42",
+                "access_rules": [],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
+                "name": "Journal - Fracture Survivor",
+                "access_rules": [],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
+                "name": "Journal - Renoir",
+                "access_rules": [],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
                 "name": "Left Street - In barrels after grapple",
                 "access_rules": []
             },

@@ -3,6 +3,16 @@
         "name": "Sirene",
         "children": [
             {
+                "sections":  [{ "ref": "Entrance - Sirene/Journal - Expedition 67" }],
+                "name":  "Journal - Expedition 67",
+                "map_locations":  [{ "map": "Sirene", "x": 985, "y": 546}]
+            },
+            {
+                "sections":  [{ "ref": "Entrance - Sirene/Journal - Expedition 55" }],
+                "name":  "Journal - Expedition 55",
+                "map_locations":  [{ "map": "Sirene", "x": 987, "y": 906}]
+            },
+            {
                 "sections":  [{ "ref": "Entrance - Sirene/Dancing Classes - Down verical zipline in first room" }],
                 "name":  "Dancing Classes - Down verical zipline in first room",
                 "map_locations":  [{ "map": "Sirene", "x": 822, "y": 971}]

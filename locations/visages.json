@@ -3,6 +3,21 @@
         "name": "Visages",
         "children": [
             {
+                "sections":  [{ "ref": "Entrance - Visages/Journal - Expedition 69" }],
+                "name":  "Journal - Expedition 69",
+                "map_locations":  [{ "map": "Visages", "x": 237, "y": 782}]
+            },
+            {
+                "sections":  [{ "ref": "Entrance - Visages/Journal - Expedition 39" }],
+                "name":  "Journal - Expedition 39",
+                "map_locations":  [{ "map": "Visages", "x": 241, "y": 275}]
+            },
+            {
+                "sections":  [{ "ref": "Entrance - Visages/Journal - Unknown (Visages)" }],
+                "name":  "Journal - Unknown (Visages)",
+                "map_locations":  [{ "map": "Visages", "x": 1486, "y": 939}]
+            },
+            {
                 "sections":  [{ "ref": "Entrance - Visages/Plazza - On cliffside overlooking ocean" }],
                 "name":  "Plazza - On cliffside overlooking ocean",
                 "map_locations":  [{ "map": "Visages", "x": 837, "y": 853}]

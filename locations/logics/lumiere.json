@@ -6,6 +6,11 @@
         "map_locations": [{"map": "Continent", "x": 1259, "y": 4705, "shape": "trapezoid", "size": 26}],
         "sections": [
             {
+                "name": "Journal - Expedition 60",
+                "access_rules": [],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
                 "name": "Opera House - On building railing in Paint Spike",
                 "access_rules": ["PaintBreak"]
             },

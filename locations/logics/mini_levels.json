@@ -5,6 +5,21 @@
         "chest_opened_img": "images/checked.png",
         "sections": [
             {
+                "name": "Journal - Expedition 84",
+                "access_rules": ["$sky_no_pp"],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
+                "name": "Journal - Expedition 53",
+                "access_rules": ["^$firstcont_north", "FlyingWaters,[$calculate_picto_count_from_level|3]"],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
+                "name": "Journal - Expedition 36",
+                "access_rules": ["$south_sea"],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
                 "name": "The Meadows: Item",
                 "access_rules": ["$south_sea"]
             },

@@ -5,6 +5,11 @@
     "chest_opened_img": "images/checked.png",
     "map_locations": [{"map": "Continent", "x": 986, "y": 4220, "shape": "trapezoid", "size": 26}],
     "sections": [
+            {
+                "name": "Journal - Expedition 81",
+                "access_rules": [],
+                "visibility_rules": ["journal_locations"]
+            },
       {
         "name": "Meadows Corridor - On the path",
         "access_rules": []

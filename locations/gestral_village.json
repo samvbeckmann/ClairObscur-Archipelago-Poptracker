@@ -3,6 +3,11 @@
         "name": "Gestral Village",
         "children": [
             {
+                "sections":  [{ "ref": "Entrance - Gestral Village/Journal - Expedition 52" }],
+                "name":  "Journal - Expedition 52",
+                "map_locations":  [{ "map": "Gestral Village", "x": 299, "y": 406}]
+            },
+            {
                 "sections":  [{ "ref": "Entrance - Gestral Village/Steal from Victorifo" }],
                 "name":  "Steal from Victorifo",
                 "map_locations":  [{ "map": "Gestral Village", "x": 317, "y": 160}]

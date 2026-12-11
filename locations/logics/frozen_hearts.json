@@ -6,6 +6,11 @@
         "map_locations": [{"map": "Continent", "x": 1287, "y": 2459, "shape": "trapezoid", "size": 26}],
         "sections": [
             {
+                "name": "Journal - Expedition 51",
+                "access_rules": [],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
                 "name": "Glacial Falls - Chromatic Veilleur Ice Cave item 1",
                 "access_rules": []
             },
