@@ -205,6 +205,8 @@ function apply_slot_data(slot_data)
 
 	-- Characters not shuffled: count them all as owned, like the apworld (The Chosen Path has its own rule)
 	CHAR_SHUFFLE = option_on(options['char_shuffle'])
+	-- Party size at the sea crossings (older seeds don't send it: it was always on)
+	PARTY_SIZE_LOGIC = options['party_size_logic'] == nil or option_on(options['party_size_logic'])
 	if not CHAR_SHUFFLE then
 		for _, character in ipairs({"Gustave", "Maelle", "Lune", "Sciel", "Monoco", "Verso"}) do
 			Tracker:FindObjectForCode(character).Active = true

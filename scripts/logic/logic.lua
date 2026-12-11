@@ -171,7 +171,7 @@ local function gate(area_codes, area_total, party)
     if area_logic > 0 and not has_count(area_codes, area_total // area_logic) then
         return SEQUENCE_BREAK
     end
-    if CHAR_SHUFFLE and party and not has_count({"Gustave", "Maelle", "Lune", "Sciel", "Monoco", "Verso"}, party) then
+    if CHAR_SHUFFLE and PARTY_SIZE_LOGIC ~= false and party and not has_count({"Gustave", "Maelle", "Lune", "Sciel", "Monoco", "Verso"}, party) then
         return SEQUENCE_BREAK
     end
     return NORMAL
