@@ -3,6 +3,11 @@
         "name": "The Crows",
         "children": [
             {
+                "sections":  [{ "ref": "Entrance - The Crows/Journal - Expedition 34" }],
+                "name":  "Journal - Expedition 34",
+                "map_locations":  [{ "map": "The Crows", "x": 74, "y": 134}]
+            },
+            {
                 "sections":  [{ "ref": "Entrance - The Crows/Item" }],
                 "name":  "Item",
                 "map_locations":  [{ "map": "The Crows", "x": 60, "y": 120}]

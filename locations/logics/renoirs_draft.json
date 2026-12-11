@@ -6,6 +6,11 @@
         "map_locations": [{"map": "Continent", "x": 1025, "y": 1762, "shape": "trapezoid", "size": 26}],
         "sections": [
             {
+                "name": "Journal - Simon",
+                "access_rules": ["[PaintedPower]"],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
                 "name": "Entrance - triple Contortionniste",
                 "access_rules": []
             },

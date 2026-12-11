@@ -8,6 +8,11 @@
                           {"map": "Continent", "x": 962, "y": 2561, "shape": "trapezoid", "size": 26}],
         "sections": [
             {
+                "name": "Journal - Expedition 65",
+                "access_rules": [],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
                 "name": "Back of station",
                 "access_rules": []
             },

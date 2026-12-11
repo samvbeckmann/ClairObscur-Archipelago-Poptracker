@@ -6,6 +6,11 @@
         "map_locations": [{"map": "Continent", "x": 1184, "y": 2257, "shape": "trapezoid"}],
         "sections": [
             {
+                "name": "Journal - Unknown (Sirene)",
+                "access_rules": ["[PaintedPower],[$has_five_characters]"],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
                 "name": "Complete all Canvases",
                 "access_rules": ["[PaintedPower],[$has_five_characters]"]
             },

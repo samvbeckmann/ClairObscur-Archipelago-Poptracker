@@ -3,6 +3,11 @@
         "name": "Stone Wave Cliffs Cave",
         "children": [
             {
+                "sections":  [{ "ref": "Entrance - Stone Wave Cliffs Cave/Journal - Expedition 54" }],
+                "name":  "Journal - Expedition 54",
+                "map_locations":  [{ "map": "Stone Wave Cliffs Cave", "x": 74, "y": 434}]
+            },
+            {
                 "sections":  [{ "ref": "Entrance - Stone Wave Cliffs Cave/Behind Chromatic Hexga" }],
                 "name":  "Behind Chromatic Hexga",
                 "map_locations":  [{ "map": "Stonewave Cliffs Cave", "x": 20, "y": 100}]

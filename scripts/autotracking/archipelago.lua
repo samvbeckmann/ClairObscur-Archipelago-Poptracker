@@ -247,6 +247,9 @@ function apply_slot_data(slot_data)
 	-- Gestral beach minigame rewards: excluded (0) hides them, filler and included show them
 	Tracker:FindObjectForCode("include_gestral_beaches").Active = (tonumber(options['gestral_beach_rewards']) or 0) ~= 0
 
+	-- Journal pickups as checks
+	Tracker:FindObjectForCode("journal_locations").Active = options['journal_locations'] == 1 or options['journal_locations'] == true
+
 	-- Endless Tower warp: pause menu button, the stages only need their gear level
 	Tracker:FindObjectForCode("endless_tower_warp").Active = options['endless_tower_warp'] == 1 or options['endless_tower_warp'] == true
 

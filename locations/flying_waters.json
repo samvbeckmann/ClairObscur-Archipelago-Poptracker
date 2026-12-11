@@ -3,6 +3,11 @@
         "name": "Flying Waters",
         "children": [
             {
+                "sections":  [{ "ref": "Entrance - Flying Waters/Journal - Expedition 68" }],
+                "name":  "Journal - Expedition 68",
+                "map_locations":  [{ "map": "Flying Waters", "x": 499, "y": 374}]
+            },
+            {
                 "sections":  [{ "ref": "Entrance - Flying Waters/Coral Cave - On raised platform" }],
                 "name":  "Coral Cave - On raised platform",
                 "map_locations":  [{ "map": "Flying Waters", "x": 460, "y": 430}]

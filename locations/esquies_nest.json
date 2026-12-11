@@ -3,6 +3,11 @@
         "name": "Esquie's Nest",
         "children": [
             {
+                "sections":  [{ "ref": "Entrance - Esquie's Nest/Journal - Expedition 66" }],
+                "name":  "Journal - Expedition 66",
+                "map_locations":  [{ "map": "Esquie's Nest", "x": 744, "y": 469}]
+            },
+            {
                 "sections":  [{ "ref": "Entrance - Esquie's Nest/Take shortcut out from Esquie's room. Wheeeeee" }],
                 "name":  "Take shortcut out from Esquie's room. Wheeeeee",
                 "map_locations":  [{ "map": "Esquie's Nest", "x": 370, "y": 1024}]

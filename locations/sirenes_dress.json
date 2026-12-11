@@ -3,6 +3,11 @@
         "name": "Sirene's Dress",
         "children": [
             {
+                "sections":  [{ "ref": "Entrance - Sirene's Dress/Journal - Expedition 46" }],
+                "name":  "Journal - Expedition 46",
+                "map_locations":  [{ "map": "Sirene's Dress", "x": 94, "y": 434}]
+            },
+            {
                 "sections": [{ "ref": "Entrance - Sirene's Dress/Chromatic Glissando" }],
                 "name":  "Chromatic Glissando",
                 "map_locations": [{ "map": "Sirene's Dress", "x": 80, "y": 420}]

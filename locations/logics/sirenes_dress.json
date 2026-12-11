@@ -6,6 +6,11 @@
         "map_locations": [{"map": "Continent", "x": 1665, "y": 1392, "shape": "trapezoid"}],
         "sections": [
             {
+                "name": "Journal - Expedition 46",
+                "access_rules": ["[PaintedPower]"],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
                 "name": "Chromatic Glissando",
                 "access_rules": ["[PaintedPower]"]
             }

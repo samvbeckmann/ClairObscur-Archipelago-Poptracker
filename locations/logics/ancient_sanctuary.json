@@ -6,6 +6,11 @@
         "map_locations": [{"map": "Continent", "x": 1022, "y": 4049, "shape": "trapezoid", "size": 26}],
         "sections": [
             {
+                "name": "Journal - Expedition 63",
+                "access_rules": [],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
                 "name": "Entrance - Past climbing handholds",
                 "access_rules": []
             },

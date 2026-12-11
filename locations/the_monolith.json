@@ -3,6 +3,16 @@
         "name": "The Monolith",
         "children": [
             {
+                "sections":  [{ "ref": "Entrance - The Monolith/Journal - Expedition 70" }],
+                "name":  "Journal - Expedition 70",
+                "map_locations":  [{ "map": "The Monolith", "x": 584, "y": 1414}]
+            },
+            {
+                "sections":  [{ "ref": "Entrance - The Monolith/Journal - Aline" }],
+                "name":  "Journal - Aline",
+                "map_locations":  [{ "map": "The Monolith", "x": 1631, "y": 1414}]
+            },
+            {
                 "sections":  [{ "ref": "Entrance - The Monolith/Tainted Meadows - Detour near Eveque" }],
                 "name":  "Tainted Meadows - Detour near Eveque",
                 "map_locations":  [{ "map": "The Monolith", "x": 1442, "y": 384}]

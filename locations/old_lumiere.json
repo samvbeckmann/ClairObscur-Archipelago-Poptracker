@@ -3,6 +3,26 @@
         "name": "Old Lumiere",
         "children": [
             {
+                "sections":  [{ "ref": "Entrance - Old Lumiere/Journal - Expedition 58" }],
+                "name":  "Journal - Expedition 58",
+                "map_locations":  [{ "map": "Old Lumiere", "x": 454, "y": 744}]
+            },
+            {
+                "sections":  [{ "ref": "Entrance - Old Lumiere/Journal - Expedition 42" }],
+                "name":  "Journal - Expedition 42",
+                "map_locations":  [{ "map": "Old Lumiere", "x": 208, "y": 168}]
+            },
+            {
+                "sections":  [{ "ref": "Entrance - Old Lumiere/Journal - Fracture Survivor" }],
+                "name":  "Journal - Fracture Survivor",
+                "map_locations":  [{ "map": "Old Lumiere", "x": 289, "y": 509}]
+            },
+            {
+                "sections":  [{ "ref": "Entrance - Old Lumiere/Journal - Renoir" }],
+                "name":  "Journal - Renoir",
+                "map_locations":  [{ "map": "Old Lumiere", "x": 194, "y": 154}]
+            },
+            {
                 "sections":  [{ "ref": "Entrance - Old Lumiere/Left Street - In barrels after grapple" }],
                 "name":  "Left Street - In barrels after grapple",
                 "map_locations":  [{ "map": "Old Lumiere", "x": 215, "y": 350}]

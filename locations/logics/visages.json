@@ -6,6 +6,21 @@
         "map_locations": [{"map": "Continent", "x": 740, "y": 1629, "shape": "trapezoid", "size": 26}],
         "sections": [
             {
+                "name": "Journal - Expedition 69",
+                "access_rules": [],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
+                "name": "Journal - Expedition 39",
+                "access_rules": [],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
+                "name": "Journal - Unknown (Visages)",
+                "access_rules": [],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
                 "name": "Plazza - On cliffside overlooking ocean",
                 "access_rules": []
             },

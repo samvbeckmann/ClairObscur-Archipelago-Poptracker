@@ -3,6 +3,21 @@
         "name": "Mini Levels",
         "children": [
             {
+                "sections":  [{ "ref": "Overview - Mini Levels/Journal - Expedition 84" }],
+                "name":  "Journal - Expedition 84",
+                "map_locations":  [{ "map": "Continent", "x": 709, "y": 4166}]
+            },
+            {
+                "sections":  [{ "ref": "Overview - Mini Levels/Journal - Expedition 53" }],
+                "name":  "Journal - Expedition 53",
+                "map_locations":  [{ "map": "Continent", "x": 989, "y": 4136}]
+            },
+            {
+                "sections":  [{ "ref": "Overview - Mini Levels/Journal - Expedition 36" }],
+                "name":  "Journal - Expedition 36",
+                "map_locations":  [{ "map": "Continent", "x": 782, "y": 3890}]
+            },
+            {
                 "sections":  [{ "ref": "Overview - Mini Levels/The Meadows: Item" }],
                 "name":  "The Meadows: Item",
                 "map_locations":  [{ "map": "Continent", "x": 1265, "y": 4144}]

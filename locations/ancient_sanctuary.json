@@ -3,6 +3,11 @@
         "name": "Ancient Sanctuary",
         "children": [
             {
+                "sections":  [{ "ref": "Entrance - Ancient Sanctuary/Journal - Expedition 63" }],
+                "name":  "Journal - Expedition 63",
+                "map_locations":  [{ "map": "Ancient Sanctuary", "x": 409, "y": 444}]
+            },
+            {
                 "sections":  [{ "ref": "Entrance - Ancient Sanctuary/Entrance - Past climbing handholds" }],
                 "name":  "Entrance - Past climbing handholds",
                 "map_locations":  [{ "map": "Ancient Sanctuary", "x": 388, "y": 535}]

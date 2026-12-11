@@ -6,6 +6,16 @@
         "map_locations": [{"map": "Continent", "x": 1238, "y": 1484, "shape": "trapezoid", "size": 26}],
         "sections": [
             {
+                "name": "Journal - Expedition 67",
+                "access_rules": [],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
+                "name": "Journal - Expedition 55",
+                "access_rules": [],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
                 "name": "Dancing Classes - Down verical zipline in first room",
                 "access_rules": []
             },

@@ -3,6 +3,11 @@
         "name": "Crushing Cavern",
         "children": [
             {
+                "sections":  [{ "ref": "Entrance - Crushing Cavern/Journal - Expedition 45" }],
+                "name":  "Journal - Expedition 45",
+                "map_locations":  [{ "map": "Crushing Cavern", "x": 54, "y": 474}]
+            },
+            {
                 "sections": [{ "ref": "Entrance - Crushing Cavern/Giant Sapling" }],
                 "name":  "Giant Sapling",
                 "map_locations": [{ "map": "Crushing Cavern", "x": 40, "y": 460}]

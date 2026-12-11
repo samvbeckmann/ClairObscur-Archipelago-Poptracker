@@ -3,6 +3,11 @@
         "name": "Lumiere",
         "children": [
             {
+                "sections":  [{ "ref": "Entrance - Lumiere/Journal - Expedition 60" }],
+                "name":  "Journal - Expedition 60",
+                "map_locations":  [{ "map": "Lumiere", "x": 908, "y": 356}]
+            },
+            {
                 "sections":  [{ "ref": "Entrance - Lumiere/Opera House - On building railing in Paint Spike" }],
                 "name":  "Opera House - On building railing in Paint Spike",
                 "map_locations":  [{ "map": "Lumiere", "x": 451, "y": 216}]

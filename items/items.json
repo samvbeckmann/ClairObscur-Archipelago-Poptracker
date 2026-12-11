@@ -94,6 +94,12 @@
     "type": "toggle"
   },
   {
+    "name": "Journal Locations",
+    "codes": "journal_locations",
+    "img": "images/items/journal.png",
+    "type": "toggle"
+  },
+  {
     "name": "Include Gestral Beach Rewards",
     "codes": "include_gestral_beaches",
     "img": "images/items/gestral_game.png",

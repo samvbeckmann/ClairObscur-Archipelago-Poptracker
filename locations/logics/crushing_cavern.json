@@ -6,6 +6,11 @@
         "map_locations": [{"map": "Continent", "x": 916, "y": 3752, "shape": "trapezoid"}],
         "sections": [
             {
+                "name": "Journal - Expedition 45",
+                "access_rules": [],
+                "visibility_rules": ["journal_locations"]
+            },
+            {
                 "name": "Giant Sapling",
                 "access_rules": []
             },
