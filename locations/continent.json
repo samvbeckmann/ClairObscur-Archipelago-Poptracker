@@ -789,7 +789,7 @@
             {
                 "sections":  [{ "ref": "Entrance - Continent/Gestral Beach: Wipeout - Reach the final Gestral" }],
                 "name":  "Gestral Beach - Wipeout",
-                "map_locations":  [{ "map": "Continent", "x": 898, "y": 3970}]
+                "map_locations":  [{ "map": "Continent", "x": 850, "y": 3962}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Gestral Beach: Only Up - Reach the top" }],
@@ -799,7 +799,7 @@
             {
                 "sections":  [{ "ref": "Entrance - Continent/Gestral Beach: Beach Volley - Beat Easy mode" }, { "ref": "Entrance - Continent/Gestral Beach: Beach Volley - Beat Medium mode" }, { "ref": "Entrance - Continent/Gestral Beach: Beach Volley - Beat Hard mode" }],
                 "name":  "Gestral Beach - Beach Volley",
-                "map_locations":  [{ "map": "Continent", "x": 1543, "y": 3512}]
+                "map_locations":  [{ "map": "Continent", "x": 1500, "y": 3448}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Gestral Beach: Gestral Race - Bronze medal" }, { "ref": "Entrance - Continent/Gestral Beach: Gestral Race - Silver medal" }, { "ref": "Entrance - Continent/Gestral Beach: Gestral Race - Gold medal" }],
