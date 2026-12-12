@@ -1393,6 +1393,7 @@ LOCATION_MAPPING = {
     [334164]= {"@Entrance - Stone Wave Cliffs/Journal - Expedition 78"},
     [334165]= {"@Entrance - Spring Meadows/Journal - Expedition 81"},
     [334166]= {"@Overview - Mini Levels/Journal - Expedition 84"},
+    [334167]= {"@Entrance - Lumiere/Central Plaza - By the fountain"},
     ["Level_Main_ForgottenBattlefield_V2=>MainGate"] = { "@Entrance - Forgotten Battlefield/Flag - Main Gate" },
     ["Level_Main_ForgottenBattlefield_V2=>MainRuins"] = { "@Entrance - Forgotten Battlefield/Flag - Fort Ruins" },
     ["Level_Main_ForgottenBattlefield_V2=>Battlefield"] = { "@Entrance - Forgotten Battlefield/Flag - Battlefield" },

@@ -68,6 +68,11 @@
                 "map_locations":  [{ "map": "Lumiere", "x": 1061, "y": 394}]
             },
             {
+                "sections":  [{ "ref": "Entrance - Lumiere/Central Plaza - By the fountain" }],
+                "name":  "Central Plaza - By the fountain",
+                "map_locations":  [{ "map": "Lumiere", "x": 1028, "y": 383}]
+            },
+            {
                 "sections":  [{ "ref": "Entrance - Lumiere/Shattered Alley - Inside gramophone" }],
                 "name":  "Shattered Alley - Inside gramophone",
                 "map_locations":  [{ "map": "Lumiere", "x": 927, "y": 382}]
