@@ -6,8 +6,7 @@
         "map_locations": [{"map": "Continent", "x": 703, "y": 3624, "shape": "trapezoid"}],
         "sections": [
             {
-                "name": "Underneath the right staircase",
-                "visibility_rules": ["include_endless_tower"]
+                "name": "Underneath the right staircase"
             },
             {
                 "name": "Stage 1-1",
@@ -196,7 +195,7 @@
             }
         ],
         "access_rules": ["EndlessTower,^$sky_no_pp,[PaintedPower]", "endless_tower_warp"],
-        "visibility_rules": ["$should_endgame_location_be_visible|21,include_endless_tower","$should_endgame_location_be_visible|33,include_superbosses"]
+        "visibility_rules": ["$should_endgame_location_be_visible|21"]
 
     }
 ]
