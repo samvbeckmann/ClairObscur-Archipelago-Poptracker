@@ -194,7 +194,7 @@
                 "visibility_rules": ["include_superbosses"]
             }
         ],
-        "access_rules": ["EndlessTower,^$sky_no_pp,[PaintedPower]", "endless_tower_warp"],
+        "access_rules": ["EndlessTower,^$sky_no_pp,[PaintedPower]"],
         "visibility_rules": ["$should_endgame_location_be_visible|21"]
 
     }

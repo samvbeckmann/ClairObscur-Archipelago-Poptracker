@@ -112,12 +112,6 @@
     "type": "toggle"
   },
   {
-    "name": "Endless Tower Warp",
-    "codes": "endless_tower_warp",
-    "img": "images/items/endless_tower.png",
-    "type": "toggle"
-  },
-  {
     "name": "Include Endgame Locations",
     "codes": "include_endgame_locations",
     "img": "images/items/renoirs_draft.png",

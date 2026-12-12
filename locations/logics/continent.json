@@ -195,7 +195,7 @@
             },
             {
                 "name": "Sky - Cliff near Endless Tower",
-                "access_rules": ["^$sky_no_pp", "endless_tower_warp"]
+                "access_rules": ["^$sky_no_pp"]
             },
             {
                 "name": "Second Continent - Outside Boat Graveyard",
