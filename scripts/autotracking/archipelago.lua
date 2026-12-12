@@ -256,7 +256,6 @@ function apply_slot_data(slot_data)
 	Tracker:FindObjectForCode("journal_locations").Active = options['journal_locations'] == 1 or options['journal_locations'] == true
 
 	-- Endless Tower warp: pause menu button, the stages only need their gear level
-	Tracker:FindObjectForCode("endless_tower_warp").Active = options['endless_tower_warp'] == 1 or options['endless_tower_warp'] == true
 
 	-- include Endless Tower
 	-- Changed this to include to make visibility rules simpler
