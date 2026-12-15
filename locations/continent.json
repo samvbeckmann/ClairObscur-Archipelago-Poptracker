@@ -5,12 +5,12 @@
             {
                 "sections":  [{ "ref": "Entrance - Continent/Journal - Expedition 64" }],
                 "name":  "Journal - Expedition 64",
-                "map_locations":  [{ "map": "Continent", "x": 1333, "y": 4201}]
+                "map_locations":  [{ "map": "Continent", "x": 1227, "y": 4188}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Journal - Expedition 62" }],
                 "name":  "Journal - Expedition 62",
-                "map_locations":  [{ "map": "Continent", "x": 1086, "y": 3979}]
+                "map_locations":  [{ "map": "Continent", "x": 999, "y": 3878}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Journal - Expedition 48" }],
@@ -20,7 +20,7 @@
             {
                 "sections":  [{ "ref": "Entrance - Continent/Journal - Expedition 47" }],
                 "name":  "Journal - Expedition 47",
-                "map_locations":  [{ "map": "Continent", "x": 1160, "y": 2762}]
+                "map_locations":  [{ "map": "Continent", "x": 536, "y": 2546}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Journal - Expedition 43" }],
@@ -30,7 +30,7 @@
             {
                 "sections":  [{ "ref": "Entrance - Continent/Journal - Expedition 40" }],
                 "name":  "Journal - Expedition 40",
-                "map_locations":  [{ "map": "Continent", "x": 230, "y": 2634}]
+                "map_locations":  [{ "map": "Continent", "x": 1003, "y": 988}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Journal - Expedition 37" }],
