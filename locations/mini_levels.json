@@ -3,11 +3,6 @@
         "name": "Mini Levels",
         "children": [
             {
-                "sections":  [{ "ref": "Overview - Mini Levels/Journal - Expedition 53" }],
-                "name":  "Journal - Expedition 53",
-                "map_locations":  [{ "map": "Continent", "x": 989, "y": 4136}]
-            },
-            {
                 "sections":  [{ "ref": "Overview - Mini Levels/The Meadows: Item" }],
                 "name":  "The Meadows: Item",
                 "map_locations":  [{ "map": "Continent", "x": 1265, "y": 4144}]
@@ -71,8 +66,9 @@
                 "map_locations":  [{ "map": "Continent", "x": 1396, "y": 3547}]
             },
             {
-                "sections":  [{ "ref": "Overview - Mini Levels/Small Bourgeon: Feed the White Nevron and loot his vomit" }],
-                "name":  "Small Bourgeon: Feed the White Nevron and loot his vomit",
+                "sections":  [{ "ref": "Overview - Mini Levels/Small Bourgeon: Feed the White Nevron and loot his vomit", "name": "Small Bourgeon: Feed the White Nevron and loot his vomit" },
+                              { "ref": "Overview - Mini Levels/Journal - Expedition 53", "name": "Journal - Expedition 53" }],
+                "name":  "Small Bourgeon",
                 "map_locations":  [{ "map": "Continent", "x": 949, "y": 4096}]
             },
             {
