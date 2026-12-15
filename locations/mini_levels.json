@@ -8,18 +8,14 @@
                 "map_locations":  [{ "map": "Continent", "x": 989, "y": 4136}]
             },
             {
-                "sections":  [{ "ref": "Overview - Mini Levels/Journal - Expedition 36" }],
-                "name":  "Journal - Expedition 36",
-                "map_locations":  [{ "map": "Continent", "x": 782, "y": 3890}]
-            },
-            {
                 "sections":  [{ "ref": "Overview - Mini Levels/The Meadows: Item" }],
                 "name":  "The Meadows: Item",
                 "map_locations":  [{ "map": "Continent", "x": 1265, "y": 4144}]
             },
             {
-                "sections":  [{ "ref": "Overview - Mini Levels/White Tree: Item" }],
-                "name":  "White Tree: Item",
+                "sections":  [{ "ref": "Overview - Mini Levels/White Tree: Item", "name": "White Tree: Item" },
+                              { "ref": "Overview - Mini Levels/Journal - Expedition 36", "name": "Journal - Expedition 36" }],
+                "name":  "White Tree",
                 "map_locations":  [{ "map": "Continent", "x": 742, "y": 3850}]
             },
             {
