@@ -5,7 +5,7 @@
             {
                 "sections":  [{ "ref": "Entrance - Spring Meadows/Journal - Expedition 81" }],
                 "name":  "Journal - Expedition 81",
-                "map_locations":  [{ "map": "Spring Meadows", "x": 749, "y": 334}]
+                "map_locations":  [{ "map": "Spring Meadows", "x": 728, "y": 318}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Spring Meadows/Meadows Corridor - On the path" }],

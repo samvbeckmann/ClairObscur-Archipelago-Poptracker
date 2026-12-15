@@ -3,11 +3,6 @@
         "name": "Mini Levels",
         "children": [
             {
-                "sections":  [{ "ref": "Overview - Mini Levels/Journal - Expedition 84" }],
-                "name":  "Journal - Expedition 84",
-                "map_locations":  [{ "map": "Continent", "x": 709, "y": 4166}]
-            },
-            {
                 "sections":  [{ "ref": "Overview - Mini Levels/Journal - Expedition 53" }],
                 "name":  "Journal - Expedition 53",
                 "map_locations":  [{ "map": "Continent", "x": 989, "y": 4136}]
@@ -85,8 +80,9 @@
                 "map_locations":  [{ "map": "Continent", "x": 949, "y": 4096}]
             },
             {
-                "sections":  [{ "ref": "Overview - Mini Levels/The Fountain: In front of Blanche" }],
-                "name":  "The Fountain: In front of Blanche",
+                "sections":  [{ "ref": "Overview - Mini Levels/The Fountain: In front of Blanche", "name": "The Fountain: In front of Blanche" },
+                              { "ref": "Overview - Mini Levels/Journal - Expedition 84", "name": "Journal - Expedition 84" }],
+                "name":  "The Fountain",
                 "map_locations":  [{ "map": "Continent", "x": 669, "y": 4126}]
             },
             {
