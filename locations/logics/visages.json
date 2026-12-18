@@ -16,11 +16,6 @@
                 "visibility_rules": ["journal_locations"]
             },
             {
-                "name": "Journal - Unknown (Visages)",
-                "access_rules": [],
-                "visibility_rules": ["journal_locations"]
-            },
-            {
                 "name": "Plazza - On cliffside overlooking ocean",
                 "access_rules": []
             },

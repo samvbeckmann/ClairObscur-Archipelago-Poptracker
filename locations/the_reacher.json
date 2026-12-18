@@ -8,7 +8,7 @@
                 "map_locations":  [{ "map": "Reacher", "x": 406, "y": 1171}]
             },
             {
-                "sections":  [{ "ref": "Entrance - Reacher/Journal - Unknown (Reacher)" }],
+                "sections":  [{ "ref": "Overview - Manor/Journal - Unknown (Reacher)" }],
                 "name":  "Journal - Unknown (Reacher)",
                 "map_locations":  [{ "map": "Reacher", "x": 651, "y": 92}]
             },

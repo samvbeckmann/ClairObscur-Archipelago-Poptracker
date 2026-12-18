@@ -11,11 +11,6 @@
                 "visibility_rules": ["journal_locations"]
             },
             {
-                "name": "Journal - Unknown (Reacher)",
-                "access_rules": [],
-                "visibility_rules": ["journal_locations"]
-            },
-            {
                 "name": "Entrance - early handholds",
                 "access_rules": []
             },

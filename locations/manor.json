@@ -49,7 +49,7 @@
             },
             {
                 "sections":  [{ "ref": "Overview - Manor/Manor Door: From Visages - Next to piano", "name": "Manor Door: From Visages - Next to piano" },
-                              { "ref": "Entrance - Visages/Journal - Unknown (Visages)", "name": "Journal - Unknown (Visages)" }],
+                              { "ref": "Overview - Manor/Journal - Unknown (Visages)", "name": "Journal - Unknown (Visages)" }],
                 "name":  "Manor Door: From Visages",
                 "map_locations":  [{ "map": "Visages", "x": 1430, "y": 1040}]
             },

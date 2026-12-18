@@ -18,7 +18,7 @@
                 "map_locations":  [{ "map": "Old Lumiere", "x": 289, "y": 509}]
             },
             {
-                "sections":  [{ "ref": "Entrance - Old Lumiere/Journal - Renoir" }],
+                "sections":  [{ "ref": "Overview - Manor/Journal - Renoir" }],
                 "name":  "Journal - Renoir",
                 "map_locations":  [{ "map": "Old Lumiere", "x": 194, "y": 154}]
             },
