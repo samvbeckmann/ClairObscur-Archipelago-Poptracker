@@ -22,11 +22,6 @@
                 "visibility_rules": ["journal_locations"]
             },
             {
-                "name": "Journal - Renoir",
-                "access_rules": [],
-                "visibility_rules": ["journal_locations"]
-            },
-            {
                 "name": "Left Street - In barrels after grapple",
                 "access_rules": []
             },

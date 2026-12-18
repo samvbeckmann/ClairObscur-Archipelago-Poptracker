@@ -3,7 +3,7 @@
         "name": "The Chosen Path",
         "children": [
             {
-                "sections":  [{ "ref": "Entrance - The Chosen Path/Journal - Unknown (Sirene)" }],
+                "sections":  [{ "ref": "Overview - Manor/Journal - Unknown (Sirene)" }],
                 "name":  "Journal - Unknown (Sirene)",
                 "map_locations":  [{ "map": "The Chosen Path", "x": 114, "y": 114}]
             },
