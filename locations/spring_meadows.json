@@ -83,6 +83,11 @@
                 "map_locations":  [{ "map": "Spring Meadows", "x": 830, "y": 270}]
             },
             {
+                "sections":  [{ "ref": "Entrance - Spring Meadows/Jar - Give the Resin" }],
+                "name":  "Jar - Give the Resin",
+                "map_locations":  [{ "map": "Spring Meadows", "x": 750, "y": 335}]
+            },
+            {
                 "sections":  [{ "ref": "Entrance - Spring Meadows/Abandoned Expeditioner Camp - Barrels by wall" }],
                 "name":  "Abandoned Expeditioner Camp - Barrels by wall",
                 "map_locations":  [{ "map": "Spring Meadows", "x": 880, "y": 365}]

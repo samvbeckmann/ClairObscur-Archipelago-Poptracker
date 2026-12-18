@@ -103,6 +103,11 @@
                 "map_locations":  [{ "map": "Flying Waters", "x": 640, "y": 305}]
             },
             {
+                "sections":  [{ "ref": "Entrance - Flying Waters/Demineur - Return the Intact Mine" }],
+                "name":  "Demineur - Return the Intact Mine",
+                "map_locations":  [{ "map": "Flying Waters", "x": 560, "y": 75}]
+            },
+            {
                 "sections":  [{ "ref": "Entrance - Flying Waters/Noco's Hut - After platforming near friendly Nevron" }],
                 "name":  "Noco's Hut - After platforming near friendly Nevron",
                 "map_locations":  [{ "map": "Flying Waters", "x": 530, "y": 47}]

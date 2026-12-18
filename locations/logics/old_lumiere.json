@@ -18,7 +18,7 @@
             },
             {
                 "name": "Journal - Fracture Survivor",
-                "access_rules": [],
+                "access_rules": ["OldKey"],
                 "visibility_rules": ["journal_locations"]
             },
             {
