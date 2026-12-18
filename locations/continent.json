@@ -25,7 +25,7 @@
             {
                 "sections":  [{ "ref": "Entrance - Continent/Journal - Expedition 43" }],
                 "name":  "Journal - Expedition 43",
-                "map_locations":  [{ "map": "Continent", "x": 1879, "y": 2792}]
+                "map_locations":  [{ "map": "Continent", "x": 1824, "y": 2756}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Journal - Expedition 40" }],
@@ -33,19 +33,14 @@
                 "map_locations":  [{ "map": "Continent", "x": 1003, "y": 988}]
             },
             {
-                "sections":  [{ "ref": "Entrance - Continent/Journal - Expedition 37" }],
-                "name":  "Journal - Expedition 37",
-                "map_locations":  [{ "map": "Continent", "x": 1938, "y": 2089}]
-            },
-            {
                 "sections":  [{ "ref": "Entrance - Continent/Journal - Julie Search and Rescue" }],
                 "name":  "Journal - Julie Search and Rescue",
-                "map_locations":  [{ "map": "Continent", "x": 1106, "y": 3029}]
+                "map_locations":  [{ "map": "Continent", "x": 1037, "y": 2907}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Journal - Verso" }],
                 "name":  "Journal - Verso",
-                "map_locations":  [{ "map": "Continent", "x": 1066, "y": 2989}]
+                "map_locations":  [{ "map": "Continent", "x": 1028, "y": 2951}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/First Continent - Outside Ancient Gestral City" }],
@@ -807,7 +802,8 @@
                 "map_locations":  [{ "map": "Continent", "x": 1984, "y": 1603}]
             },
             {
-                "sections":  [{ "ref": "Entrance - Continent/Gestral Beach: Climb Wall - Reach the top" }],
+                "sections":  [{ "ref": "Entrance - Continent/Gestral Beach: Climb Wall - Reach the top", "name": "Gestral Beach: Climb Wall - Reach the top" },
+                              { "ref": "Entrance - Continent/Journal - Expedition 37", "name": "Journal - Expedition 37" }],
                 "name":  "Gestral Beach - Climb Wall",
                 "map_locations":  [{ "map": "Continent", "x": 1898, "y": 2049}]
             }
