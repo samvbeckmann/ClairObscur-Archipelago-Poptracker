@@ -22,6 +22,10 @@
                 "access_rules": ["FreeAim"]
             },
             {
+                "name": "Portier - Give the Wood Boards",
+                "access_rules": ["WoodBoards"]
+            },
+            {
                 "name": "Item after maze 3",
                 "access_rules": ["FreeAim"]
             }

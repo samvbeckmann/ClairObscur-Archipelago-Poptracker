@@ -71,6 +71,10 @@
         "access_rules": []
       },
       {
+          "name": "Jar - Give the Resin",
+          "access_rules": ["Resin"]
+      },
+      {
         "name": "Abandoned Expeditioner Camp - Between paint spikes",
         "access_rules": ["PaintBreak"]
       },

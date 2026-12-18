@@ -689,6 +689,42 @@
     "type": "toggle"
   },
   {
+    "name": "Eternal Ice",
+    "codes": "EternalIce",
+    "img": "images/items/eternal_ice.png",
+    "type": "toggle"
+  },
+  {
+    "name": "Intact Mine",
+    "codes": "IntactMine",
+    "img": "images/items/intact_mine.png",
+    "type": "toggle"
+  },
+  {
+    "name": "Mushroom",
+    "codes": "Mushroom",
+    "img": "images/items/mushroom.png",
+    "type": "toggle"
+  },
+  {
+    "name": "Old Key",
+    "codes": "OldKey",
+    "img": "images/items/old_key.png",
+    "type": "toggle"
+  },
+  {
+    "name": "Resin",
+    "codes": "Resin",
+    "img": "images/items/resin.png",
+    "type": "toggle"
+  },
+  {
+    "name": "Wood Boards",
+    "codes": "WoodBoards",
+    "img": "images/items/wood_boards.png",
+    "type": "toggle"
+  },
+  {
     "name": "Bourgeon Skin",
     "codes": "BourgeonSkin",
     "img": "images/items/bourgeon_skin.png",

@@ -19,6 +19,10 @@
                 "access_rules": []
             },
             {
+                "name": "Karatom - Defeat the Ultimate Sakapatate",
+                "access_rules": ["Mushroom,$party_member|Gustave"]
+            },
+            {
                 "name": "On scaffolding by the stage",
                 "access_rules": []
             },

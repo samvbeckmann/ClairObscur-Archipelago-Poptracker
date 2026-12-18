@@ -120,6 +120,14 @@
                 "BeastPart",
                 "FamilyCanvas",
                 "ToyBoat"
+              ],
+              [
+                "EternalIce",
+                "IntactMine",
+                "WoodBoards",
+                "Resin",
+                "Mushroom",
+                "OldKey"
               ]
             ]
           }

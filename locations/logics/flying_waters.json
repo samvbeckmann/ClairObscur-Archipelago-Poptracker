@@ -91,6 +91,10 @@
                 "access_rules": []
             },
             {
+                "name": "Demineur - Return the Intact Mine",
+                "access_rules": ["IntactMine"]
+            },
+            {
                 "name": "Entrance - Second room up ramp",
                 "access_rules": []
             },
