@@ -15,7 +15,7 @@
             {
                 "sections":  [{ "ref": "Entrance - Continent/Journal - Expedition 48" }],
                 "name":  "Journal - Expedition 48",
-                "map_locations":  [{ "map": "Continent", "x": 1284, "y": 2828}]
+                "map_locations":  [{ "map": "Continent", "x": 1228, "y": 2876}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Continent/Journal - Expedition 47" }],
