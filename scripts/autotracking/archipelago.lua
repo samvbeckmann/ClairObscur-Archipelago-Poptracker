@@ -462,7 +462,7 @@ end
 -- doesn't have the second id: opening either chest sends the first, so clear both pins
 LEGACY_SHARED_LOCATIONS = {
 	[333306] = 334115, -- Ancient Sanctuary / Forgotten Battlefield
-	[333708] = 334116, -- Isle of the Eyes / The Crows
+	[333708] = 334116, -- The Crows (Isle of the Eyes: Item 2 is retired)
 	[333872] = 334117, -- Esquie's Nest / The Monolith
 }
 
