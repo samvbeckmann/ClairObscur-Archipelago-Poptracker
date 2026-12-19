@@ -6,7 +6,7 @@
         "map_locations": [{"map": "Continent", "x": 583, "y": 1341, "shape": "trapezoid"}],
         "sections": [
             {
-                "name": "Item 1",
+                "name": "Behind the giant head statue",
                 "access_rules": []
             },
             
