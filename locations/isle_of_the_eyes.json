@@ -3,8 +3,8 @@
         "name": "Isle of the Eyes",
         "children": [
             {
-                "sections":  [{ "ref": "Entrance - Isle of the Eyes/Item 1" }],
-                "name":  "Item 1",
+                "sections":  [{ "ref": "Entrance - Isle of the Eyes/Behind the giant head statue" }],
+                "name":  "Behind the giant head statue",
                 "map_locations":  [{ "map": "Isle of the Eyes", "x": 20, "y": 120}]
             },
             {
