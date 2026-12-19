@@ -43,7 +43,8 @@
                 "map_locations":  [{ "map": "Old Lumiere", "x": 157, "y": 59}]
             },
             {
-                "sections":  [{ "ref": "Overview - Manor/Renoir's Atelier" }],
+                "sections":  [{ "ref": "Overview - Manor/Renoir's Atelier", "name": "Renoir's Atelier" },
+                              { "ref": "Overview - Manor/Journal - Unknown (Renoir's Atelier)", "name": "Journal - Unknown (Renoir's Atelier)" }],
                 "name":  "Renoir's Atelier",
                 "map_locations":  [{ "map": "Manor", "x": 40, "y": 0}]
             },
