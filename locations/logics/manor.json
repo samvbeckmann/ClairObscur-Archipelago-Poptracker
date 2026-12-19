@@ -91,7 +91,7 @@
                 "access_rules": ["^$south_sea"]
             },
             {"name": "Journal - Renoir", "access_rules": ["^$secondcont_nw,OldLumiere,[$calculate_picto_count_from_level|10]", "^$south_sea,ForgottenBattlefield,MonocosStation,OldLumiere,[$calculate_picto_count_from_level|10]"], "visibility_rules": ["journal_locations"]},
-            {"name": "Journal - Unknown (Sirene)", "access_rules": ["^$sky_no_pp,$chosen_path_party,[PaintedPower],[$calculate_picto_count_from_level|20],[PaintedPower],[$has_five_characters]"], "visibility_rules": ["journal_locations,$should_endgame_location_be_visible|20"]},
+            {"name": "Journal - Unknown (Renoir's Atelier)", "access_rules": ["FlyingWaters,FamilyCanvas,[$calculate_picto_count_from_level|3]", "^$south_sea,FamilyCanvas", "^$firstcont_north,GestralVillage,AncientSanctuary,FamilyCanvas,[$calculate_picto_count_from_level|4]", "^$secondcont_nw,OldLumiere,FamilyCanvas,[$calculate_picto_count_from_level|10]", "^$firstcont_north_and_esquie,StoneWaveCliffs,FamilyCanvas,[$calculate_picto_count_from_level|7]", "FlyingWaters,esquie,StoneWaveCliffs,FamilyCanvas,[$calculate_picto_count_from_level|7]", "^$secondcont_ne,FrozenHearts,FamilyCanvas,[$calculate_picto_count_from_level|21]"], "visibility_rules": ["journal_locations"]},
             {"name": "Journal - Unknown (Reacher)", "access_rules": ["^$sky_no_pp,TheReacher,[PaintedPower],[$calculate_picto_count_from_level|20]"], "visibility_rules": ["journal_locations,$should_endgame_location_be_visible|20"]},
             {"name": "Journal - Unknown (Visages)", "access_rules": ["^$north_sea,Visages,[$calculate_picto_count_from_level|11]"], "visibility_rules": ["journal_locations"]}
         ]
