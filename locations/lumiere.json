@@ -28,6 +28,11 @@
                 "map_locations":  [{ "map": "Lumiere", "x": 1406, "y": 436}]
             },
             {
+                "sections":  [{ "ref": "Entrance - Lumiere/Entrance - In boxes 2" }],
+                "name":  "Entrance - In boxes 2",
+                "map_locations":  [{ "map": "Lumiere", "x": 1426, "y": 436}]
+            },
+            {
                 "sections":  [{ "ref": "Entrance - Lumiere/Entrance - In Paint Spike" }],
                 "name":  "Entrance - In Paint Spike",
                 "map_locations":  [{ "map": "Lumiere", "x": 1409, "y": 395}]

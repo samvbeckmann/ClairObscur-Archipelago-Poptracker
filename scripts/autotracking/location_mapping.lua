@@ -1397,6 +1397,7 @@ LOCATION_MAPPING = {
     [334169]= {"@Entrance - Esoteric Ruins/Portier - Give the Wood Boards"},
     [334170]= {"@Entrance - Spring Meadows/Jar - Give the Resin"},
     [334171]= {"@Entrance - Gestral Village/Karatom - Defeat the Ultimate Sakapatate"},
+    [334172]= {"@Entrance - Lumiere/Entrance - In boxes 2"},
     [343853]= {"@Entrance - Monoco's Station/Grandis - Extra Item 1"},
     [343854]= {"@Entrance - Monoco's Station/Grandis - Extra Item 2"},
     [343855]= {"@Entrance - Monoco's Station/Grandis - Extra Item 3"},
