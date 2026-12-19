@@ -108,6 +108,11 @@
                 "map_locations":  [{ "map": "Lumiere", "x": 686, "y": 124}]
             },
             {
+                "sections":  [{ "ref": "Entrance - Lumiere/Lumiere's Garden - First right up stairs" }],
+                "name":  "Lumiere's Garden - First right up stairs",
+                "map_locations":  [{ "map": "Lumiere", "x": 282, "y": 346}]
+            },
+            {
                 "sections":  [{ "ref": "Entrance - Lumiere/Lumiere's Garden - Left before Chromatic Miniboss" }],
                 "name":  "Lumiere's Garden - Left before Chromatic Miniboss",
                 "map_locations":  [{ "map": "Lumiere", "x": 210, "y": 480}]
