@@ -5,7 +5,7 @@
             {
                 "sections":  [{ "ref": "Entrance - The Monolith/Journal - Expedition 70" }],
                 "name":  "Journal - Expedition 70",
-                "map_locations":  [{ "map": "The Monolith", "x": 584, "y": 1414}]
+                "map_locations":  [{ "map": "The Monolith", "x": 415, "y": 995}]
             },
             {
                 "sections":  [{ "ref": "Entrance - The Monolith/Journal - Aline" }],

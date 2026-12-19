@@ -5,12 +5,12 @@
             {
                 "sections":  [{ "ref": "Entrance - Falling Leaves/Journal - Expedition 49" }],
                 "name":  "Journal - Expedition 49",
-                "map_locations":  [{ "map": "Falling Leaves", "x": 239, "y": 509}]
+                "map_locations":  [{ "map": "Falling Leaves", "x": 279, "y": 128}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Falling Leaves/Journal - Expedition 35" }],
                 "name":  "Journal - Expedition 35",
-                "map_locations":  [{ "map": "Falling Leaves", "x": 225, "y": 495}]
+                "map_locations":  [{ "map": "Falling Leaves", "x": 193, "y": 187}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Falling Leaves/Left path past Persik near fossilized expeditioners" }],
