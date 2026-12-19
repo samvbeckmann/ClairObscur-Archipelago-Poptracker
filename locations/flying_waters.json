@@ -155,7 +155,7 @@
             {
                 "sections":  [{ "ref": "Entrance - Flying Waters/Chromatic Troubador" }],
                 "name":  "Chromatic Troubador",
-                "map_locations":  [{ "map": "Flying Waters", "x": 250, "y": 635}]
+                "map_locations":  [{ "map": "Flying Waters", "x": 161, "y": 650}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Flying Waters/Mime" }],

@@ -170,7 +170,7 @@
             {
                 "sections":  [{ "ref": "Entrance - Sirene/Glissando" }],
                 "name":  "Glissando",
-                "map_locations":  [{ "map": "Sirene", "x": 1033, "y": 492}]
+                "map_locations":  [{ "map": "Sirene", "x": 1008, "y": 556}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Sirene/Tisseur" }],
