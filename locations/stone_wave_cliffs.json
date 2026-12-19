@@ -5,17 +5,17 @@
             {
                 "sections":  [{ "ref": "Entrance - Stone Wave Cliffs/Journal - Expedition 78" }],
                 "name":  "Journal - Expedition 78",
-                "map_locations":  [{ "map": "Stone Wave Cliffs", "x": 270, "y": 858}]
+                "map_locations":  [{ "map": "Stone Wave Cliffs", "x": 316, "y": 869}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Stone Wave Cliffs/Journal - Expedition 56" }],
                 "name":  "Journal - Expedition 56",
-                "map_locations":  [{ "map": "Stone Wave Cliffs", "x": 256, "y": 844}]
+                "map_locations":  [{ "map": "Stone Wave Cliffs", "x": 228, "y": 679}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Stone Wave Cliffs/Journal - Expedition 50" }],
                 "name":  "Journal - Expedition 50",
-                "map_locations":  [{ "map": "Stone Wave Cliffs", "x": 78, "y": 578}]
+                "map_locations":  [{ "map": "Stone Wave Cliffs", "x": 118, "y": 371}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Stone Wave Cliffs/Old Farm - Near Chromatic Gault 2" }],

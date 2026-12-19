@@ -5,7 +5,7 @@
             {
                 "sections":  [{ "ref": "Entrance - Reacher/Journal - Expedition 61" }],
                 "name":  "Journal - Expedition 61",
-                "map_locations":  [{ "map": "Reacher", "x": 406, "y": 1171}]
+                "map_locations":  [{ "map": "Reacher", "x": 794, "y": 1085}]
             },
             {
                 "sections":  [{ "ref": "Overview - Manor/Journal - Unknown (Reacher)" }],
