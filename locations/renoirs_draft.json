@@ -2,11 +2,6 @@
     {
         "name": "Renoir's Drafts",
         "children": [
-            {
-                "sections":  [{ "ref": "Entrance - Renoir's Drafts/Journal - Simon" }],
-                "name":  "Journal - Simon",
-                "map_locations":  [{ "map": "Renoir's Draft", "x": 466, "y": 212}]
-            },
     {
         "sections":  [{ "ref": "Entrance - Renoir's Drafts/Entrance - triple Contortionniste" }],
         "name":  "Entrance - triple Contortionniste",
@@ -109,7 +104,8 @@
     },
     {
         "sections":  [{ "ref": "Entrance - Renoir's Drafts/Flag - The Abyss", "name": "Flag - The Abyss" },
-                      { "ref": "Entrance - Renoir's Drafts/Simon", "name": "Simon" }],
+                      { "ref": "Entrance - Renoir's Drafts/Simon", "name": "Simon" },
+                      { "ref": "Entrance - Renoir's Drafts/Journal - Simon", "name": "Journal - Simon" }],
         "map_locations":  [{ "map": "Renoir's Draft", "x": 452, "y": 198}]
     }
 ]

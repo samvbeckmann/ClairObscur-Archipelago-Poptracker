@@ -38,8 +38,9 @@
                 "map_locations":  [{ "map": "The Monolith", "x": 1511, "y": 1421}]
             },
             {
-                "sections":  [{ "ref": "Overview - Manor/Manor Door: From Old Lumiere - In the sink" }],
-                "name":  "Manor Door: From Old Lumiere - In the sink",
+                "sections":  [{ "ref": "Overview - Manor/Manor Door: From Old Lumiere - In the sink", "name": "Manor Door: From Old Lumiere - In the sink" },
+                              { "ref": "Overview - Manor/Journal - Renoir", "name": "Journal - Renoir" }],
+                "name":  "Manor Door: From Old Lumiere",
                 "map_locations":  [{ "map": "Old Lumiere", "x": 157, "y": 59}]
             },
             {
