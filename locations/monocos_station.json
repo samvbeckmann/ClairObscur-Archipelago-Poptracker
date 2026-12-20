@@ -5,7 +5,7 @@
             {
                 "sections":  [{ "ref": "Entrance - Monoco's Station/Journal - Expedition 65" }],
                 "name":  "Journal - Expedition 65",
-                "map_locations":  [{ "map": "Monoco's Station", "x": 332, "y": 146}]
+                "map_locations":  [{ "map": "Monoco's Station", "x": 463, "y": 52}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Monoco's Station/Back of station" }],

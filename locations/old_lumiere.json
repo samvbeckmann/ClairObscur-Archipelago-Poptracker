@@ -10,12 +10,12 @@
             {
                 "sections":  [{ "ref": "Entrance - Old Lumiere/Journal - Expedition 42" }],
                 "name":  "Journal - Expedition 42",
-                "map_locations":  [{ "map": "Old Lumiere", "x": 208, "y": 168}]
+                "map_locations":  [{ "map": "Old Lumiere", "x": 424, "y": 187}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Old Lumiere/Journal - Fracture Survivor" }],
                 "name":  "Journal - Fracture Survivor",
-                "map_locations":  [{ "map": "Old Lumiere", "x": 289, "y": 509}]
+                "map_locations":  [{ "map": "Old Lumiere", "x": 231, "y": 437}]
             },
             {
                 "sections":  [{ "ref": "Overview - Manor/Journal - Renoir" }],

@@ -5,17 +5,17 @@
             {
                 "sections":  [{ "ref": "Entrance - Yellow Harvest/Journal - Expedition 59" }],
                 "name":  "Journal - Expedition 59",
-                "map_locations":  [{ "map": "Yellow Harvest", "x": 244, "y": 319}]
+                "map_locations":  [{ "map": "Yellow Harvest", "x": 134, "y": 322}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Yellow Harvest/Journal - Expedition 44" }],
                 "name":  "Journal - Expedition 44",
-                "map_locations":  [{ "map": "Yellow Harvest", "x": 422, "y": 768}]
+                "map_locations":  [{ "map": "Yellow Harvest", "x": 550, "y": 562}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Yellow Harvest/Journal - Expedition 38" }],
                 "name":  "Journal - Expedition 38",
-                "map_locations":  [{ "map": "Yellow Harvest", "x": 408, "y": 754}]
+                "map_locations":  [{ "map": "Yellow Harvest", "x": 567, "y": 698}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Yellow Harvest/Entrance - Near broken fountain" }],
