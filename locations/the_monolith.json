@@ -224,8 +224,7 @@
             },
             {
                 "sections":  [{ "ref": "Entrance - The Monolith/The Paintress", "name": "Entrance - The Monolith/The Paintress" },
-                              { "ref": "Entrance - The Monolith/Chromatic Clair Obscur", "name": "Entrance - The Monolith/Chromatic Clair Obscur" },
-                              { "ref": "Entrance - The Monolith/The Canvas - Family Portrait", "name": "Entrance - The Monolith/The Canvas - Family Portrait" }],
+                              { "ref": "Entrance - The Monolith/Chromatic Clair Obscur", "name": "Entrance - The Monolith/Chromatic Clair Obscur" }],
                 "map_locations":  [{ "map": "The Monolith", "x": 96, "y": 1963}]
             },
             {
