@@ -198,6 +198,10 @@
                 "access_rules": ["^$sky_no_pp"]
             },
             {
+                "name": "The Canvas - Family Portrait",
+                "access_rules": ["^$sky_no_pp"]
+            },
+            {
                 "name": "Second Continent - Outside Boat Graveyard",
                 "access_rules": ["^$secondcont_south","^$south_sea,ForgottenBattlefield,[$calculate_picto_count_from_level|8]"]
             },

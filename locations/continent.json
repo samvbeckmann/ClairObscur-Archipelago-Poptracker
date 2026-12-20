@@ -176,6 +176,11 @@
                 "map_locations":  [{ "map": "Continent", "x": 740, "y": 3692}]
             },
             {
+                "sections":  [{ "ref": "Entrance - Continent/The Canvas - Family Portrait" }],
+                "name":  "The Canvas - Family Portrait",
+                "map_locations":  [{ "map": "Continent", "x": 826, "y": 1061}]
+            },
+            {
                 "sections":  [{ "ref": "Entrance - Continent/Second Continent - Outside Boat Graveyard" }],
                 "name":  "Second Continent - Outside Boat Graveyard",
                 "map_locations":  [{ "map": "Continent", "x": 1366, "y": 3055}]
