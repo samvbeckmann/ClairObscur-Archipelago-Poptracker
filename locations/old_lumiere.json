@@ -8,27 +8,13 @@
                 "map_locations":  [{ "map": "Old Lumiere", "x": 454, "y": 744}]
             },
             {
-                "sections":  [{ "ref": "Entrance - Old Lumiere/Journal - Expedition 42" }],
-                "name":  "Journal - Expedition 42",
-                "map_locations":  [{ "map": "Old Lumiere", "x": 424, "y": 187}]
-            },
-            {
-                "sections":  [{ "ref": "Entrance - Old Lumiere/Journal - Fracture Survivor" }],
-                "name":  "Journal - Fracture Survivor",
-                "map_locations":  [{ "map": "Old Lumiere", "x": 231, "y": 437}]
-            },
-            {
-                "sections":  [{ "ref": "Overview - Manor/Journal - Renoir" }],
-                "name":  "Journal - Renoir",
-                "map_locations":  [{ "map": "Old Lumiere", "x": 194, "y": 154}]
-            },
-            {
                 "sections":  [{ "ref": "Entrance - Old Lumiere/Left Street - In barrels after grapple" }],
                 "name":  "Left Street - In barrels after grapple",
                 "map_locations":  [{ "map": "Old Lumiere", "x": 215, "y": 350}]
             },
             {
-                "sections":  [{ "ref": "Entrance - Old Lumiere/Left Street - On top of broken pipe" }],
+                "sections":  [{ "ref": "Entrance - Old Lumiere/Left Street - On top of broken pipe", "name": "Left Street - On top of broken pipe" },
+                              { "ref": "Entrance - Old Lumiere/Journal - Fracture Survivor", "name": "Journal - Fracture Survivor" }],
                 "name":  "Left Street - On top of broken pipe",
                 "map_locations":  [{ "map": "Old Lumiere", "x": 236, "y": 435}]
             },
@@ -58,7 +44,8 @@
                 "map_locations":  [{ "map": "Old Lumiere", "x": 241, "y": 229}]
             },
             {
-                "sections":  [{ "ref": "Entrance - Old Lumiere/Manor Gardens - Near Sword of Lumiere" }],
+                "sections":  [{ "ref": "Entrance - Old Lumiere/Manor Gardens - Near Sword of Lumiere", "name": "Manor Gardens - Near Sword of Lumiere" },
+                              { "ref": "Entrance - Old Lumiere/Journal - Expedition 42", "name": "Journal - Expedition 42" }],
                 "name":  "Manor Gardens - Near Sword of Lumiere",
                 "map_locations":  [{ "map": "Old Lumiere", "x": 416, "y": 184}]
             },
