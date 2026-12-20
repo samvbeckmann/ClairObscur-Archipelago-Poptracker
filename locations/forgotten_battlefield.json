@@ -5,12 +5,12 @@
             {
                 "sections":  [{ "ref": "Entrance - Forgotten Battlefield/Journal - Expedition 57" }],
                 "name":  "Journal - Expedition 57",
-                "map_locations":  [{ "map": "Forgotten Battlefield", "x": 852, "y": 344}]
+                "map_locations":  [{ "map": "Forgotten Battlefield", "x": 513, "y": 291}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Forgotten Battlefield/Journal - Expedition 41" }],
                 "name":  "Journal - Expedition 41",
-                "map_locations":  [{ "map": "Forgotten Battlefield", "x": 838, "y": 330}]
+                "map_locations":  [{ "map": "Forgotten Battlefield", "x": 595, "y": 293}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Forgotten Battlefield/Main Gate - Left side wooden deck" }],

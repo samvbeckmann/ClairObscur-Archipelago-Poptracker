@@ -5,7 +5,7 @@
             {
                 "sections":  [{ "ref": "Entrance - Frozen Hearts/Journal - Expedition 51" }],
                 "name":  "Journal - Expedition 51",
-                "map_locations":  [{ "map": "Frozen Hearts", "x": 1601, "y": 269}]
+                "map_locations":  [{ "map": "Frozen Hearts", "x": 1307, "y": 266}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Frozen Hearts/Glacial Falls - Chromatic Veilleur Ice Cave item 1" }],
