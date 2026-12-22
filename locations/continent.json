@@ -38,11 +38,6 @@
                 "map_locations":  [{ "map": "Continent", "x": 1037, "y": 2907}]
             },
             {
-                "sections":  [{ "ref": "Entrance - Continent/Journal - Verso" }],
-                "name":  "Journal - Verso",
-                "map_locations":  [{ "map": "Continent", "x": 1028, "y": 2951}]
-            },
-            {
                 "sections":  [{ "ref": "Entrance - Continent/First Continent - Outside Ancient Gestral City" }],
                 "name":  "First Continent - Outside Ancient Gestral City",
                 "map_locations":  [{ "map": "Continent", "x": 1076, "y": 4185}]
@@ -221,7 +216,8 @@
                 "map_locations":  [{ "map": "Continent", "x": 1077, "y": 2824}]
             },
             {
-                "sections":  [{ "ref": "Entrance - Continent/Second Continent - Plateau west of Forgotten Battlefield exit" }],
+                "sections":  [{ "ref": "Entrance - Continent/Second Continent - Plateau west of Forgotten Battlefield exit", "name": "Second Continent - Plateau west of Forgotten Battlefield exit" },
+                              { "ref": "Entrance - Continent/Journal - Verso", "name": "Journal - Verso" }],
                 "name":  "Second Continent - Plateau west of Forgotten Battlefield exit",
                 "map_locations":  [{ "map": "Continent", "x": 1026, "y": 2949}]
             },
