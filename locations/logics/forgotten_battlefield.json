@@ -1,29 +1,6 @@
 [
     {
         "name": "Entrance - Forgotten Battlefield",
-        "children": [
-            {
-                "name": "Kasumi",
-                "sections": [
-                    { "name": "Kasumi - Item 1", "access_rules": [], "visibility_rules": ["$shop_count|1|Kasumi"] },
-                    { "name": "Kasumi - Item 2", "access_rules": [], "visibility_rules": ["$shop_count|2|Kasumi"] },
-                    { "name": "Kasumi - Item 3", "access_rules": [], "visibility_rules": ["$shop_count|3|Kasumi"] },
-                    { "name": "Kasumi - Item 4", "access_rules": [], "visibility_rules": ["$shop_count|4|Kasumi"] },
-                    { "name": "Kasumi - Item 5", "access_rules": [], "visibility_rules": ["$shop_count|5|Kasumi"] },
-                    { "name": "Kasumi - Item 6", "access_rules": [], "visibility_rules": ["$shop_count|6|Kasumi"] },
-                    { "name": "Kasumi - Item 7", "access_rules": [], "visibility_rules": ["$shop_count|7|Kasumi"] },
-                    { "name": "Kasumi - Item 8", "access_rules": [], "visibility_rules": ["$shop_count|8|Kasumi"] },
-                    { "name": "Kasumi - Extra Item 1", "access_rules": ["Merchant_Extra_FB_Kasumi"], "visibility_rules": ["$extra_shop_count|1|Kasumi"] },
-                    { "name": "Kasumi - Extra Item 2", "access_rules": ["Merchant_Extra_FB_Kasumi"], "visibility_rules": ["$extra_shop_count|2|Kasumi"] },
-                    { "name": "Kasumi - Extra Item 3", "access_rules": ["Merchant_Extra_FB_Kasumi"], "visibility_rules": ["$extra_shop_count|3|Kasumi"] },
-                    { "name": "Kasumi - Extra Item 4", "access_rules": ["Merchant_Extra_FB_Kasumi"], "visibility_rules": ["$extra_shop_count|4|Kasumi"] },
-                    { "name": "Kasumi - Extra Item 5", "access_rules": ["Merchant_Extra_FB_Kasumi"], "visibility_rules": ["$extra_shop_count|5|Kasumi"] },
-                    { "name": "Kasumi - Extra Item 6", "access_rules": ["Merchant_Extra_FB_Kasumi"], "visibility_rules": ["$extra_shop_count|6|Kasumi"] },
-                    { "name": "Kasumi - Extra Item 7", "access_rules": ["Merchant_Extra_FB_Kasumi"], "visibility_rules": ["$extra_shop_count|7|Kasumi"] },
-                    { "name": "Kasumi - Extra Item 8", "access_rules": ["Merchant_Extra_FB_Kasumi"], "visibility_rules": ["$extra_shop_count|8|Kasumi"] }
-                ]
-            }
-        ],
         "chest_unopened_img": "images/locked.png",
         "chest_opened_img": "images/checked.png",
         "map_locations": [{"map": "Continent", "x": 1117, "y": 3069, "shape": "trapezoid", "size": 26},
@@ -159,11 +136,44 @@
 
 
             {
-                "name": "Kasumi",
-                "item_count": 8,
-                "clear_as_group": false,
+                "name": "Kasumi - Item 1",
                 "access_rules": [],
                 "visibility_rules": ["$shop_count|1|Kasumi"]
+            },
+            {
+                "name": "Kasumi - Item 2",
+                "access_rules": [],
+                "visibility_rules": ["$shop_count|2|Kasumi"]
+            },
+            {
+                "name": "Kasumi - Item 3",
+                "access_rules": [],
+                "visibility_rules": ["$shop_count|3|Kasumi"]
+            },
+            {
+                "name": "Kasumi - Item 4",
+                "access_rules": [],
+                "visibility_rules": ["$shop_count|4|Kasumi"]
+            },
+            {
+                "name": "Kasumi - Item 5",
+                "access_rules": [],
+                "visibility_rules": ["$shop_count|5|Kasumi"]
+            },
+            {
+                "name": "Kasumi - Item 6",
+                "access_rules": [],
+                "visibility_rules": ["$shop_count|6|Kasumi"]
+            },
+            {
+                "name": "Kasumi - Item 7",
+                "access_rules": [],
+                "visibility_rules": ["$shop_count|7|Kasumi"]
+            },
+            {
+                "name": "Kasumi - Item 8",
+                "access_rules": [],
+                "visibility_rules": ["$shop_count|8|Kasumi"]
             },
             {
                 "name": "Kasumi - Fight",
@@ -171,11 +181,44 @@
                 "visibility_rules": ["shopsanity"]
             },
             {
-                "name": "Kasumi - Extra stock",
-                "item_count": 8,
-                "clear_as_group": false,
+                "name": "Kasumi - Extra Item 1",
                 "access_rules": ["Merchant_Extra_FB_Kasumi"],
                 "visibility_rules": ["$extra_shop_count|1|Kasumi"]
+            },
+            {
+                "name": "Kasumi - Extra Item 2",
+                "access_rules": ["Merchant_Extra_FB_Kasumi"],
+                "visibility_rules": ["$extra_shop_count|2|Kasumi"]
+            },
+            {
+                "name": "Kasumi - Extra Item 3",
+                "access_rules": ["Merchant_Extra_FB_Kasumi"],
+                "visibility_rules": ["$extra_shop_count|3|Kasumi"]
+            },
+            {
+                "name": "Kasumi - Extra Item 4",
+                "access_rules": ["Merchant_Extra_FB_Kasumi"],
+                "visibility_rules": ["$extra_shop_count|4|Kasumi"]
+            },
+            {
+                "name": "Kasumi - Extra Item 5",
+                "access_rules": ["Merchant_Extra_FB_Kasumi"],
+                "visibility_rules": ["$extra_shop_count|5|Kasumi"]
+            },
+            {
+                "name": "Kasumi - Extra Item 6",
+                "access_rules": ["Merchant_Extra_FB_Kasumi"],
+                "visibility_rules": ["$extra_shop_count|6|Kasumi"]
+            },
+            {
+                "name": "Kasumi - Extra Item 7",
+                "access_rules": ["Merchant_Extra_FB_Kasumi"],
+                "visibility_rules": ["$extra_shop_count|7|Kasumi"]
+            },
+            {
+                "name": "Kasumi - Extra Item 8",
+                "access_rules": ["Merchant_Extra_FB_Kasumi"],
+                "visibility_rules": ["$extra_shop_count|8|Kasumi"]
             },
 
             
