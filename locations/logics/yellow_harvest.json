@@ -1,6 +1,29 @@
 [
     {
         "name": "Entrance - Yellow Harvest",
+        "children": [
+            {
+                "name": "Pinabby",
+                "sections": [
+                    { "name": "Pinabby - Item 1", "access_rules": [], "visibility_rules": ["$shop_count|1|Pinabby"] },
+                    { "name": "Pinabby - Item 2", "access_rules": [], "visibility_rules": ["$shop_count|2|Pinabby"] },
+                    { "name": "Pinabby - Item 3", "access_rules": [], "visibility_rules": ["$shop_count|3|Pinabby"] },
+                    { "name": "Pinabby - Item 4", "access_rules": [], "visibility_rules": ["$shop_count|4|Pinabby"] },
+                    { "name": "Pinabby - Item 5", "access_rules": [], "visibility_rules": ["$shop_count|5|Pinabby"] },
+                    { "name": "Pinabby - Item 6", "access_rules": [], "visibility_rules": ["$shop_count|6|Pinabby"] },
+                    { "name": "Pinabby - Item 7", "access_rules": [], "visibility_rules": ["$shop_count|7|Pinabby"] },
+                    { "name": "Pinabby - Item 8", "access_rules": [], "visibility_rules": ["$shop_count|8|Pinabby"] },
+                    { "name": "Pinabby - Extra Item 1", "access_rules": ["Merchant_Extra_YH_Pinabby"], "visibility_rules": ["$extra_shop_count|1|Pinabby"] },
+                    { "name": "Pinabby - Extra Item 2", "access_rules": ["Merchant_Extra_YH_Pinabby"], "visibility_rules": ["$extra_shop_count|2|Pinabby"] },
+                    { "name": "Pinabby - Extra Item 3", "access_rules": ["Merchant_Extra_YH_Pinabby"], "visibility_rules": ["$extra_shop_count|3|Pinabby"] },
+                    { "name": "Pinabby - Extra Item 4", "access_rules": ["Merchant_Extra_YH_Pinabby"], "visibility_rules": ["$extra_shop_count|4|Pinabby"] },
+                    { "name": "Pinabby - Extra Item 5", "access_rules": ["Merchant_Extra_YH_Pinabby"], "visibility_rules": ["$extra_shop_count|5|Pinabby"] },
+                    { "name": "Pinabby - Extra Item 6", "access_rules": ["Merchant_Extra_YH_Pinabby"], "visibility_rules": ["$extra_shop_count|6|Pinabby"] },
+                    { "name": "Pinabby - Extra Item 7", "access_rules": ["Merchant_Extra_YH_Pinabby"], "visibility_rules": ["$extra_shop_count|7|Pinabby"] },
+                    { "name": "Pinabby - Extra Item 8", "access_rules": ["Merchant_Extra_YH_Pinabby"], "visibility_rules": ["$extra_shop_count|8|Pinabby"] }
+                ]
+            }
+        ],
         "chest_unopened_img": "images/locked.png",
         "chest_opened_img": "images/checked.png",
         "map_locations": [{"map": "Continent", "x": 909, "y": 3892, "shape": "trapezoid", "size": 26},
@@ -61,44 +84,11 @@
 
 
             {
-                "name": "Pinabby - Item 1",
+                "name": "Pinabby",
+                "item_count": 8,
+                "clear_as_group": false,
                 "access_rules": [],
                 "visibility_rules": ["$shop_count|1|Pinabby"]
-            },
-            {
-                "name": "Pinabby - Item 2",
-                "access_rules": [],
-                "visibility_rules": ["$shop_count|2|Pinabby"]
-            },
-            {
-                "name": "Pinabby - Item 3",
-                "access_rules": [],
-                "visibility_rules": ["$shop_count|3|Pinabby"]
-            },
-            {
-                "name": "Pinabby - Item 4",
-                "access_rules": [],
-                "visibility_rules": ["$shop_count|4|Pinabby"]
-            },
-            {
-                "name": "Pinabby - Item 5",
-                "access_rules": [],
-                "visibility_rules": ["$shop_count|5|Pinabby"]
-            },
-            {
-                "name": "Pinabby - Item 6",
-                "access_rules": [],
-                "visibility_rules": ["$shop_count|6|Pinabby"]
-            },
-            {
-                "name": "Pinabby - Item 7",
-                "access_rules": [],
-                "visibility_rules": ["$shop_count|7|Pinabby"]
-            },
-            {
-                "name": "Pinabby - Item 8",
-                "access_rules": [],
-                "visibility_rules": ["$shop_count|8|Pinabby"]
             },
             {
                 "name": "Pinabby - Fight",
@@ -106,44 +96,11 @@
                 "visibility_rules": ["shopsanity"]
             },
             {
-                "name": "Pinabby - Extra Item 1",
+                "name": "Pinabby - Extra stock",
+                "item_count": 8,
+                "clear_as_group": false,
                 "access_rules": ["Merchant_Extra_YH_Pinabby"],
                 "visibility_rules": ["$extra_shop_count|1|Pinabby"]
-            },
-            {
-                "name": "Pinabby - Extra Item 2",
-                "access_rules": ["Merchant_Extra_YH_Pinabby"],
-                "visibility_rules": ["$extra_shop_count|2|Pinabby"]
-            },
-            {
-                "name": "Pinabby - Extra Item 3",
-                "access_rules": ["Merchant_Extra_YH_Pinabby"],
-                "visibility_rules": ["$extra_shop_count|3|Pinabby"]
-            },
-            {
-                "name": "Pinabby - Extra Item 4",
-                "access_rules": ["Merchant_Extra_YH_Pinabby"],
-                "visibility_rules": ["$extra_shop_count|4|Pinabby"]
-            },
-            {
-                "name": "Pinabby - Extra Item 5",
-                "access_rules": ["Merchant_Extra_YH_Pinabby"],
-                "visibility_rules": ["$extra_shop_count|5|Pinabby"]
-            },
-            {
-                "name": "Pinabby - Extra Item 6",
-                "access_rules": ["Merchant_Extra_YH_Pinabby"],
-                "visibility_rules": ["$extra_shop_count|6|Pinabby"]
-            },
-            {
-                "name": "Pinabby - Extra Item 7",
-                "access_rules": ["Merchant_Extra_YH_Pinabby"],
-                "visibility_rules": ["$extra_shop_count|7|Pinabby"]
-            },
-            {
-                "name": "Pinabby - Extra Item 8",
-                "access_rules": ["Merchant_Extra_YH_Pinabby"],
-                "visibility_rules": ["$extra_shop_count|8|Pinabby"]
             },
 
 

@@ -1,6 +1,29 @@
 [
     {
         "name": "Entrance - Visages",
+        "children": [
+            {
+                "name": "Blooraga",
+                "sections": [
+                    { "name": "Blooraga - Item 1", "access_rules": [], "visibility_rules": ["$shop_count|1|Blooraga"] },
+                    { "name": "Blooraga - Item 2", "access_rules": [], "visibility_rules": ["$shop_count|2|Blooraga"] },
+                    { "name": "Blooraga - Item 3", "access_rules": [], "visibility_rules": ["$shop_count|3|Blooraga"] },
+                    { "name": "Blooraga - Item 4", "access_rules": [], "visibility_rules": ["$shop_count|4|Blooraga"] },
+                    { "name": "Blooraga - Item 5", "access_rules": [], "visibility_rules": ["$shop_count|5|Blooraga"] },
+                    { "name": "Blooraga - Item 6", "access_rules": [], "visibility_rules": ["$shop_count|6|Blooraga"] },
+                    { "name": "Blooraga - Item 7", "access_rules": [], "visibility_rules": ["$shop_count|7|Blooraga"] },
+                    { "name": "Blooraga - Item 8", "access_rules": [], "visibility_rules": ["$shop_count|8|Blooraga"] },
+                    { "name": "Blooraga - Extra Item 1", "access_rules": ["Merchant_Extra_VIS_Blooraga"], "visibility_rules": ["$extra_shop_count|1|Blooraga"] },
+                    { "name": "Blooraga - Extra Item 2", "access_rules": ["Merchant_Extra_VIS_Blooraga"], "visibility_rules": ["$extra_shop_count|2|Blooraga"] },
+                    { "name": "Blooraga - Extra Item 3", "access_rules": ["Merchant_Extra_VIS_Blooraga"], "visibility_rules": ["$extra_shop_count|3|Blooraga"] },
+                    { "name": "Blooraga - Extra Item 4", "access_rules": ["Merchant_Extra_VIS_Blooraga"], "visibility_rules": ["$extra_shop_count|4|Blooraga"] },
+                    { "name": "Blooraga - Extra Item 5", "access_rules": ["Merchant_Extra_VIS_Blooraga"], "visibility_rules": ["$extra_shop_count|5|Blooraga"] },
+                    { "name": "Blooraga - Extra Item 6", "access_rules": ["Merchant_Extra_VIS_Blooraga"], "visibility_rules": ["$extra_shop_count|6|Blooraga"] },
+                    { "name": "Blooraga - Extra Item 7", "access_rules": ["Merchant_Extra_VIS_Blooraga"], "visibility_rules": ["$extra_shop_count|7|Blooraga"] },
+                    { "name": "Blooraga - Extra Item 8", "access_rules": ["Merchant_Extra_VIS_Blooraga"], "visibility_rules": ["$extra_shop_count|8|Blooraga"] }
+                ]
+            }
+        ],
         "chest_unopened_img": "images/locked.png",
         "chest_opened_img": "images/checked.png",
         "map_locations": [{"map": "Continent", "x": 740, "y": 1629, "shape": "trapezoid", "size": 26}],
@@ -118,44 +141,11 @@
 
 
             {
-                "name": "Blooraga - Item 1",
+                "name": "Blooraga",
+                "item_count": 8,
+                "clear_as_group": false,
                 "access_rules": [],
                 "visibility_rules": ["$shop_count|1|Blooraga"]
-            },
-            {
-                "name": "Blooraga - Item 2",
-                "access_rules": [],
-                "visibility_rules": ["$shop_count|2|Blooraga"]
-            },
-            {
-                "name": "Blooraga - Item 3",
-                "access_rules": [],
-                "visibility_rules": ["$shop_count|3|Blooraga"]
-            },
-            {
-                "name": "Blooraga - Item 4",
-                "access_rules": [],
-                "visibility_rules": ["$shop_count|4|Blooraga"]
-            },
-            {
-                "name": "Blooraga - Item 5",
-                "access_rules": [],
-                "visibility_rules": ["$shop_count|5|Blooraga"]
-            },
-            {
-                "name": "Blooraga - Item 6",
-                "access_rules": [],
-                "visibility_rules": ["$shop_count|6|Blooraga"]
-            },
-            {
-                "name": "Blooraga - Item 7",
-                "access_rules": [],
-                "visibility_rules": ["$shop_count|7|Blooraga"]
-            },
-            {
-                "name": "Blooraga - Item 8",
-                "access_rules": [],
-                "visibility_rules": ["$shop_count|8|Blooraga"]
             },
             {
                 "name": "Blooraga - Fight",
@@ -163,44 +153,11 @@
                 "visibility_rules": ["shopsanity"]
             },
             {
-                "name": "Blooraga - Extra Item 1",
+                "name": "Blooraga - Extra stock",
+                "item_count": 8,
+                "clear_as_group": false,
                 "access_rules": ["Merchant_Extra_VIS_Blooraga"],
                 "visibility_rules": ["$extra_shop_count|1|Blooraga"]
-            },
-            {
-                "name": "Blooraga - Extra Item 2",
-                "access_rules": ["Merchant_Extra_VIS_Blooraga"],
-                "visibility_rules": ["$extra_shop_count|2|Blooraga"]
-            },
-            {
-                "name": "Blooraga - Extra Item 3",
-                "access_rules": ["Merchant_Extra_VIS_Blooraga"],
-                "visibility_rules": ["$extra_shop_count|3|Blooraga"]
-            },
-            {
-                "name": "Blooraga - Extra Item 4",
-                "access_rules": ["Merchant_Extra_VIS_Blooraga"],
-                "visibility_rules": ["$extra_shop_count|4|Blooraga"]
-            },
-            {
-                "name": "Blooraga - Extra Item 5",
-                "access_rules": ["Merchant_Extra_VIS_Blooraga"],
-                "visibility_rules": ["$extra_shop_count|5|Blooraga"]
-            },
-            {
-                "name": "Blooraga - Extra Item 6",
-                "access_rules": ["Merchant_Extra_VIS_Blooraga"],
-                "visibility_rules": ["$extra_shop_count|6|Blooraga"]
-            },
-            {
-                "name": "Blooraga - Extra Item 7",
-                "access_rules": ["Merchant_Extra_VIS_Blooraga"],
-                "visibility_rules": ["$extra_shop_count|7|Blooraga"]
-            },
-            {
-                "name": "Blooraga - Extra Item 8",
-                "access_rules": ["Merchant_Extra_VIS_Blooraga"],
-                "visibility_rules": ["$extra_shop_count|8|Blooraga"]
             },
 
 

@@ -1,6 +1,7 @@
 ScriptHost:LoadScript("scripts/autotracking/item_mapping.lua")
 ScriptHost:LoadScript("scripts/autotracking/location_mapping.lua")
 ScriptHost:LoadScript("scripts/autotracking/flag_mapping.lua")
+ScriptHost:LoadScript("scripts/autotracking/shop_mapping.lua")
 ScriptHost:LoadScript("scripts/autotracking/autotab_mapping.lua")
 
 lastLevel = "SpringMeadows"
@@ -310,6 +311,16 @@ function apply_slot_data(slot_data)
 	end
 end
 
+-- each merchant's counter starts at its shop's size in this seed
+function reset_shop_groups()
+	for _, group in ipairs(SHOP_GROUPS) do
+		local obj = Tracker:FindObjectForCode(group.code)
+		if obj then
+			obj.AvailableChestCount = math.min(obj.ChestCount, shop_item_count(group.shop, group.extra))
+		end
+	end
+end
+
 -- called right after an AP slot is connected
 function onClear(slot_data)
 	-- use bulk update to pause logic updates until we are done resetting all items/locations
@@ -367,6 +378,7 @@ function onClear(slot_data)
 		end
 	end
 	apply_slot_data(slot_data)
+	reset_shop_groups()
 
 	-- used for tracking which flags have been accessed. Not locations, but helpful for the player
 	ap_flags = Archipelago.PlayerNumber.."-coe33-flags"
