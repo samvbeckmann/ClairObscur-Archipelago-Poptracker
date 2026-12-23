@@ -1,6 +1,29 @@
 [
     {
         "name": "Entrance - Flying Waters",
+        "children": [
+            {
+                "name": "Noco",
+                "sections": [
+                    { "name": "Noco - Item 1", "access_rules": [], "visibility_rules": ["$shop_count|1|Noco"] },
+                    { "name": "Noco - Item 2", "access_rules": [], "visibility_rules": ["$shop_count|2|Noco"] },
+                    { "name": "Noco - Item 3", "access_rules": [], "visibility_rules": ["$shop_count|3|Noco"] },
+                    { "name": "Noco - Item 4", "access_rules": [], "visibility_rules": ["$shop_count|4|Noco"] },
+                    { "name": "Noco - Item 5", "access_rules": [], "visibility_rules": ["$shop_count|5|Noco"] },
+                    { "name": "Noco - Item 6", "access_rules": [], "visibility_rules": ["$shop_count|6|Noco"] },
+                    { "name": "Noco - Item 7", "access_rules": [], "visibility_rules": ["$shop_count|7|Noco"] },
+                    { "name": "Noco - Item 8", "access_rules": [], "visibility_rules": ["$shop_count|8|Noco"] },
+                    { "name": "Noco - Extra Item 1", "access_rules": ["Merchant_Extra_FW_Noco"], "visibility_rules": ["$extra_shop_count|1|Noco"] },
+                    { "name": "Noco - Extra Item 2", "access_rules": ["Merchant_Extra_FW_Noco"], "visibility_rules": ["$extra_shop_count|2|Noco"] },
+                    { "name": "Noco - Extra Item 3", "access_rules": ["Merchant_Extra_FW_Noco"], "visibility_rules": ["$extra_shop_count|3|Noco"] },
+                    { "name": "Noco - Extra Item 4", "access_rules": ["Merchant_Extra_FW_Noco"], "visibility_rules": ["$extra_shop_count|4|Noco"] },
+                    { "name": "Noco - Extra Item 5", "access_rules": ["Merchant_Extra_FW_Noco"], "visibility_rules": ["$extra_shop_count|5|Noco"] },
+                    { "name": "Noco - Extra Item 6", "access_rules": ["Merchant_Extra_FW_Noco"], "visibility_rules": ["$extra_shop_count|6|Noco"] },
+                    { "name": "Noco - Extra Item 7", "access_rules": ["Merchant_Extra_FW_Noco"], "visibility_rules": ["$extra_shop_count|7|Noco"] },
+                    { "name": "Noco - Extra Item 8", "access_rules": ["Merchant_Extra_FW_Noco"], "visibility_rules": ["$extra_shop_count|8|Noco"] }
+                ]
+            }
+        ],
         "chest_unopened_img": "images/locked.png",
         "chest_opened_img": "images/checked.png",
         "map_locations": [{"map": "Continent", "x": 1049, "y": 4124, "shape": "trapezoid", "size": 26}],
@@ -141,44 +164,11 @@
 
 
             {
-                "name": "Noco - Item 1",
+                "name": "Noco",
+                "item_count": 8,
+                "clear_as_group": false,
                 "access_rules": [],
                 "visibility_rules": ["$shop_count|1|Noco"]
-            },
-            {
-                "name": "Noco - Item 2",
-                "access_rules": [],
-                "visibility_rules": ["$shop_count|2|Noco"]
-            },
-            {
-                "name": "Noco - Item 3",
-                "access_rules": [],
-                "visibility_rules": ["$shop_count|3|Noco"]
-            },
-            {
-                "name": "Noco - Item 4",
-                "access_rules": [],
-                "visibility_rules": ["$shop_count|4|Noco"]
-            },
-            {
-                "name": "Noco - Item 5",
-                "access_rules": [],
-                "visibility_rules": ["$shop_count|5|Noco"]
-            },
-            {
-                "name": "Noco - Item 6",
-                "access_rules": [],
-                "visibility_rules": ["$shop_count|6|Noco"]
-            },
-            {
-                "name": "Noco - Item 7",
-                "access_rules": [],
-                "visibility_rules": ["$shop_count|7|Noco"]
-            },
-            {
-                "name": "Noco - Item 8",
-                "access_rules": [],
-                "visibility_rules": ["$shop_count|8|Noco"]
             },
             {
                 "name": "Noco - Fight",
@@ -186,44 +176,11 @@
                 "visibility_rules": ["shopsanity"]
             },
             {
-                "name": "Noco - Extra Item 1",
+                "name": "Noco - Extra stock",
+                "item_count": 8,
+                "clear_as_group": false,
                 "access_rules": ["Merchant_Extra_FW_Noco"],
                 "visibility_rules": ["$extra_shop_count|1|Noco"]
-            },
-            {
-                "name": "Noco - Extra Item 2",
-                "access_rules": ["Merchant_Extra_FW_Noco"],
-                "visibility_rules": ["$extra_shop_count|2|Noco"]
-            },
-            {
-                "name": "Noco - Extra Item 3",
-                "access_rules": ["Merchant_Extra_FW_Noco"],
-                "visibility_rules": ["$extra_shop_count|3|Noco"]
-            },
-            {
-                "name": "Noco - Extra Item 4",
-                "access_rules": ["Merchant_Extra_FW_Noco"],
-                "visibility_rules": ["$extra_shop_count|4|Noco"]
-            },
-            {
-                "name": "Noco - Extra Item 5",
-                "access_rules": ["Merchant_Extra_FW_Noco"],
-                "visibility_rules": ["$extra_shop_count|5|Noco"]
-            },
-            {
-                "name": "Noco - Extra Item 6",
-                "access_rules": ["Merchant_Extra_FW_Noco"],
-                "visibility_rules": ["$extra_shop_count|6|Noco"]
-            },
-            {
-                "name": "Noco - Extra Item 7",
-                "access_rules": ["Merchant_Extra_FW_Noco"],
-                "visibility_rules": ["$extra_shop_count|7|Noco"]
-            },
-            {
-                "name": "Noco - Extra Item 8",
-                "access_rules": ["Merchant_Extra_FW_Noco"],
-                "visibility_rules": ["$extra_shop_count|8|Noco"]
             },
 
 

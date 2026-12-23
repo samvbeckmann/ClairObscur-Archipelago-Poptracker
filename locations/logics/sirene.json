@@ -1,6 +1,29 @@
 [
     {
         "name": "Entrance - Sirene",
+        "children": [
+            {
+                "name": "Klaudiso",
+                "sections": [
+                    { "name": "Klaudiso - Item 1", "access_rules": [], "visibility_rules": ["$shop_count|1|Klaudiso"] },
+                    { "name": "Klaudiso - Item 2", "access_rules": [], "visibility_rules": ["$shop_count|2|Klaudiso"] },
+                    { "name": "Klaudiso - Item 3", "access_rules": [], "visibility_rules": ["$shop_count|3|Klaudiso"] },
+                    { "name": "Klaudiso - Item 4", "access_rules": [], "visibility_rules": ["$shop_count|4|Klaudiso"] },
+                    { "name": "Klaudiso - Item 5", "access_rules": [], "visibility_rules": ["$shop_count|5|Klaudiso"] },
+                    { "name": "Klaudiso - Item 6", "access_rules": [], "visibility_rules": ["$shop_count|6|Klaudiso"] },
+                    { "name": "Klaudiso - Item 7", "access_rules": [], "visibility_rules": ["$shop_count|7|Klaudiso"] },
+                    { "name": "Klaudiso - Item 8", "access_rules": [], "visibility_rules": ["$shop_count|8|Klaudiso"] },
+                    { "name": "Klaudiso - Extra Item 1", "access_rules": ["Merchant_Extra_SIR_Klaudiso"], "visibility_rules": ["$extra_shop_count|1|Klaudiso"] },
+                    { "name": "Klaudiso - Extra Item 2", "access_rules": ["Merchant_Extra_SIR_Klaudiso"], "visibility_rules": ["$extra_shop_count|2|Klaudiso"] },
+                    { "name": "Klaudiso - Extra Item 3", "access_rules": ["Merchant_Extra_SIR_Klaudiso"], "visibility_rules": ["$extra_shop_count|3|Klaudiso"] },
+                    { "name": "Klaudiso - Extra Item 4", "access_rules": ["Merchant_Extra_SIR_Klaudiso"], "visibility_rules": ["$extra_shop_count|4|Klaudiso"] },
+                    { "name": "Klaudiso - Extra Item 5", "access_rules": ["Merchant_Extra_SIR_Klaudiso"], "visibility_rules": ["$extra_shop_count|5|Klaudiso"] },
+                    { "name": "Klaudiso - Extra Item 6", "access_rules": ["Merchant_Extra_SIR_Klaudiso"], "visibility_rules": ["$extra_shop_count|6|Klaudiso"] },
+                    { "name": "Klaudiso - Extra Item 7", "access_rules": ["Merchant_Extra_SIR_Klaudiso"], "visibility_rules": ["$extra_shop_count|7|Klaudiso"] },
+                    { "name": "Klaudiso - Extra Item 8", "access_rules": ["Merchant_Extra_SIR_Klaudiso"], "visibility_rules": ["$extra_shop_count|8|Klaudiso"] }
+                ]
+            }
+        ],
         "chest_unopened_img": "images/locked.png",
         "chest_opened_img": "images/checked.png",
         "map_locations": [{"map": "Continent", "x": 1238, "y": 1484, "shape": "trapezoid", "size": 26}],
@@ -163,44 +186,11 @@
 
 
             {
-                "name": "Klaudiso - Item 1",
+                "name": "Klaudiso",
+                "item_count": 8,
+                "clear_as_group": false,
                 "access_rules": [],
                 "visibility_rules": ["$shop_count|1|Klaudiso"]
-            },
-            {
-                "name": "Klaudiso - Item 2",
-                "access_rules": [],
-                "visibility_rules": ["$shop_count|2|Klaudiso"]
-            },
-            {
-                "name": "Klaudiso - Item 3",
-                "access_rules": [],
-                "visibility_rules": ["$shop_count|3|Klaudiso"]
-            },
-            {
-                "name": "Klaudiso - Item 4",
-                "access_rules": [],
-                "visibility_rules": ["$shop_count|4|Klaudiso"]
-            },
-            {
-                "name": "Klaudiso - Item 5",
-                "access_rules": [],
-                "visibility_rules": ["$shop_count|5|Klaudiso"]
-            },
-            {
-                "name": "Klaudiso - Item 6",
-                "access_rules": [],
-                "visibility_rules": ["$shop_count|6|Klaudiso"]
-            },
-            {
-                "name": "Klaudiso - Item 7",
-                "access_rules": [],
-                "visibility_rules": ["$shop_count|7|Klaudiso"]
-            },
-            {
-                "name": "Klaudiso - Item 8",
-                "access_rules": [],
-                "visibility_rules": ["$shop_count|8|Klaudiso"]
             },
             {
                 "name": "Klaudiso - Fight",
@@ -208,44 +198,11 @@
                 "visibility_rules": ["shopsanity"]
             },
             {
-                "name": "Klaudiso - Extra Item 1",
+                "name": "Klaudiso - Extra stock",
+                "item_count": 8,
+                "clear_as_group": false,
                 "access_rules": ["Merchant_Extra_SIR_Klaudiso"],
                 "visibility_rules": ["$extra_shop_count|1|Klaudiso"]
-            },
-            {
-                "name": "Klaudiso - Extra Item 2",
-                "access_rules": ["Merchant_Extra_SIR_Klaudiso"],
-                "visibility_rules": ["$extra_shop_count|2|Klaudiso"]
-            },
-            {
-                "name": "Klaudiso - Extra Item 3",
-                "access_rules": ["Merchant_Extra_SIR_Klaudiso"],
-                "visibility_rules": ["$extra_shop_count|3|Klaudiso"]
-            },
-            {
-                "name": "Klaudiso - Extra Item 4",
-                "access_rules": ["Merchant_Extra_SIR_Klaudiso"],
-                "visibility_rules": ["$extra_shop_count|4|Klaudiso"]
-            },
-            {
-                "name": "Klaudiso - Extra Item 5",
-                "access_rules": ["Merchant_Extra_SIR_Klaudiso"],
-                "visibility_rules": ["$extra_shop_count|5|Klaudiso"]
-            },
-            {
-                "name": "Klaudiso - Extra Item 6",
-                "access_rules": ["Merchant_Extra_SIR_Klaudiso"],
-                "visibility_rules": ["$extra_shop_count|6|Klaudiso"]
-            },
-            {
-                "name": "Klaudiso - Extra Item 7",
-                "access_rules": ["Merchant_Extra_SIR_Klaudiso"],
-                "visibility_rules": ["$extra_shop_count|7|Klaudiso"]
-            },
-            {
-                "name": "Klaudiso - Extra Item 8",
-                "access_rules": ["Merchant_Extra_SIR_Klaudiso"],
-                "visibility_rules": ["$extra_shop_count|8|Klaudiso"]
             },
 
 
