@@ -72,7 +72,7 @@
       },
       {
           "name": "Jar - Give the Resin",
-          "access_rules": ["Resin"]
+          "access_rules": ["Resin,FreeAim"]
       },
       {
         "name": "Abandoned Expeditioner Camp - Between paint spikes",
