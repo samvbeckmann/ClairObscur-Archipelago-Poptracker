@@ -1,21 +1,6 @@
 [
     {
         "name": "Entrance - Frozen Hearts",
-        "children": [
-            {
-                "name": "Verogo",
-                "sections": [
-                    { "name": "Verogo - Item 1", "access_rules": [], "visibility_rules": ["$shop_count|1|Verogo"] },
-                    { "name": "Verogo - Item 2", "access_rules": [], "visibility_rules": ["$shop_count|2|Verogo"] },
-                    { "name": "Verogo - Item 3", "access_rules": [], "visibility_rules": ["$shop_count|3|Verogo"] },
-                    { "name": "Verogo - Item 4", "access_rules": [], "visibility_rules": ["$shop_count|4|Verogo"] },
-                    { "name": "Verogo - Item 5", "access_rules": [], "visibility_rules": ["$shop_count|5|Verogo"] },
-                    { "name": "Verogo - Item 6", "access_rules": [], "visibility_rules": ["$shop_count|6|Verogo"] },
-                    { "name": "Verogo - Item 7", "access_rules": [], "visibility_rules": ["$shop_count|7|Verogo"] },
-                    { "name": "Verogo - Item 8", "access_rules": [], "visibility_rules": ["$shop_count|8|Verogo"] }
-                ]
-            }
-        ],
         "chest_unopened_img": "images/locked.png",
         "chest_opened_img": "images/checked.png",
         "map_locations": [{"map": "Continent", "x": 1287, "y": 2459, "shape": "trapezoid", "size": 26}],
@@ -147,11 +132,44 @@
             },
 
             {
-                "name": "Verogo",
-                "item_count": 8,
-                "clear_as_group": false,
+                "name": "Verogo - Item 1",
                 "access_rules": [],
                 "visibility_rules": ["$shop_count|1|Verogo"]
+            },
+            {
+                "name": "Verogo - Item 2",
+                "access_rules": [],
+                "visibility_rules": ["$shop_count|2|Verogo"]
+            },
+            {
+                "name": "Verogo - Item 3",
+                "access_rules": [],
+                "visibility_rules": ["$shop_count|3|Verogo"]
+            },
+            {
+                "name": "Verogo - Item 4",
+                "access_rules": [],
+                "visibility_rules": ["$shop_count|4|Verogo"]
+            },
+            {
+                "name": "Verogo - Item 5",
+                "access_rules": [],
+                "visibility_rules": ["$shop_count|5|Verogo"]
+            },
+            {
+                "name": "Verogo - Item 6",
+                "access_rules": [],
+                "visibility_rules": ["$shop_count|6|Verogo"]
+            },
+            {
+                "name": "Verogo - Item 7",
+                "access_rules": [],
+                "visibility_rules": ["$shop_count|7|Verogo"]
+            },
+            {
+                "name": "Verogo - Item 8",
+                "access_rules": [],
+                "visibility_rules": ["$shop_count|8|Verogo"]
             },
 
             {

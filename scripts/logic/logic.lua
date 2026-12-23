@@ -305,15 +305,6 @@ function extra_shop_count(count, shop)
     return has_at_least("extra_location_per_shop", tonumber(count))
 end
 
--- How many checks a merchant has in this seed
-function shop_item_count(shop, extra)
-    if not has("shopsanity") then
-        return 0
-    end
-    return shop_size(shop, extra and "extra_prices" or "prices")
-        or Tracker:ProviderCountForCode(extra and "extra_location_per_shop" or "location_per_shop")
-end
-
 -- Multiple Goal logic --
 
 local goals = {
