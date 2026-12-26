@@ -3,11 +3,6 @@
         "name": "Old Lumiere",
         "children": [
             {
-                "sections":  [{ "ref": "Entrance - Old Lumiere/Journal - Expedition 58" }],
-                "name":  "Journal - Expedition 58",
-                "map_locations":  [{ "map": "Old Lumiere", "x": 454, "y": 744}]
-            },
-            {
                 "sections":  [{ "ref": "Entrance - Old Lumiere/Left Street - In barrels after grapple" }],
                 "name":  "Left Street - In barrels after grapple",
                 "map_locations":  [{ "map": "Old Lumiere", "x": 215, "y": 350}]
@@ -120,7 +115,8 @@
                 "map_locations":  [{ "map": "Old Lumiere", "x": 445, "y": 77}]
             },
             {
-                "sections":  [{ "ref": "Entrance - Old Lumiere/Renoir" }],
+                "sections":  [{ "ref": "Entrance - Old Lumiere/Renoir", "name": "Renoir" },
+                              { "ref": "Entrance - Old Lumiere/Journal - Expedition 58", "name": "Journal - Expedition 58" }],
                 "name":  "Renoir",
                 "map_locations":  [{ "map": "Old Lumiere", "x": 216, "y": 50}]
             },
