@@ -405,6 +405,7 @@ LOCATION_MAPPING = {
     [333705]= {"@Entrance - The Chosen Path/Complete all Canvases"},
     [333706]= {"@Entrance - Sky Island/At end of area"},
     [333707]= {"@Entrance - Isle of the Eyes/Behind the giant head statue"},
+    [333708]= {"@Entrance - Isle of the Eyes/On top of the central plateau"},
     [333710]= {"@Entrance - Floating Cemetery/Upper level overlooking entrance"},
     [333711]= {"@Entrance - Floating Cemetery/Near barrels"},
     [333713]= {"@Entrance - Floating Cemetery/Next to Gramophone"},
