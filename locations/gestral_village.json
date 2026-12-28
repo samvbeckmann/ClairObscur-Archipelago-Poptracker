@@ -15,7 +15,7 @@
             {
                 "sections":  [{ "ref": "Entrance - Gestral Village/Karatom - Defeat the Ultimate Sakapatate" }],
                 "name":  "Karatom - Defeat the Ultimate Sakapatate",
-                "map_locations":  [{ "map": "Gestral Village", "x": 230, "y": 300}]
+                "map_locations":  [{ "map": "Gestral Village", "x": 130, "y": 279}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Gestral Village/Behind the stage" }],
@@ -68,7 +68,7 @@
                               { "ref": "Entrance - Gestral Village/Alexcyclo - Item 7", "name":  "Alexcyclo - Item 7" },
                               { "ref": "Entrance - Gestral Village/Alexcyclo - Item 8", "name":  "Alexcyclo - Item 8" }
                              ],
-                "map_locations":  [{ "map": "Gestral Village", "x": 410, "y": 194}]
+                "map_locations":  [{ "map": "Gestral Village", "x": 426, "y": 209}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Gestral Village/Delsitra - Item 1", "name":  "Delsitra - Item 1" },
@@ -80,7 +80,7 @@
                               { "ref": "Entrance - Gestral Village/Delsitra - Item 7", "name":  "Delsitra - Item 7" },
                               { "ref": "Entrance - Gestral Village/Delsitra - Item 8", "name":  "Delsitra - Item 8" }
                              ],
-                "map_locations":  [{ "map": "Gestral Village", "x": 120, "y": 205}]
+                "map_locations":  [{ "map": "Gestral Village", "x": 145, "y": 229}]
             },
             {
                 "sections":  [{ "ref": "Entrance - Gestral Village/Jujubree - Item 1", "name":  "Jujubree - Item 1" },
@@ -101,7 +101,7 @@
                               { "ref": "Entrance - Gestral Village/Jujubree - Extra Item 7", "name":  "Jujubree - Extra Item 7" },
                               { "ref": "Entrance - Gestral Village/Jujubree - Extra Item 8", "name":  "Jujubree - Extra Item 8" }
                              ],
-                "map_locations":  [{ "map": "Gestral Village", "x": 185, "y": 293}]
+                "map_locations":  [{ "map": "Gestral Village", "x": 229, "y": 281}]
             },
 
             {
@@ -123,7 +123,7 @@
                               { "ref": "Entrance - Gestral Village/Eesda - Extra Item 7", "name":  "Eesda - Extra Item 7" },
                               { "ref": "Entrance - Gestral Village/Eesda - Extra Item 8", "name":  "Eesda - Extra Item 8" }
                              ],
-                "map_locations":  [{ "map": "Gestral Village", "x": 135, "y": 287}]
+                "map_locations":  [{ "map": "Gestral Village", "x": 175, "y": 300}]
             },
 
 
