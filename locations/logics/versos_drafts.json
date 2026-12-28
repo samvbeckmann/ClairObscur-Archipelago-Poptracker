@@ -83,7 +83,7 @@
             },
             {
                 "name": "Candy land - In jar near carnival exit",
-                "access_rules": []
+                "access_rules": ["PaintBreak"]
             },
             {
                 "name": "Candy land - Behind Very Very Cool Gestral",
@@ -119,11 +119,11 @@
             },
             {
                 "name": "Candy land - In a jar by the Open Playground entrance",
-                "access_rules": []
+                "access_rules": ["PaintBreak"]
             },
             {
                 "name": "Candy land - In a jar by the blue tunnel",
-                "access_rules": []
+                "access_rules": ["PaintBreak"]
             },
             {
                 "name": "Gestral Baths - Hopscotch by the flag",
